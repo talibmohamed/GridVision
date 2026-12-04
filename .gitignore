@@ -1,0 +1,56 @@
+# Datasets
+data/raw/
+data/processed/
+data/interim/
+data/cache/
+data/embeddings/
+
+# Python
+.tools/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Model weights
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.h5
+*.hdf5
+*.tflite
+/models/
+/weights/
+/output/
+/outputs/
+
+# Hugging Face cache
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training logs
+logs/
+wandb/
+runs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

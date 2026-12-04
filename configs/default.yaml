@@ -1,0 +1,9 @@
+schema_version: 1
+seed: 42
+device: cuda
+determinism: relaxed
+raw_roots:
+  - data/raw/F1 Car Teams.v1i.folder
+  - data/raw/Formula One Car Detection.v3i.yolov8
+run_root: runs
+log_level: INFO

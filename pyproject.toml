@@ -1,0 +1,54 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gridvision"
+version = "0.1.0"
+description = "Reproducible academic Formula 1 image/text classification experiments"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "torch==2.14.1",
+  "torchvision==0.29.1",
+  "numpy>=2.2",
+  "pillow>=11.2",
+  "scikit-learn>=1.7",
+  "optuna>=4.5",
+  "tensorboard>=2.20",
+  "pyyaml>=6.0.2",
+]
+
+[project.scripts]
+gridvision = "gridvision.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.4", "ruff>=0.12"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gridvision"]
+
+[tool.uv]
+required-version = "==0.13.13"
+environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'"]
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+torchvision = { index = "pytorch-cu126" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -m 'not gpu'"
+markers = ["gpu: requires real CUDA execution; select explicitly with -m gpu"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]

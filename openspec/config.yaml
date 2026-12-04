@@ -1,0 +1,35 @@
+schema: spec-driven
+
+context: |
+  GridVision is an academic multimodal Formula 1 team classification project.
+  DeepLearning-Project-2025.pdf is the primary requirements source; deliver a
+  mathematical report, reproducible documented source and final presentation.
+  Ten historical team classes are conditional on sufficient unique curated samples.
+  Use both downloaded raw datasets, one identified car per sample, and support
+  boxes and polygons. Raw data is immutable; preserve provenance and licensing.
+  Jointly deduplicate/source-group both exports before rebuilding all splits.
+  Initially use three grouped development folds and approximately 20% untouched
+  grouped test data. Select with macro-F1; report accuracy and other metrics.
+  Never use held-out test data for tuning or preprocessing/caption-policy selection.
+  Target Windows, RTX 3070 Laptop GPU with 8 GiB VRAM, and 32 GB RAM.
+  Approved stack: Python 3.12, uv locking, CUDA PyTorch/Torchvision, scikit-learn,
+  Optuna, TensorBoard. Compare ResNet18/EfficientNet-B0, GloVe LSTM/GRU and
+  feature-concatenation fusion. Benchmark BLIP Base, Florence-2 Base and Large;
+  consider Qwen2.5-VL 3B if hardware permits. Select by quality, informativeness,
+  label leakage, throughput and VRAM. No caption generator is selected yet.
+  Synthetic captions are derived representations; no fusion advantage is assumed.
+  Preserve the seven approved roadmap changes described in docs/development.md.
+  Prefer simple modules, standard logging and focused tests. Support relaxed and
+  strict determinism; record settings and limits without obstructing exploration.
+
+rules:
+  proposal:
+    - Identify the current roadmap step and keep later steps out of scope.
+  specs:
+    - Specify observable behavior and focused acceptance scenarios.
+    - Protect raw data, provenance, source grouping and evaluation boundaries.
+  design:
+    - Explain hardware feasibility and reproducibility without overengineering.
+  tasks:
+    - Include relevant validation with each implementation group.
+    - Planning alone does not authorize implementation; preserve explicit user scope.
