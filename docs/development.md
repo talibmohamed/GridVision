@@ -40,8 +40,9 @@ best observed model under stated constraints, not a proven global optimum.
 6. `evaluate-concatenation-fusion` - fusion, Optuna tuning, grouped evaluation/ablations.
 7. `produce-academic-deliverables` - report and presentation.
 
-Only foundation commands exist now. This change does not curate data, download
-captioner/embedding assets, generate captions, or implement training.
+Foundation and dataset curation commands are implemented. The curation workflow
+is documented in `docs/dataset-curation.md`. Captioner/embedding downloads, caption
+generation and training remain later steps.
 
 ## Code and experiments
 
@@ -76,7 +77,9 @@ the roadmap step. Specs describe observable acceptance scenarios. Designs explai
 hardware/data/reproducibility trade-offs; tasks include relevant checks. Planning
 does not authorize applying a change. The foundation implementation was approved
 and archived on 4 December 2026; its requirements are in `openspec/specs/`.
-The remaining roadmap changes have not started.
+Dataset curation was approved, synchronized and archived on 5 December 2026.
+Release `2e499524895fae75035d0722` and its partitions remain frozen.
+The later roadmap changes have not started.
 
 Compatibility references:
 

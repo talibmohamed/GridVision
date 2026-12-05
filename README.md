@@ -3,8 +3,12 @@
 Academic Formula 1 team classification from images and generated descriptions.
 The primary requirements are in `DeepLearning-Project-2025.pdf`.
 
-Only the reproducible foundation is implemented in this change. Dataset curation,
-caption benchmarking/generation and model training are later roadmap work.
+The reproducible foundation and dataset curation commands are implemented.
+Caption benchmarking/generation and model training remain later roadmap work.
+See [dataset curation workflow](docs/dataset-curation.md) for commands, configurable
+quality defaults, review provenance and grouped release validation.
+The [real-data curation results](docs/dataset-curation-results.md) record measured
+counts, sampled QA, split support and remaining limitations.
 
 ## Environment
 

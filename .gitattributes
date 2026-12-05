@@ -1,0 +1,3 @@
+
+# Preserve frozen manifest bytes and SHA-256 identities on Windows.
+data/manifests/** -text

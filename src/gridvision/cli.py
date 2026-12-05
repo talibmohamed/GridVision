@@ -16,6 +16,18 @@ def main(argv: list[str] | None = None) -> int:
         "doctor", help="Inspect the environment and optionally verify CUDA"
     )
     smoke_parser = commands.add_parser("smoke", help="Run a synthetic foundation check")
+    dataset_parser = commands.add_parser(
+        "dataset", help="Inspect, curate and validate real datasets"
+    )
+    dataset_commands = dataset_parser.add_subparsers(dest="dataset_command", required=True)
+    dataset_stages = []
+    for stage in ("inspect", "review", "finalize", "validate"):
+        stage_parser = dataset_commands.add_parser(stage)
+        stage_parser.add_argument("--project-root", type=Path, default=Path.cwd())
+        stage_parser.add_argument("--config", default="configs/dataset.yaml")
+        if stage == "validate":
+            stage_parser.add_argument("--release", type=Path, required=True)
+        dataset_stages.append(stage_parser)
     for command in (validate, doctor, smoke_parser):
         command.add_argument("--project-root", type=Path, default=Path.cwd())
         command.add_argument("--config", default="configs/default.yaml")
@@ -26,6 +38,26 @@ def main(argv: list[str] | None = None) -> int:
         from gridvision.config import load_config
 
         config = load_config(args.project_root, args.config)
+        if args.command == "dataset":
+            from gridvision.data.pipeline import (
+                finalize_dataset,
+                inspect_dataset,
+                validate_dataset,
+            )
+            from gridvision.runtime import run_context
+
+            with run_context(config, list(argv) if argv is not None else sys.argv[1:]) as run:
+                run.logger.info("Dataset stage: %s", args.dataset_command)
+                if args.dataset_command in ("inspect", "review"):
+                    result = inspect_dataset(config)
+                elif args.dataset_command == "finalize":
+                    result = finalize_dataset(config)
+                else:
+                    result = validate_dataset(config, args.release)
+                    print(json.dumps(result, indent=2))
+                run.metadata["dataset_status"] = result.get("status", "inspected")
+                run.logger.info("Dataset stage completed: %s", result.get("status", "inspected"))
+            return 2 if result.get("status") == "blocked" else 0
         if args.command == "config":
             print(json.dumps(config.as_dict(), indent=2))
             return 0

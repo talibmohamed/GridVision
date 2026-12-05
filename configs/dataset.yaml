@@ -1,0 +1,29 @@
+schema_version: 1
+seed: 42
+device: cpu
+determinism: relaxed
+raw_roots:
+  - data/raw/F1 Car Teams.v1i.folder
+  - data/raw/Formula One Car Detection.v3i.yolov8
+run_root: runs
+log_level: INFO
+curation:
+  work_dir: data/interim/curation
+  processed_root: data/processed
+  manifest_root: data/manifests
+  review_file: data/reviews/curation.jsonl
+  coordinate_tolerance: 0.005
+  padding: 0.05
+  min_side: 64
+  min_area_fraction: 0.01
+  boundary_pixels: 1
+  max_clip_loss: 0.10
+  other_team_fraction: 0.10
+  hash_distance: 5
+  qa_per_class_source: 10
+  max_group_parents: 100
+  min_class_groups: 30
+  min_partition_groups: 5
+  test_fraction: 0.20
+  test_tolerance: 0.05
+  workers: 8

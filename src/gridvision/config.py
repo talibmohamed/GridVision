@@ -5,6 +5,8 @@ from pathlib import Path
 
 import yaml
 
+from gridvision.data.settings import CurationSettings
+
 RAW_ROOTS = (
     "data/raw/F1 Car Teams.v1i.folder",
     "data/raw/Formula One Car Detection.v3i.yolov8",
@@ -21,9 +23,10 @@ class Config:
     device: str = "cuda"
     determinism: str = "relaxed"
     log_level: str = "INFO"
+    curation: CurationSettings | None = None
 
     def as_dict(self) -> dict:
-        return {
+        result = {
             "schema_version": self.schema_version,
             "seed": self.seed,
             "device": self.device,
@@ -32,6 +35,9 @@ class Config:
             "run_root": str(self.run_root),
             "log_level": self.log_level,
         }
+        if self.curation is not None:
+            result["curation"] = self.curation.as_dict()
+        return result
 
     def output_path(self, path: str | Path) -> Path:
         output = (self.project_root / path).resolve()
@@ -58,6 +64,7 @@ def load_config(project_root: str | Path, path: str | Path = "configs/default.ya
         "raw_roots",
         "run_root",
         "log_level",
+        "curation",
     }
     if unknown := data.keys() - allowed:
         raise ValueError(f"Unknown configuration fields: {sorted(map(str, unknown))}")
@@ -89,6 +96,14 @@ def load_config(project_root: str | Path, path: str | Path = "configs/default.ya
         device=data.get("device", "cuda"),
         determinism=data.get("determinism", "relaxed"),
         log_level=data.get("log_level", "INFO"),
+        curation=CurationSettings.from_dict(data["curation"]) if "curation" in data else None,
     )
     config.output_path(config.run_root)
+    if config.curation is not None:
+        for output in (
+            config.curation.work_dir,
+            config.curation.processed_root,
+            config.curation.manifest_root,
+        ):
+            config.output_path(output)
     return config

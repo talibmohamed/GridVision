@@ -1,0 +1,63 @@
+{
+  "artifact_root": "data/processed/2e499524895fae75035d0722",
+  "file_checksums": {
+    "data/manifests/2e499524895fae75035d0722/groups.jsonl": "27d1ff9f2787466cca9dc5bc8129201e308854c43dba7b4e45f4bf04de3ffe40",
+    "data/manifests/2e499524895fae75035d0722/samples.jsonl": "b24214a0d7cb88787d551bf3c705cf2b4b9c8ac691eba3638efb549cc1420ff4",
+    "data/manifests/2e499524895fae75035d0722/sources.json": "1a40cd6f0a5c9cebef7bc94f3dbcdec3b4fa1c10620636d5b5d49c5f295c4305",
+    "data/processed/2e499524895fae75035d0722/decisions.jsonl": "ed8021565b63a856ea627d4f7c5fef0bf7221ac2b68b066e28e567f9436552b8",
+    "data/processed/2e499524895fae75035d0722/input_inventory.json": "62513d109bd6bbe4282df43c0fc83590d6b67685b5225d99ffd6436bd0e9ac36",
+    "data/processed/2e499524895fae75035d0722/parents.jsonl": "68d08d6ac19d3a43963a297be3c54f77c214b5ba5d70743c7da0f3b67b23e0f2",
+    "data/processed/2e499524895fae75035d0722/relationships.npz": "7a30ad72c3c4b1bb0e10727930da858899aea8a77a4c7d77e6b8aa41ec894ce8",
+    "data/processed/2e499524895fae75035d0722/targets.jsonl": "dc2aeb9ad2acac17706e4add568795b348e1dbcbef770fc59816dfcd6b334c23"
+  },
+  "id": "2e499524895fae75035d0722",
+  "inputs": {
+    "candidate_digest": "b967d9fccd7d61ee7cad441e",
+    "decisions_digest": "e8765dc62da908e9dcfab262",
+    "group_digest": "2413d33a8f344d2b31a78a9c",
+    "implementation": {
+      "lock_digest": "9d7ff28bc78d85f2ccc4d60833d16ee9adf2f43204dbd685b99baab8098811fd",
+      "revision": "9e8402839dd825627c316e6bd316646ef1665e75",
+      "source_digest": "f36e46167b5ad6e6c5ec3db9"
+    },
+    "input_id": "61b45c7ce314c97d9e7be2b0",
+    "policy": {
+      "boundary_pixels": 1,
+      "coordinate_tolerance": 0.005,
+      "hash_distance": 5,
+      "max_clip_loss": 0.1,
+      "max_group_parents": 100,
+      "min_area_fraction": 0.01,
+      "min_class_groups": 30,
+      "min_partition_groups": 5,
+      "min_side": 64,
+      "other_team_fraction": 0.1,
+      "padding": 0.05,
+      "qa_per_class_source": 10,
+      "test_fraction": 0.2,
+      "test_tolerance": 0.05
+    },
+    "seed": 42
+  },
+  "policy": {
+    "boundary_pixels": 1,
+    "coordinate_tolerance": 0.005,
+    "hash_distance": 5,
+    "max_clip_loss": 0.1,
+    "max_group_parents": 100,
+    "min_area_fraction": 0.01,
+    "min_class_groups": 30,
+    "min_partition_groups": 5,
+    "min_side": 64,
+    "other_team_fraction": 0.1,
+    "padding": 0.05,
+    "qa_per_class_source": 10,
+    "test_fraction": 0.2,
+    "test_tolerance": 0.05
+  },
+  "selection": {
+    "chosen_holdout_candidate": 1,
+    "feasible_candidates": 5
+  },
+  "status": "validated"
+}
