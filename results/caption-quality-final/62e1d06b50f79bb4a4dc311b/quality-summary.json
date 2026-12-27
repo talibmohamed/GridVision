@@ -1,0 +1,47 @@
+{
+  "v5": {
+    "assessed": 100,
+    "accuracy_mean": 1.46,
+    "supported_detail_mean": 2.0,
+    "unsupported_captions": 99,
+    "mean_words": 95.52,
+    "lexically_usable": 100,
+    "detail_zero": 10,
+    "placeholders_captions": 61,
+    "placeholders_total": 127,
+    "racing_number_captions": 27,
+    "digit_captions": 38,
+    "new_audit_identifier_captions": 20,
+    "unique_texts": 100
+  },
+  "visual-candidate1": {
+    "assessed": 100,
+    "accuracy_mean": 1.86,
+    "supported_detail_mean": 1.83,
+    "unsupported_captions": 73,
+    "mean_words": 53.88,
+    "lexically_usable": 100,
+    "detail_zero": 11,
+    "placeholders_captions": 0,
+    "placeholders_total": 0,
+    "racing_number_captions": 0,
+    "digit_captions": 10,
+    "new_audit_identifier_captions": 10,
+    "unique_texts": 100
+  },
+  "visual": {
+    "assessed": 100,
+    "accuracy_mean": 2.23,
+    "supported_detail_mean": 1.44,
+    "unsupported_captions": 47,
+    "mean_words": 36.15,
+    "lexically_usable": 99,
+    "detail_zero": 20,
+    "placeholders_captions": 0,
+    "placeholders_total": 0,
+    "racing_number_captions": 0,
+    "digit_captions": 0,
+    "new_audit_identifier_captions": 0,
+    "unique_texts": 99
+  }
+}

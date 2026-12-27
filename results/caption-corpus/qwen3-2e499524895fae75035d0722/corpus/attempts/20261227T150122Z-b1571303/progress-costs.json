@@ -1,0 +1,9 @@
+{
+  "complete_attempt": false,
+  "gpu_minimum_free_mib": 1108.0,
+  "gpu_total_peak_mib": 6913.0,
+  "new_image_attempts": 16440,
+  "observed_utc": "2026-12-27T19:07:03.618090+00:00",
+  "uncached_seconds": 13780.124259096803,
+  "wall_seconds_to_checkpoint": 14738.717356399982
+}

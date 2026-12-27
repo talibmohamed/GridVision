@@ -1,0 +1,35 @@
+{
+  "qwen3": [
+    "0.00.788.694 I load_tensors: offloaded 37/37 layers to GPU",
+    "0.01.874.062 I llama_kv_cache:      CUDA0 KV buffer size =   288.00 MiB",
+    "0.01.884.925 I sched_reserve:      CUDA0 compute buffer size =    32.51 MiB",
+    "0.01.884.926 I sched_reserve:  CUDA_Host compute buffer size =    13.01 MiB",
+    "0.01.930.427 I load_hparams: image_size:         768",
+    "0.02.760.425 I mtmd_backends: using CUDA0 backend",
+    "0.02.762.134 I get_dummy_batch: warmup with image size = 736 x 736",
+    "0.02.765.099 I mtmd_context:      CUDA0 compute buffer size =    80.62 MiB",
+    "0.02.765.102 I mtmd_context:        CPU compute buffer size =     6.23 MiB"
+  ],
+  "qwen25": [
+    "0.00.822.477 I load_tensors: offloaded 37/37 layers to GPU",
+    "0.01.601.357 I llama_kv_cache:      CUDA0 KV buffer size =    72.00 MiB",
+    "0.01.611.941 I sched_reserve:      CUDA0 compute buffer size =    20.63 MiB",
+    "0.01.611.942 I sched_reserve:  CUDA_Host compute buffer size =     4.51 MiB",
+    "0.01.660.688 I load_hparams: image_size:         560",
+    "0.02.958.506 I mtmd_backends: using CUDA0 backend",
+    "0.02.959.832 I get_dummy_batch: warmup with image size = 644 x 644",
+    "0.02.962.273 I mtmd_context:      CUDA0 compute buffer size =   127.14 MiB",
+    "0.02.962.277 I mtmd_context:        CPU compute buffer size =    13.32 MiB"
+  ],
+  "smol": [
+    "0.00.567.141 I load_tensors: offloaded 25/25 layers to GPU",
+    "0.01.031.949 I llama_kv_cache:      CUDA0 KV buffer size =   384.00 MiB",
+    "0.01.039.140 I sched_reserve:      CUDA0 compute buffer size =    16.50 MiB",
+    "0.01.039.141 I sched_reserve:  CUDA_Host compute buffer size =     4.50 MiB",
+    "0.01.085.037 I load_hparams: image_size:         384",
+    "0.01.931.599 I mtmd_backends: using CUDA0 backend",
+    "0.01.932.540 I get_dummy_batch: warmup with image size = 384 x 384",
+    "0.01.933.833 I mtmd_context:      CUDA0 compute buffer size =    21.58 MiB",
+    "0.01.933.837 I mtmd_context:        CPU compute buffer size =     1.69 MiB"
+  ]
+}

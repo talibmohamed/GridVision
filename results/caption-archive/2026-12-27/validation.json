@@ -1,0 +1,27 @@
+{
+  "archive": "openspec/changes/archive/2026-12-27-generate-local-image-captions",
+  "authorization": "User explicitly approved archive and sync with two historical tasks unexecuted/superseded for production selection; neither passed",
+  "cnn_implementation_started": false,
+  "completed_corpus_evidence_files_reverified": 90,
+  "completion_marker_sha256": "645c7cc55d222bf0316977131ef8803d8382fb256033ba3c0f9b98ac962ae8c2",
+  "corpus_and_validation_hashes_preserved": true,
+  "dataset_and_partitions": "unchanged; no dataset writes during archival; previous full integrity receipts preserved",
+  "earlier_evidence_files_reverified": 375,
+  "exact_delta_to_main_sync_verified": true,
+  "frozen_release": "2e499524895fae75035d0722",
+  "local_only_artifacts": "Full production caption exports, verbose server logs, image sheets, raw/processed datasets, caches, downloaded models/runtime and virtual environments retained locally; not staged",
+  "strict_validation": {
+    "all_main_specs_passed": 9,
+    "caption_change_before_move": "passed",
+    "failed": 0
+  },
+  "task_count": {
+    "completed": 28,
+    "historical_unexecuted": [
+      "6A.4",
+      "6A.5"
+    ],
+    "total": 30
+  },
+  "tests": "Previous final suite 68 passed / 6 GPU deselected; no code changes or inference during archival"
+}

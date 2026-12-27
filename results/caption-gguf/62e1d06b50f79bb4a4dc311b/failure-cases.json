@@ -1,0 +1,46 @@
+{
+  "decision": "stop_no_candidate_passed",
+  "loader_attempt": {
+    "model": "qwen3",
+    "stage": "before_real_image_inference",
+    "cause": "allocation evidence hidden at low logging verbosity",
+    "remedy": "diagnostic verbosity 5; same semantic generation settings",
+    "evidence": "qwen3/runtime-validation-attempt-01"
+  },
+  "degenerate_outputs": {
+    "model": "qwen25",
+    "pilot_indices": [
+      91,
+      99
+    ],
+    "actual_text": "preserved in raw response records; repeated G characters",
+    "finish_reason": "length",
+    "cause": "unresolved; no causal ablation performed"
+  },
+  "identifier_violations": {
+    "model": "smol",
+    "pilot_indices": [
+      37,
+      59,
+      70
+    ],
+    "details": [
+      "racing number 18",
+      "racing number 9",
+      "branding/OCR Chocarik missed by frozen lexicon"
+    ]
+  },
+  "confirmation": {
+    "reserved": 20,
+    "executed": 0,
+    "reason": "no screen winner; no tuning or reranking on confirmation"
+  },
+  "new_real_image_calls": {
+    "scored": 60,
+    "unscored_warmups": 3,
+    "test": 0,
+    "confirmation": 0
+  },
+  "full_generation": false,
+  "production_accepted": false
+}

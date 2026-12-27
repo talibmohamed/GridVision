@@ -4,7 +4,9 @@ Academic Formula 1 team classification from images and generated descriptions.
 The primary requirements are in `DeepLearning-Project-2025.pdf`.
 
 The reproducible foundation and dataset curation commands are implemented.
-Caption benchmarking/generation and model training remain later roadmap work.
+The frozen Qwen3 synthetic caption corpus is generated; see the
+[corpus validation and results report](docs/caption-corpus.md) and
+[caption workflow](docs/caption-workflow.md). Neural classifier training awaits approval.
 See [dataset curation workflow](docs/dataset-curation.md) for commands, configurable
 quality defaults, review provenance and grouped release validation.
 The [real-data curation results](docs/dataset-curation-results.md) record measured
@@ -111,4 +113,16 @@ with `ruff check . --fix` and `ruff format .` through uv.
 See [development conventions and approved roadmap](docs/development.md).
 The approved foundation change is archived at
 `openspec/changes/archive/2026-12-04-establish-reproducible-foundation/`.
-Its requirements are synchronized into `openspec/specs/`. The next change has not started.
+Its requirements are synchronized into `openspec/specs/`. Foundation and dataset
+curation are archived. The caption change is archived at
+`openspec/changes/archive/2026-12-27-generate-local-image-captions/`, with its
+specifications synchronized and the two unexecuted historical conditional tasks preserved. The
+[saved-pilot assessment](docs/caption-quality-final.md) stopped Florence generation;
+the [bounded quantized benchmark](docs/caption-gguf-benchmark.md) also found no
+candidate passing all quality gates. The isolated portable CUDA backend leaves the
+Python lock unchanged. A separately approved [text feasibility diagnostic](docs/caption-text-feasibility.md)
+obtained macro-F1 0.769 for Qwen3 and 0.660 for Florence v6 on 1,000 grouped
+development samples. Following explicit utility-based acceptance and a final reserved
+confirmation, the exact Qwen3 policy produced all 18,099 captions. Earlier quality
+failures remain preserved; operational coverage does not establish semantic perfection. See the
+[caption workflow](docs/caption-workflow.md) for commands and authorization boundaries.

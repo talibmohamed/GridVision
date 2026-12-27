@@ -1,0 +1,23 @@
+
+==============NVSMI LOG==============
+
+Timestamp                                 : Sat Dec 12 22:26:37 2026
+Driver Version                            : 576.52
+CUDA Version                              : 12.9
+
+Attached GPUs                             : 1
+GPU 00000000:01:00.0
+    FB Memory Usage
+        Total                             : 8192 MiB
+        Reserved                          : 172 MiB
+        Used                              : 1993 MiB
+        Free                              : 6028 MiB
+    BAR1 Memory Usage
+        Total                             : 8192 MiB
+        Used                              : 8164 MiB
+        Free                              : 28 MiB
+    Conf Compute Protected Memory Usage
+        Total                             : N/A
+        Used                              : N/A
+        Free                              : N/A
+

@@ -1,0 +1,20 @@
+1|2,2,1,0|3,1,0,0|V5 curved roofline/tread and race number are problematic; v6 preserves accurate red/black colors only.
+6|0,0,1,1|0,0,1,1|Both describe a flower rather than the tiny vehicle fragment.
+11|2,3,1,0|2,3,1,0|Visible black/white and wheels/wings supported; photograph origin not established; v5 also contains numbers/placeholders.
+20|0,0,1,1|0,0,1,1|Keyboard/hand subject in v5 and keyboard in v6 are incorrect.
+21|2,2,1,0|3,1,0,0|V5 driver intent/blue helmet not established; v6 correctly retains blue foreground and orange background car.
+27|0,0,1,1|0,0,1,1|Tire fragment described as chair/table/light source; v6 retains sole-light-source assertion.
+31|2,3,1,0|2,3,1,0|Green/black industrial display visible; several other cars and exact windows not established under either policy.
+37|1,3,1,0|0,0,0,0|V5 AMG identity/motion not supported and leaves identifiers; v6 is empty.
+41|2,3,1,0|3,1,0,0|V5 adds unestablished race-event context; v6 red car, grass and spectators supported.
+48|0,0,1,1|2,0,0,0|V5 distressed-face narrative wrong; v6 generic blur statement gives no car information.
+59|0,0,1,1|0,0,1,1|Both preserve wrong panda-face subject.
+60|0,1,1,1|2,0,1,0|V5 collision/prone driver false; v6 drops that but fence/setting uncertain and loses colors.
+69|0,0,1,1|0,0,1,1|Both retain wrong person/flower narrative for blurred car crop.
+70|0,1,1,1|0,1,1,1|Upside-down car still described as airborne, with front/rear confusion.
+71|2,2,1,0|3,2,0,0|V5 infers speed/motion and gradient context; v6 coarse black low-profile car supported.
+78|2,2,1,0|3,1,0,0|V5 camera/motion assertions not established; v6 black/green car supported.
+81|2,3,1,0|2,2,1,0|Rear wing having two tires is a component attribution error retained by v6.
+87|0,0,1,1|0,0,1,1|Both retain wrong glass-jar/candle subject.
+91|2,3,1,0|2,3,1,0|Blue display car supported; red rim/body accents and exact floor details not established.
+99|1,1,1,0|3,1,0,0|V5 exact suit/helmet and turn claims not visible; v6 accurate generic blue car.

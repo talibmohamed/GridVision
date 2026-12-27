@@ -1,0 +1,5 @@
+{
+  "cudaRuntimeGetVersion": 12040,
+  "status": 0,
+  "method": "separate process loads pinned portable cudart DLL; no torch import"
+}

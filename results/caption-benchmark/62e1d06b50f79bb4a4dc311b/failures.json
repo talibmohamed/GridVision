@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "quality",
+    "experiment": "BLIP greedy96",
+    "observation": "Generic captions, repeated names and seven unusable cleaned rows; generation itself succeeded 100/100."
+  },
+  {
+    "kind": "quality",
+    "experiment": "Florence detailed task",
+    "observation": "Frequent invented drivers, events, signage and model identities; original raw text retained."
+  },
+  {
+    "kind": "quality",
+    "experiment": "Florence Large more-detailed96",
+    "observation": "81/100 outputs reached token limit; motivated separate 160-token experiment."
+  },
+  {
+    "kind": "quality",
+    "experiment": "Florence Large more-detailed160",
+    "observation": "5/100 outputs still reached token limit; richer visual detail carries unsupported facts."
+  },
+  {
+    "kind": "feasibility",
+    "experiment": "Qwen3B",
+    "observation": "Skipped preflight: checkpoint bytes exceed measured free dedicated GPU memory; no inference/OOM claim."
+  },
+  {
+    "kind": "implementation test",
+    "experiment": "cache timing fixture",
+    "observation": "Very fast fake batches exposed zero duration with coarse monotonic clock; switched future instrumentation to perf_counter; original positive real measurements unchanged."
+  }
+]

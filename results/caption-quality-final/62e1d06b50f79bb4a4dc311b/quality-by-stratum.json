@@ -1,0 +1,246 @@
+{
+  "team": {
+    "alfaromeo": {
+      "v5": {
+        "count": 10,
+        "accuracy": 1.5,
+        "detail": 2.1,
+        "unsupported": 10
+      },
+      "visual-candidate1": {
+        "count": 10,
+        "accuracy": 1.9,
+        "detail": 1.8,
+        "unsupported": 9
+      },
+      "visual": {
+        "count": 10,
+        "accuracy": 2.6,
+        "detail": 1.7,
+        "unsupported": 2
+      }
+    },
+    "alphatauri": {
+      "v5": {
+        "count": 10,
+        "accuracy": 1.4,
+        "detail": 1.8,
+        "unsupported": 9
+      },
+      "visual-candidate1": {
+        "count": 10,
+        "accuracy": 2.2,
+        "detail": 1.7,
+        "unsupported": 4
+      },
+      "visual": {
+        "count": 10,
+        "accuracy": 2.5,
+        "detail": 1.5,
+        "unsupported": 3
+      }
+    },
+    "alpine": {
+      "v5": {
+        "count": 10,
+        "accuracy": 1.5,
+        "detail": 2.1,
+        "unsupported": 10
+      },
+      "visual-candidate1": {
+        "count": 10,
+        "accuracy": 1.9,
+        "detail": 2.0,
+        "unsupported": 8
+      },
+      "visual": {
+        "count": 10,
+        "accuracy": 2.2,
+        "detail": 1.6,
+        "unsupported": 5
+      }
+    },
+    "astonmartin": {
+      "v5": {
+        "count": 10,
+        "accuracy": 1.6,
+        "detail": 2.4,
+        "unsupported": 10
+      },
+      "visual-candidate1": {
+        "count": 10,
+        "accuracy": 1.8,
+        "detail": 2.3,
+        "unsupported": 9
+      },
+      "visual": {
+        "count": 10,
+        "accuracy": 2.1,
+        "detail": 1.8,
+        "unsupported": 6
+      }
+    },
+    "ferrari": {
+      "v5": {
+        "count": 10,
+        "accuracy": 1.4,
+        "detail": 2.1,
+        "unsupported": 10
+      },
+      "visual-candidate1": {
+        "count": 10,
+        "accuracy": 1.9,
+        "detail": 1.7,
+        "unsupported": 6
+      },
+      "visual": {
+        "count": 10,
+        "accuracy": 2.3,
+        "detail": 1.2,
+        "unsupported": 4
+      }
+    },
+    "haas": {
+      "v5": {
+        "count": 10,
+        "accuracy": 1.4,
+        "detail": 1.8,
+        "unsupported": 10
+      },
+      "visual-candidate1": {
+        "count": 10,
+        "accuracy": 1.8,
+        "detail": 1.6,
+        "unsupported": 7
+      },
+      "visual": {
+        "count": 10,
+        "accuracy": 2.3,
+        "detail": 1.5,
+        "unsupported": 5
+      }
+    },
+    "mclaren": {
+      "v5": {
+        "count": 10,
+        "accuracy": 1.3,
+        "detail": 1.8,
+        "unsupported": 10
+      },
+      "visual-candidate1": {
+        "count": 10,
+        "accuracy": 1.6,
+        "detail": 1.8,
+        "unsupported": 8
+      },
+      "visual": {
+        "count": 10,
+        "accuracy": 1.9,
+        "detail": 1.3,
+        "unsupported": 6
+      }
+    },
+    "mercedes": {
+      "v5": {
+        "count": 10,
+        "accuracy": 1.5,
+        "detail": 1.7,
+        "unsupported": 10
+      },
+      "visual-candidate1": {
+        "count": 10,
+        "accuracy": 1.9,
+        "detail": 1.4,
+        "unsupported": 6
+      },
+      "visual": {
+        "count": 10,
+        "accuracy": 2.3,
+        "detail": 0.9,
+        "unsupported": 3
+      }
+    },
+    "redbull": {
+      "v5": {
+        "count": 10,
+        "accuracy": 1.4,
+        "detail": 2.0,
+        "unsupported": 10
+      },
+      "visual-candidate1": {
+        "count": 10,
+        "accuracy": 1.7,
+        "detail": 1.8,
+        "unsupported": 8
+      },
+      "visual": {
+        "count": 10,
+        "accuracy": 2.2,
+        "detail": 0.9,
+        "unsupported": 5
+      }
+    },
+    "williams": {
+      "v5": {
+        "count": 10,
+        "accuracy": 1.6,
+        "detail": 2.2,
+        "unsupported": 10
+      },
+      "visual-candidate1": {
+        "count": 10,
+        "accuracy": 1.9,
+        "detail": 2.2,
+        "unsupported": 8
+      },
+      "visual": {
+        "count": 10,
+        "accuracy": 1.9,
+        "detail": 2.0,
+        "unsupported": 8
+      }
+    }
+  },
+  "source": {
+    "F1 Car Teams.v1i.folder": {
+      "v5": {
+        "count": 50,
+        "accuracy": 1.78,
+        "detail": 2.46,
+        "unsupported": 49
+      },
+      "visual-candidate1": {
+        "count": 50,
+        "accuracy": 2.14,
+        "detail": 2.24,
+        "unsupported": 35
+      },
+      "visual": {
+        "count": 50,
+        "accuracy": 2.46,
+        "detail": 1.82,
+        "unsupported": 22
+      }
+    },
+    "Formula One Car Detection.v3i.yolov8": {
+      "v5": {
+        "count": 50,
+        "accuracy": 1.14,
+        "detail": 1.54,
+        "unsupported": 50
+      },
+      "visual-candidate1": {
+        "count": 50,
+        "accuracy": 1.58,
+        "detail": 1.42,
+        "unsupported": 38
+      },
+      "visual": {
+        "count": 50,
+        "accuracy": 2.0,
+        "detail": 1.06,
+        "unsupported": 25
+      }
+    }
+  }
+}

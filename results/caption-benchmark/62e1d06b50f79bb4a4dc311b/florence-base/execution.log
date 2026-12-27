@@ -1,0 +1,51 @@
+2026-12-05 13:12:54,070 INFO gridvision.run.20261205T121253.986934Z-f2a058f7-e2bd-47af-b451-98f717c159be: Run started: seed=42 device=cuda policy=relaxed
+C:\Users\Simo\ACCESS DENIED\ISEP\Machine Learning\GridVision\.venv\Lib\site-packages\torch\jit\_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+C:\Users\Simo\ACCESS DENIED\ISEP\Machine Learning\GridVision\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:677: UserWarning: `num_beams` is set to 1. However, `early_stopping` is set to `True` -- this flag is only used in beam-based generation modes. You should set `num_beams>1` or unset `early_stopping`.
+  warnings.warn(
+{
+  "model": "florence-base",
+  "profile_id": "b47b331a4c93fcc57f9d6e4d",
+  "pilot_id": "62e1d06b50f79bb4a4dc311b",
+  "requested": 100,
+  "success": 100,
+  "cache_hits": 0,
+  "load_seconds": 1.5309999999881256,
+  "stable_batch_size": 1,
+  "probes": [
+    {
+      "batch_size": 1,
+      "status": "success",
+      "images_per_second": 2.517834662188794,
+      "peak_reserved_mib": 680.0,
+      "headroom_mib": 6468.44091796875
+    },
+    {
+      "batch_size": 2,
+      "status": "success",
+      "images_per_second": 1.8416206261500916,
+      "peak_reserved_mib": 858.0,
+      "headroom_mib": 6311.046875
+    },
+    {
+      "batch_size": 4,
+      "status": "success",
+      "images_per_second": 2.169589585974645,
+      "peak_reserved_mib": 1292.0,
+      "headroom_mib": 5999.7587890625
+    }
+  ],
+  "uncached_pilot_images": 100,
+  "uncached_pilot_seconds": 40.37499999994179,
+  "images_per_second": 2.4767801857620846,
+  "generation_seconds": 36.38000000012107,
+  "median_batch_seconds": 0.3904999999795109,
+  "p95_batch_seconds": 0.5779999999809661,
+  "peak_allocated_mib": 1087.62841796875,
+  "peak_reserved_mib": 1292.0,
+  "gpu_total_mib": 8191.5,
+  "gpu_free_after_load_mib": 6646.0,
+  "oom_events": [],
+  "status": "benchmarked"
+}
+2026-12-05 13:14:00,559 INFO gridvision.run.20261205T121253.986934Z-f2a058f7-e2bd-47af-b451-98f717c159be: Run completed

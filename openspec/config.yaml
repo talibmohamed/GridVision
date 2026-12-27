@@ -14,13 +14,27 @@ context: |
   Target Windows, RTX 3070 Laptop GPU with 8 GiB VRAM, and 32 GB RAM.
   Approved stack: Python 3.12, uv locking, CUDA PyTorch/Torchvision, scikit-learn,
   Optuna, TensorBoard. Compare ResNet18/EfficientNet-B0, GloVe LSTM/GRU and
-  feature-concatenation fusion. Benchmark BLIP Base, Florence-2 Base and Large;
-  consider Qwen2.5-VL 3B if hardware permits. Select by quality, informativeness,
-  label leakage, throughput and VRAM. No caption generator is selected yet.
+  feature-concatenation fusion. Preserve BLIP/Florence and bounded quantized
+  caption benchmarks and their failed quality gates. No additional caption models
+  or downloads are planned. The approved 1,000-group development TF-IDF diagnostic
+  yielded macro-F1 0.769 for Qwen3 and 0.660 for Florence v6; see
+  docs/caption-text-feasibility.md. The user accepted Qwen3 by downstream utility;
+  final reserved confirmation passed operational safeguards with visual errors preserved.
+  Candidate e0f830d780e0357f1ccd41e1 is frozen; all 18099 local CUDA captions are saved.
+  Final corpus integrity/results are recorded in docs/caption-corpus.md.
+  Selection considers discriminative utility, quality, identifiers, throughput and VRAM.
+  Reserved confirmation groups and held-out images remain outside this diagnostic.
   Synthetic captions are derived representations; no fusion advantage is assumed.
   Preserve the seven approved roadmap changes described in docs/development.md.
   Prefer simple modules, standard logging and focused tests. Support relaxed and
   strict determinism; record settings and limits without obstructing exploration.
+  Preserve concise milestone reports in docs/ and structured measured evidence
+  in results/: decisions, methodology/mathematics, configurations, results, figures,
+  failures, costs, selection criteria, limitations and primary references. Never
+  fabricate experiments or human review. Full/test caption generation is explicitly
+  authorized under this accepted policy; never tune on held-out captions. No neural
+  classifier training is authorized in the caption phase. The user approved archiving
+  the completed caption milestone with historical conditional tasks unexecuted.
 
 rules:
   proposal:

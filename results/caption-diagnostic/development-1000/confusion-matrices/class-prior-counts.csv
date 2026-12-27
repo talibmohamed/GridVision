@@ -1,0 +1,11 @@
+true/predicted,alfaromeo,alphatauri,alpine,astonmartin,ferrari,haas,mclaren,mercedes,redbull,williams
+alfaromeo,21,14,4,12,5,4,9,10,9,12
+alphatauri,7,14,10,9,12,11,12,9,10,6
+alpine,13,8,7,12,13,9,15,12,7,4
+astonmartin,14,13,12,4,13,9,9,9,10,7
+ferrari,7,12,8,13,7,14,12,9,5,13
+haas,8,11,12,6,9,11,15,8,14,6
+mclaren,9,17,9,10,10,10,5,12,7,11
+mercedes,15,12,7,7,6,7,10,13,9,14
+redbull,7,8,12,10,12,17,12,12,4,6
+williams,8,10,9,14,8,12,8,8,14,9

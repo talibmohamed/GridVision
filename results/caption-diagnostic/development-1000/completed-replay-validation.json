@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "existing_artifacts_preserved": {
+    "results\\caption-diagnostic\\development-1000\\qwen3\\generation.json": "3be1e7b9700cdbca16290fe64ef5e0e9c6127f92df8454ab0fdc983a049a70c5",
+    "results\\caption-diagnostic\\development-1000\\qwen3\\captions.jsonl": "4574cd406ea2476be5cee17ea97f86b5f46d3684c2ea0fe1d51ccd60cb6fa5cb",
+    "results\\caption-diagnostic\\development-1000\\qwen3\\measurements.jsonl": "0c45dd24fc104e0bb8391f01d0ff2518c2eb6f98ada998feb608368a0a1da5eb",
+    "results\\caption-diagnostic\\development-1000\\florence\\generation.json": "a8f2de648ac3e07626519d0b67963796cbaa62e08eb0ecb91df9314a77407ae4",
+    "results\\caption-diagnostic\\development-1000\\florence\\captions.jsonl": "b13306476271c0c4cbce91a5613cac5a66b2c0b83262ddd4eb4bf0c3239339a3",
+    "results\\caption-diagnostic\\development-1000\\florence\\measurements.jsonl": "52b576cb9ee615bfa1458be5e0716e011900023b772b538079f1b37105b3cfdf",
+    "results\\caption-diagnostic\\development-1000\\classification.json": "f90c1abf563c57fd68729d3bc82d0e8dcdc8d55a2f081faa1e20febcf975a52d",
+    "results\\caption-diagnostic\\development-1000\\predictions.jsonl": "f8e8b781d853ffba62aca3737b0f68330c61b8972bc8b2b5887567e2c1053d50"
+  },
+  "new_image_inferences": 0,
+  "new_model_loads": 0,
+  "new_classifier_fits": 0,
+  "method": "completed-run guards; matching saved-result hashes; offline guard test rejects adapter/server use"
+}

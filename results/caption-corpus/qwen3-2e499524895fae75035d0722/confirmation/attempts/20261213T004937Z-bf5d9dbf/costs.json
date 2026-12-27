@@ -1,0 +1,23 @@
+{
+  "cache_hits": {
+    "legacy": 0,
+    "production": 0
+  },
+  "errors": [],
+  "gpu_baseline": {
+    "driver": "576.52",
+    "free_mib": 5867.0,
+    "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "total_mib": 8192.0,
+    "used_mib": 2154.0
+  },
+  "gpu_minimum_free_mib": 2058.0,
+  "gpu_sampling_interval_seconds": 0.5,
+  "gpu_total_peak_mib": 5963.0,
+  "load_seconds": 3.0383087000009255,
+  "new_image_attempts": 20,
+  "production_accepted": false,
+  "uncached_seconds": 14.534486000004108,
+  "utc_completed": "2026-12-13T00:50:03.066914+00:00",
+  "wall_seconds": 25.03085909999936
+}

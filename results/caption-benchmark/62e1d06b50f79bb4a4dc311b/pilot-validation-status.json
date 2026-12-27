@@ -1,0 +1,14 @@
+[
+  {
+    "model": "blip-base",
+    "exit_code": 1
+  },
+  {
+    "model": "florence-base",
+    "exit_code": 0
+  },
+  {
+    "model": "florence-large",
+    "exit_code": 0
+  }
+]

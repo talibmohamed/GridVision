@@ -1,0 +1,6 @@
+{
+  "pyproject.toml": "713f8d3cbff930384f969911d4339c69fb135c5407cede93153f7a41c9bafe98",
+  "uv.lock": "6340c196bd62ffa043c5f50b91506fa6a06b9b937f9e20ad64558dbb1bef9dc8",
+  "results/caption-benchmark/62e1d06b50f79bb4a4dc311b/evidence-index.json": "a9b1d5726a80e5a4ce63b0c4376397a789458ae13dd2decd735479c962f191a7",
+  "results/caption-quality-final/62e1d06b50f79bb4a4dc311b/evidence-index.json": "596189e20e54a87da2e63926aa23849de9d9b5e7c8bfbbc6e1d3e2f1045b288c"
+}

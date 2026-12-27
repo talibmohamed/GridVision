@@ -1,0 +1,138 @@
+[
+  {
+    "path": "configs/caption-identifiers.yaml",
+    "sha256": "89adb0f5bcbf368b73e838e9c8a5a28999bf965716248af5608197ee2c032d6a"
+  },
+  {
+    "path": "configs/captions-more-detailed-160.yaml",
+    "sha256": "94c7a7ae9ecbcc72c568fd7f5c3f8b368dfbf681f19edb383c1af93aaf7adaa0"
+  },
+  {
+    "path": "configs/captions-more-detailed.yaml",
+    "sha256": "4dbbe359b4e8c83334c12d1c2557133025cbafe0a78da1e907a06bf031895e70"
+  },
+  {
+    "path": "configs/captions.yaml",
+    "sha256": "7928055514f3755fe0662d4c1d36b73760da2c1c3e20642427f8afb55876c0aa"
+  },
+  {
+    "path": "configs/dataset.yaml",
+    "sha256": "7b4780d31967502d9b1c19a1951f96f87990d8f688860884d70ce32ccda61ae2"
+  },
+  {
+    "path": "configs/default.yaml",
+    "sha256": "5cafc070047cd8b2c48ccef83ad1c71a9380f589cdcf6bfdeb9b40cb42538df0"
+  },
+  {
+    "path": "docs/caption-benchmark.md",
+    "sha256": "18901cec8931611d6ce3d7c811db3aca906c57ce21adcce71d7b4a81b71f468a"
+  },
+  {
+    "path": "docs/caption-workflow.md",
+    "sha256": "1a8a631a294ed52099582c68552c3e64938152e7c9c5ca68ff2de8570d722e4f"
+  },
+  {
+    "path": "docs/dataset-curation-results.md",
+    "sha256": "7a185b65521e6b0e738a7bed9ecddacacbd1288c7ffcc836a6ae503c13796f5e"
+  },
+  {
+    "path": "docs/dataset-curation.md",
+    "sha256": "a46c3289ac11a88d6fb0f99b6bdb866e456b879aa2f7cb4cf6c6526300433e73"
+  },
+  {
+    "path": "docs/development.md",
+    "sha256": "42349e6694dfc2de538a66e7624a2f56a6bab4746ab2d863408a2b2ca9c4378e"
+  },
+  {
+    "path": "docs/foundation-validation.md",
+    "sha256": "bf1303a3c2629686dffa7a9eeb39a1aaac83a77d7431982f396d17f8f03a3ab9"
+  },
+  {
+    "path": "openspec/changes/generate-local-image-captions/.openspec.yaml",
+    "sha256": "cd318103256715a8f4d073cba5c7e8b660d48e341b5153f9a2386e41edf43a3a"
+  },
+  {
+    "path": "openspec/changes/generate-local-image-captions/design.md",
+    "sha256": "49ea8d133be483b5a58e850661ea16c518c01ef537e85a1b57fa8cb7e2b7f506"
+  },
+  {
+    "path": "openspec/changes/generate-local-image-captions/proposal.md",
+    "sha256": "a61ff6d311ddabd1aaabf28e8a795370a0aae959106305e0cdd64f9079c5af8c"
+  },
+  {
+    "path": "openspec/changes/generate-local-image-captions/specs/caption-corpus-release/spec.md",
+    "sha256": "318f8e81b876cb7b43ce4f3e349286e05554ca784598cb8f6a2b2cf7ab29d94e"
+  },
+  {
+    "path": "openspec/changes/generate-local-image-captions/specs/caption-model-benchmark/spec.md",
+    "sha256": "056c8e3f023f8b8f0ecc8424cf6ca54db5a9ed4e0cf79c4a41f45bfb73b98a23"
+  },
+  {
+    "path": "openspec/changes/generate-local-image-captions/specs/local-caption-inference/spec.md",
+    "sha256": "c990802d4e9a7916a8f52ca5104e59b452cde0f9e9757f0cd4f3b5d6151ec1a4"
+  },
+  {
+    "path": "openspec/changes/generate-local-image-captions/tasks.md",
+    "sha256": "9ad05db07016580d1e9cc4651bc6a609cd56beaeb1aebdd1711e5fb171935ba5"
+  },
+  {
+    "path": "pyproject.toml",
+    "sha256": "713f8d3cbff930384f969911d4339c69fb135c5407cede93153f7a41c9bafe98"
+  },
+  {
+    "path": "scripts/plot_caption_benchmark.py",
+    "sha256": "28d39e09d60bdc71ab2b2cedc91094d223bd6e9e6aac7cf2589342ad4ba8c3f4"
+  },
+  {
+    "path": "src/gridvision/captions/__init__.py",
+    "sha256": "a1a1d14229064739b3019a869b22a4e370c9d19d7d1aba923fea4d46db216788"
+  },
+  {
+    "path": "src/gridvision/captions/assets.py",
+    "sha256": "7ce8a7919f315a9ab39e1215f2f204e784ff45d5528a883bf0649ef092f46985"
+  },
+  {
+    "path": "src/gridvision/captions/cleaning.py",
+    "sha256": "2c1e4bb1aaabc2bccc8acdbec2d23183f49526ed2101cf078c332e4bd99e85c3"
+  },
+  {
+    "path": "src/gridvision/captions/commands.py",
+    "sha256": "7942ba50aa1ed15bb4e53f69905510aadfbd4c74f9c0e548ca2227f3fd19333a"
+  },
+  {
+    "path": "src/gridvision/captions/inference.py",
+    "sha256": "4a6b3c9d97faba0a32259581143da1531b89e8c300c05869759afaffeddd22fe"
+  },
+  {
+    "path": "src/gridvision/captions/pilot.py",
+    "sha256": "ec8aa988269d80ba01b5c6c5bb144083220f7b81a2d8bdc64cf308081dfac948"
+  },
+  {
+    "path": "src/gridvision/captions/pipeline.py",
+    "sha256": "9cc6c4666f02b827673768931cef10ecdfde31b3eb4bae77664f59b8afd3719a"
+  },
+  {
+    "path": "src/gridvision/captions/reporting.py",
+    "sha256": "d389dcabdb583460df743de8171955b1d26188f958a1707d42a4d619776d2535"
+  },
+  {
+    "path": "src/gridvision/captions/settings.py",
+    "sha256": "ac09a7c46cb3ddde2fb11b10750e220743fa21cd6644ee4274d3810f7c84a9a6"
+  },
+  {
+    "path": "src/gridvision/cli.py",
+    "sha256": "13de4e7d2b7c71c9bf533bef63e1da416d2ba166d0c8a79f2b25c190cfbd7ae7"
+  },
+  {
+    "path": "src/gridvision/config.py",
+    "sha256": "78807068e108af8d0f46ab00ca1579f3813354284d3cf67095fe19213a7a5a6d"
+  },
+  {
+    "path": "tests/test_captions.py",
+    "sha256": "01d4c5d0bcedba2b9cf1ae8a2b6d97bce087f590647595c430980b1fa4af37cf"
+  },
+  {
+    "path": "uv.lock",
+    "sha256": "6340c196bd62ffa043c5f50b91506fa6a06b9b937f9e20ad64558dbb1bef9dc8"
+  }
+]

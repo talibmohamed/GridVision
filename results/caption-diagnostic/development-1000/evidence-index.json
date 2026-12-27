@@ -1,0 +1,470 @@
+{
+  "scope": "approved 1000-group development diagnostic; no held-out/confirmation inference or production freeze",
+  "files": [
+    {
+      "path": "caption-audit.json",
+      "bytes": 10970,
+      "sha256": "5f0c6dc2b3e897030a327d87eeb5381021464330395570b764dc273e4ca068d9"
+    },
+    {
+      "path": "checks/format.txt",
+      "bytes": 28,
+      "sha256": "543fb7a2d6f089660a463a7ad9176839c3baa73bf4a15d33ab33eb29128f500f"
+    },
+    {
+      "path": "checks/git-ignore.txt",
+      "bytes": 500,
+      "sha256": "af14a708d0ca4dc33c0713f7de976053f9f6b3fc451ec9d20d6492d682f2bfc4"
+    },
+    {
+      "path": "checks/openspec-strict.txt",
+      "bytes": 263,
+      "sha256": "ce1aaf0aedce6a5ca12d6cd10fba4f0279285a8fb82e07fe70dae17978d07fcf"
+    },
+    {
+      "path": "checks/pytest-cpu.txt",
+      "bytes": 1123,
+      "sha256": "18d01f89bd900fad176dfbb69044be32f5382a7870a1d8b2e4f39df3aaba8e62"
+    },
+    {
+      "path": "checks/ruff.txt",
+      "bytes": 20,
+      "sha256": "a4443afdcfb6d7363adb285762515ccf7cf50473b1a05c20c1a50f6bed4d26b0"
+    },
+    {
+      "path": "classification-console.txt",
+      "bytes": 661,
+      "sha256": "00ff588ae2a3d1472bd7ed03bf20f80ce6a19322292e8140db3259ee1aaad2bd"
+    },
+    {
+      "path": "classification-wall-time.json",
+      "bytes": 107,
+      "sha256": "1c196eff33c91ee1cdfd07b1eddab1b1e26a634d4cb049b1a1f6c3733ceb4175"
+    },
+    {
+      "path": "classification.json",
+      "bytes": 180906,
+      "sha256": "f90c1abf563c57fd68729d3bc82d0e8dcdc8d55a2f081faa1e20febcf975a52d"
+    },
+    {
+      "path": "completed-replay-validation.json",
+      "bytes": 1435,
+      "sha256": "e70a51a3acdfb21713acba8cefa9d96ce068ce1169c792fa3a1892a6962844fc"
+    },
+    {
+      "path": "confusion-matrices/class-prior-counts.csv",
+      "bytes": 452,
+      "sha256": "c82a4ee460447c630c5a351318e034f020f43d44e0af15b336bb7337aa7a6006"
+    },
+    {
+      "path": "confusion-matrices/class-prior-row-normalized.csv",
+      "bytes": 690,
+      "sha256": "ca09cec93204e4a996b941a284e6d47484438e889f0f4582e402840aa2e9284c"
+    },
+    {
+      "path": "confusion-matrices/florence-colors-only-counts.csv",
+      "bytes": 423,
+      "sha256": "2fd8647b4a49d12fb39cbc25362221a43a0c156e9954ed2d87875f6e3fa3842d"
+    },
+    {
+      "path": "confusion-matrices/florence-colors-only-row-normalized.csv",
+      "bytes": 681,
+      "sha256": "efa43b7d7edefb0d356088da6e163d26776a6422fb0910a0b930096162248fab"
+    },
+    {
+      "path": "confusion-matrices/florence-counts.csv",
+      "bytes": 418,
+      "sha256": "7cb7fd3b629349f6f89c483c5f09c3e426b73408a85dbf831daf2b3d31a6f305"
+    },
+    {
+      "path": "confusion-matrices/florence-row-normalized.csv",
+      "bytes": 682,
+      "sha256": "0583ef0e493e05483e46dca3e8722065a8becd632c180372efcdba316022c000"
+    },
+    {
+      "path": "confusion-matrices/florence-shuffled-counts.csv",
+      "bytes": 449,
+      "sha256": "55334683bf77866c01dfaf4638200886ce5b8754405690510a3ff72b735db7d3"
+    },
+    {
+      "path": "confusion-matrices/florence-shuffled-row-normalized.csv",
+      "bytes": 691,
+      "sha256": "6d9d0b5cbb0d39d5a52b5a509b06a77daed4694bcf6c5d3a87d640a43a0d1b9e"
+    },
+    {
+      "path": "confusion-matrices/majority-counts.csv",
+      "bytes": 420,
+      "sha256": "fe665156433a7edccb2d545f6e77c9293b0ea2693b42999529c1a1f9ab65748e"
+    },
+    {
+      "path": "confusion-matrices/majority-row-normalized.csv",
+      "bytes": 620,
+      "sha256": "c70a0b273307ffadff4efb3b54b84bc288fd95647c7da8e1179924d082d28d72"
+    },
+    {
+      "path": "confusion-matrices/qwen3-colors-only-counts.csv",
+      "bytes": 417,
+      "sha256": "d5f6f245fb655eb5fab69a37889619e047f285527f0281b5e752150ba33b3d20"
+    },
+    {
+      "path": "confusion-matrices/qwen3-colors-only-row-normalized.csv",
+      "bytes": 667,
+      "sha256": "c83fb86a21104572fb09e374732ffbce435ecb2ba5655cd022f40055887ed76c"
+    },
+    {
+      "path": "confusion-matrices/qwen3-counts.csv",
+      "bytes": 417,
+      "sha256": "921a57f8f2d4dcbb7f4f6ef207995ef4f15d5f2566f8daf374b37756ab338765"
+    },
+    {
+      "path": "confusion-matrices/qwen3-row-normalized.csv",
+      "bytes": 672,
+      "sha256": "4a62555cd9dc9d4983a3baac029eefd7d1e835ad0417fee9a1c1eb4d5ebccc67"
+    },
+    {
+      "path": "confusion-matrices/qwen3-shuffled-counts.csv",
+      "bytes": 448,
+      "sha256": "23c9b9986c902f51e8a0d0ddc1bcec184d96a85724accad6096798463a209d7a"
+    },
+    {
+      "path": "confusion-matrices/qwen3-shuffled-row-normalized.csv",
+      "bytes": 689,
+      "sha256": "d640a5d85c62054d7adb864ef1e069b5af67196618b6073dd2ff18fbf32bc1aa"
+    },
+    {
+      "path": "confusion-matrices/uniform-counts.csv",
+      "bytes": 457,
+      "sha256": "ecf3f5d3e49292fb8737659d2c532e538027fd92bfaee5d8b0d3e24ba7e9b252"
+    },
+    {
+      "path": "confusion-matrices/uniform-row-normalized.csv",
+      "bytes": 683,
+      "sha256": "93d8a4f62d47109bf36951e8830f251455934f658569a3dee6cb2720743a0b7c"
+    },
+    {
+      "path": "effective-classifier-settings.json",
+      "bytes": 949,
+      "sha256": "5f612dbdb3d21da56e5b555a4acd656736c42953b98c28de751b0305ac57eec6"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 394,
+      "sha256": "ac9df3fb2228559613733f8b6d163624e203a7e67a50b75b327a4e788e7b0ea2"
+    },
+    {
+      "path": "figures/confusion-matrices.pdf",
+      "bytes": 26359,
+      "sha256": "c511d0ad4644a41c1eebc88e80ae9c18f4112a7205057c2d96e706556c52a8a6"
+    },
+    {
+      "path": "figures/confusion-matrices.png",
+      "bytes": 139828,
+      "sha256": "98cb8d883b0e5850e64bc5407964cb789f1b62c0473bb8148931d9083f414035"
+    },
+    {
+      "path": "figures/confusion-matrices.svg",
+      "bytes": 115992,
+      "sha256": "49ab88f7131ad1d6ada8ccf82c69afd5f311baab5abbf343c936b867cbd715f4"
+    },
+    {
+      "path": "figures/diagnostic-controls.pdf",
+      "bytes": 16005,
+      "sha256": "0c9fba5058568156c4642b8fd5d950cb45c6a740e14de094955d7bec3d66ea15"
+    },
+    {
+      "path": "figures/diagnostic-controls.png",
+      "bytes": 85372,
+      "sha256": "36f738be2fb0fdbebc60497afe8b3dfb2c2c6127814fda46bab7a75bdd2ebc89"
+    },
+    {
+      "path": "figures/diagnostic-controls.svg",
+      "bytes": 46901,
+      "sha256": "9e11ba01058a614c4486c409c90f142b262be359e75e565a174b9f1343d2e019"
+    },
+    {
+      "path": "florence/captions.jsonl",
+      "bytes": 3464131,
+      "sha256": "b13306476271c0c4cbce91a5613cac5a66b2c0b83262ddd4eb4bf0c3239339a3"
+    },
+    {
+      "path": "florence/generation.json",
+      "bytes": 914,
+      "sha256": "a8f2de648ac3e07626519d0b67963796cbaa62e08eb0ecb91df9314a77407ae4"
+    },
+    {
+      "path": "florence/gpu-samples.jsonl",
+      "bytes": 133032,
+      "sha256": "30df5841d5d6d2ea1430bfafa00e9a0e0f4a79402d859e6853e8e30cbc21ccdc"
+    },
+    {
+      "path": "florence/measurements.jsonl",
+      "bytes": 86594,
+      "sha256": "52b576cb9ee615bfa1458be5e0716e011900023b772b538079f1b37105b3cfdf"
+    },
+    {
+      "path": "florence/profile.json",
+      "bytes": 4221,
+      "sha256": "817c84f063cf202c33f56f9b0278ce69ee2375f0ebcff444d32b57978c35ff9d"
+    },
+    {
+      "path": "florence/warmup.json",
+      "bytes": 58,
+      "sha256": "cb0e988c3f3f3e2462210bcd877bb9f37323976d5ea9d0d04312e1155a76312f"
+    },
+    {
+      "path": "florence-console.txt",
+      "bytes": 2296,
+      "sha256": "a9b90724f265e86817b7e58da71596a30dccd7feac9ba7bcea061eaf28b65ea5"
+    },
+    {
+      "path": "images/representative-oof.jpg",
+      "bytes": 497398,
+      "sha256": "f4e5932d2fa10447b71763dad67a20435a2d740a0d86425aca5ef06a5a155b1d"
+    },
+    {
+      "path": "independent-validation.json",
+      "bytes": 343,
+      "sha256": "d7f1c1cbe915f9abe8299b3737c7bea00dd82d5a0d340499f8f708d567cbcc44"
+    },
+    {
+      "path": "influential-features.jsonl",
+      "bytes": 52731,
+      "sha256": "013cf4939fc57fd8c1d06b1f5ab8272c2f1ebcd52a3e285508472378ef8b34ab"
+    },
+    {
+      "path": "metrics.csv",
+      "bytes": 1076,
+      "sha256": "ff972b4270e6cdee5cdf3f7735cee2b35674bd2d7fee214c0337f602174be407"
+    },
+    {
+      "path": "milestone-summary.json",
+      "bytes": 1051,
+      "sha256": "f139334e18af62caae5c79d694855ee177ee9fbcb156ef71f57ff31836eb3c0b"
+    },
+    {
+      "path": "per-class.csv",
+      "bytes": 1348,
+      "sha256": "51a9c05ce5e52c1e269b90802eac09935079ba51503def4ec2f2e18990679578"
+    },
+    {
+      "path": "population-context.json",
+      "bytes": 351,
+      "sha256": "9e57a86b8aa08aac4fd21ec61d05974f54772dbeaecb1d1566898cd7172e004d"
+    },
+    {
+      "path": "predictions.jsonl",
+      "bytes": 2841756,
+      "sha256": "f8e8b781d853ffba62aca3737b0f68330c61b8972bc8b2b5887567e2c1053d50"
+    },
+    {
+      "path": "protocol.json",
+      "bytes": 44849,
+      "sha256": "06e449f5fd1a449e029bea6a8fd9b00fdee3c21fc6c15e9923af259dfa6935be"
+    },
+    {
+      "path": "qwen3/captions.jsonl",
+      "bytes": 2433318,
+      "sha256": "4574cd406ea2476be5cee17ea97f86b5f46d3684c2ea0fe1d51ccd60cb6fa5cb"
+    },
+    {
+      "path": "qwen3/generation.json",
+      "bytes": 898,
+      "sha256": "3be1e7b9700cdbca16290fe64ef5e0e9c6127f92df8454ab0fdc983a049a70c5"
+    },
+    {
+      "path": "qwen3/gpu-samples.jsonl",
+      "bytes": 223409,
+      "sha256": "275cc34a62acf20fe2aa6931f0a5df32bb2c84d4107d1f515b0d4c9cd612c43b"
+    },
+    {
+      "path": "qwen3/measurements.jsonl",
+      "bytes": 90706,
+      "sha256": "0c45dd24fc104e0bb8391f01d0ff2518c2eb6f98ada998feb608368a0a1da5eb"
+    },
+    {
+      "path": "qwen3/profile.json",
+      "bytes": 8122,
+      "sha256": "f02f95007915444692b207bc28a4a4001b8f4a47b598623759ca99d53a9d5637"
+    },
+    {
+      "path": "qwen3/server-properties.json",
+      "bytes": 8174,
+      "sha256": "a91a35fe0af841acc5a09db60c8b552b2bf54c4532713d56f9b2b592e634496c"
+    },
+    {
+      "path": "qwen3/server.log",
+      "bytes": 92443814,
+      "sha256": "21875ca83a48a23bb9481a81fd541498455b1049560a07ff6982a2f162937597"
+    },
+    {
+      "path": "qwen3/warmup.json",
+      "bytes": 1357,
+      "sha256": "59e3227a5b12da47d59b5ff53d20db7de85bf2551d36bb595c471c2a862b3217"
+    },
+    {
+      "path": "qwen3-console.txt",
+      "bytes": 2135,
+      "sha256": "8d15fdcb05557badeb1e3d749f30018b3e1ed13d44011c16c816511a115a3c0c"
+    },
+    {
+      "path": "samples.jsonl",
+      "bytes": 725911,
+      "sha256": "2c38fab485bbc4e4d5d9350bbc98a36d1631795cadfb9d01ac7113b8c7e4da40"
+    },
+    {
+      "path": "source/caption-diagnostic.yaml.txt",
+      "bytes": 851,
+      "sha256": "13291c67c9ac092f42ecccf11374c8efa4154257b3300c68b42c461c7a944bff"
+    },
+    {
+      "path": "source/diagnostic-at-generation-start.py.txt",
+      "bytes": 14075,
+      "sha256": "f8df90a939faaa18b198159eaf0f862f66096dad972ef04606f6810578873b84"
+    },
+    {
+      "path": "source/diagnostic.py.txt",
+      "bytes": 14483,
+      "sha256": "d8603c0add1551bc9c40d261c63f9dfe9401c4ceb6fd504bf81f9b4d5af42b4d"
+    },
+    {
+      "path": "source/diagnostic_inference-executed.py.txt",
+      "bytes": 12229,
+      "sha256": "a6391bfb21a532be684585dfd36b5edf69b265fba44d491e8b5ed44d1c2ce914"
+    },
+    {
+      "path": "source/diagnostic_inference.py.txt",
+      "bytes": 12748,
+      "sha256": "bb9b944649420e05d09afb6a013a548bff1cbbbf7d0c676e4e44e980a49a2acf"
+    },
+    {
+      "path": "source/milestone-report.md.txt",
+      "bytes": 23777,
+      "sha256": "184818c702361b00e6379760c78316f26f36551eea825db7d16d613bb3c598d4"
+    },
+    {
+      "path": "source/openspec-design.md.txt",
+      "bytes": 47391,
+      "sha256": "25f79c2ec0f35ffc0c10acf9f2be1e727274be74a672f7f8409c093e748b7d19"
+    },
+    {
+      "path": "source/openspec-proposal.md.txt",
+      "bytes": 7614,
+      "sha256": "5d723847f22da837cb8ad3c417e5cf0a82e325172aecf0f080e45b6ab7e194a7"
+    },
+    {
+      "path": "source/openspec-tasks.md.txt",
+      "bytes": 15891,
+      "sha256": "34ef388fd23ecbe63bc3239ad551751b9d8e8980f5feb8ae971a85ced07419ab"
+    },
+    {
+      "path": "source/report_caption_diagnostic.py.txt",
+      "bytes": 16093,
+      "sha256": "3b33d6da0c32b43f2589f06396413f09f0d4c0a47f25f4ab552657a98b77838d"
+    },
+    {
+      "path": "source/test_caption_diagnostic.py.txt",
+      "bytes": 3336,
+      "sha256": "566a0244ee0a168af1cab4c6a3a8e86993f6b9fd3e820ededac1a12ecaa4c736"
+    },
+    {
+      "path": "source-stratified-metrics.json",
+      "bytes": 74947,
+      "sha256": "e1d5ff4bb5fa8e9a993f4737a59b9da8d4ae2319deb7d0e843a9ccf9c35d5496"
+    },
+    {
+      "path": "validation-console.txt",
+      "bytes": 2925,
+      "sha256": "4c8eafa221d0ccfe02bf07a6ef6810d5c875e989c3f34c730b7766e5e4cad52b"
+    },
+    {
+      "path": "vocabularies/florence-colors-only-fold0.json",
+      "bytes": 25215,
+      "sha256": "0cbd93f5a97a8047a7bffc21085eb5dbad134b9ac0d258894afa73e7b43e95e2"
+    },
+    {
+      "path": "vocabularies/florence-colors-only-fold1.json",
+      "bytes": 25143,
+      "sha256": "89a8beb2d7d792ffb16f453da0143337e639230516c883e7c5023a493992a4c6"
+    },
+    {
+      "path": "vocabularies/florence-colors-only-fold2.json",
+      "bytes": 25184,
+      "sha256": "1949e0b7c9c06720a6ea68d39e137d16a9894cc8316fbb8d838996084d1eb7c2"
+    },
+    {
+      "path": "vocabularies/florence-fold0.json",
+      "bytes": 70530,
+      "sha256": "0915112b7c326508c1c4da6258fee28f583aea65d493a6a3aef32641b507e08a"
+    },
+    {
+      "path": "vocabularies/florence-fold1.json",
+      "bytes": 70264,
+      "sha256": "9b99b4494b9286eefcb86e2d5a2ffeef0a68b4c2c477155d755db1b88a590990"
+    },
+    {
+      "path": "vocabularies/florence-fold2.json",
+      "bytes": 70539,
+      "sha256": "748d9dc0fd53a3e5716c6fdbb04bd10064df9669e79b65bfdac632f6fa6ef5a0"
+    },
+    {
+      "path": "vocabularies/florence-shuffled-fold0.json",
+      "bytes": 70530,
+      "sha256": "0915112b7c326508c1c4da6258fee28f583aea65d493a6a3aef32641b507e08a"
+    },
+    {
+      "path": "vocabularies/florence-shuffled-fold1.json",
+      "bytes": 70264,
+      "sha256": "9b99b4494b9286eefcb86e2d5a2ffeef0a68b4c2c477155d755db1b88a590990"
+    },
+    {
+      "path": "vocabularies/florence-shuffled-fold2.json",
+      "bytes": 70539,
+      "sha256": "748d9dc0fd53a3e5716c6fdbb04bd10064df9669e79b65bfdac632f6fa6ef5a0"
+    },
+    {
+      "path": "vocabularies/qwen3-colors-only-fold0.json",
+      "bytes": 25551,
+      "sha256": "54a290c2cb1ed30e40f15b4f2b326ca55fe0e8534b2e3f7df23cbfa582a815c1"
+    },
+    {
+      "path": "vocabularies/qwen3-colors-only-fold1.json",
+      "bytes": 25749,
+      "sha256": "1bc25fbb44d46d05b6b1d295ae649ad3ecf22f252f45a0e2ceebd701f2ebc615"
+    },
+    {
+      "path": "vocabularies/qwen3-colors-only-fold2.json",
+      "bytes": 25619,
+      "sha256": "a673a22cfb2ef591a7f2517215dcc62e3ac749c9bca95ed07819bbf36ab1eeb3"
+    },
+    {
+      "path": "vocabularies/qwen3-fold0.json",
+      "bytes": 81571,
+      "sha256": "ca2ff4e98aefecab03f330f38ecf6436bd7671db954beebac6f7c6d9f5eeef89"
+    },
+    {
+      "path": "vocabularies/qwen3-fold1.json",
+      "bytes": 82235,
+      "sha256": "070a12bae5da5fb928228ac69022a388f1017754901f96e55bf754fde2621045"
+    },
+    {
+      "path": "vocabularies/qwen3-fold2.json",
+      "bytes": 82680,
+      "sha256": "3220cca5973d6213729d1bf46dc1f69ac635f7b9ec3a11a814a9724a3865293d"
+    },
+    {
+      "path": "vocabularies/qwen3-shuffled-fold0.json",
+      "bytes": 81571,
+      "sha256": "ca2ff4e98aefecab03f330f38ecf6436bd7671db954beebac6f7c6d9f5eeef89"
+    },
+    {
+      "path": "vocabularies/qwen3-shuffled-fold1.json",
+      "bytes": 82235,
+      "sha256": "070a12bae5da5fb928228ac69022a388f1017754901f96e55bf754fde2621045"
+    },
+    {
+      "path": "vocabularies/qwen3-shuffled-fold2.json",
+      "bytes": 82680,
+      "sha256": "3220cca5973d6213729d1bf46dc1f69ac635f7b9ec3a11a814a9724a3865293d"
+    }
+  ]
+}

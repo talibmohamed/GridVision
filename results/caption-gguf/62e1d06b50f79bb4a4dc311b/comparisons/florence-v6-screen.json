@@ -1,0 +1,21 @@
+{
+  "abstentions": 0,
+  "assessable": 14,
+  "empty": 1,
+  "major_errors": 7,
+  "manual_identifier_captions": 0,
+  "mean_accuracy_all": 1.5,
+  "mean_accuracy_assessable": 2,
+  "mean_detail_all": 0.95,
+  "mean_detail_assessable": 1.3571428571428572,
+  "mean_words": 32.9,
+  "model": "florence-v6",
+  "production_accepted": false,
+  "raw_identifier_or_number_flags": 1,
+  "reviewed": 20,
+  "stage": "screen",
+  "unique_captions": 20,
+  "unsupported_assertion_captions": 12,
+  "useful_assessable": 10,
+  "useful_total": 10
+}

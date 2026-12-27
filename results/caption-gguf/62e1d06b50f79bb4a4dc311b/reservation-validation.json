@@ -1,0 +1,24 @@
+{
+  "confirmation_groups": 20,
+  "confirmation_pixels_decoded": 0,
+  "development_only": true,
+  "overlap": 0,
+  "pilot_groups": 100,
+  "screen_class_counts": {
+    "alfaromeo": 2,
+    "alphatauri": 2,
+    "alpine": 2,
+    "astonmartin": 2,
+    "ferrari": 2,
+    "haas": 2,
+    "mclaren": 2,
+    "mercedes": 2,
+    "redbull": 2,
+    "williams": 2
+  },
+  "screen_groups": 20,
+  "screen_source_counts": {
+    "F1 Car Teams.v1i.folder": 8,
+    "Formula One Car Detection.v3i.yolov8": 12
+  }
+}

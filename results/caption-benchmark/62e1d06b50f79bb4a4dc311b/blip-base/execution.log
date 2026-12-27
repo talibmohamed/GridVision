@@ -1,0 +1,47 @@
+2026-12-05 13:12:28,807 INFO gridvision.run.20261205T121228.728641Z-3ac99a7d-d387-4a40-aab9-781f78383f81: Run started: seed=42 device=cuda policy=relaxed
+{
+  "model": "blip-base",
+  "profile_id": "14676f70b13a16ee537ad76e",
+  "pilot_id": "62e1d06b50f79bb4a4dc311b",
+  "requested": 100,
+  "success": 100,
+  "cache_hits": 0,
+  "load_seconds": 0.8589999999967404,
+  "stable_batch_size": 4,
+  "probes": [
+    {
+      "batch_size": 1,
+      "status": "success",
+      "images_per_second": 5.260850504125102,
+      "peak_reserved_mib": 542.0,
+      "headroom_mib": 6574.236930847168
+    },
+    {
+      "batch_size": 2,
+      "status": "success",
+      "images_per_second": 7.384615384615385,
+      "peak_reserved_mib": 552.0,
+      "headroom_mib": 6548.958610534668
+    },
+    {
+      "batch_size": 4,
+      "status": "success",
+      "images_per_second": 11.63918525716606,
+      "peak_reserved_mib": 622.0,
+      "headroom_mib": 6504.824821472168
+    }
+  ],
+  "uncached_pilot_images": 100,
+  "uncached_pilot_seconds": 8.748000000050524,
+  "images_per_second": 11.431184270624422,
+  "generation_seconds": 7.076999999990221,
+  "median_batch_seconds": 0.3279999999795109,
+  "p95_batch_seconds": 0.49700000000302674,
+  "peak_allocated_mib": 589.080078125,
+  "peak_reserved_mib": 622.0,
+  "gpu_total_mib": 8191.5,
+  "gpu_free_after_load_mib": 6622.0,
+  "oom_events": [],
+  "status": "benchmarked"
+}
+2026-12-05 13:12:47,512 INFO gridvision.run.20261205T121228.728641Z-3ac99a7d-d387-4a40-aab9-781f78383f81: Run completed

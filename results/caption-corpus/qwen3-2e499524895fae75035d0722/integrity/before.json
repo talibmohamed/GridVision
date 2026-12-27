@@ -1,0 +1,185 @@
+{
+  "frozen_release": {
+    "added": [],
+    "changed": [],
+    "checked": 18149,
+    "missing": []
+  },
+  "frozen_validation": {
+    "development_samples": 14479,
+    "exact_pixel_overlap": 0,
+    "folds": {
+      "0": {
+        "train_by_class": {
+          "alfaromeo": 359,
+          "alphatauri": 723,
+          "alpine": 724,
+          "astonmartin": 303,
+          "ferrari": 1536,
+          "haas": 750,
+          "mclaren": 1524,
+          "mercedes": 1699,
+          "redbull": 1431,
+          "williams": 603
+        },
+        "train_groups": 2313,
+        "train_samples": 9652,
+        "validation_by_class": {
+          "alfaromeo": 179,
+          "alphatauri": 362,
+          "alpine": 362,
+          "astonmartin": 152,
+          "ferrari": 767,
+          "haas": 376,
+          "mclaren": 762,
+          "mercedes": 850,
+          "redbull": 715,
+          "williams": 302
+        },
+        "validation_group_support": {
+          "alfaromeo": 74,
+          "alphatauri": 126,
+          "alpine": 113,
+          "astonmartin": 70,
+          "ferrari": 247,
+          "haas": 125,
+          "mclaren": 238,
+          "mercedes": 291,
+          "redbull": 244,
+          "williams": 113
+        },
+        "validation_groups": 1148,
+        "validation_samples": 4827
+      },
+      "1": {
+        "train_by_class": {
+          "alfaromeo": 358,
+          "alphatauri": 724,
+          "alpine": 724,
+          "astonmartin": 304,
+          "ferrari": 1535,
+          "haas": 751,
+          "mclaren": 1524,
+          "mercedes": 1700,
+          "redbull": 1430,
+          "williams": 603
+        },
+        "train_groups": 2301,
+        "train_samples": 9653,
+        "validation_by_class": {
+          "alfaromeo": 180,
+          "alphatauri": 361,
+          "alpine": 362,
+          "astonmartin": 151,
+          "ferrari": 768,
+          "haas": 375,
+          "mclaren": 762,
+          "mercedes": 849,
+          "redbull": 716,
+          "williams": 302
+        },
+        "validation_group_support": {
+          "alfaromeo": 72,
+          "alphatauri": 126,
+          "alpine": 115,
+          "astonmartin": 66,
+          "ferrari": 246,
+          "haas": 127,
+          "mclaren": 238,
+          "mercedes": 294,
+          "redbull": 243,
+          "williams": 110
+        },
+        "validation_groups": 1160,
+        "validation_samples": 4826
+      },
+      "2": {
+        "train_by_class": {
+          "alfaromeo": 359,
+          "alphatauri": 723,
+          "alpine": 724,
+          "astonmartin": 303,
+          "ferrari": 1535,
+          "haas": 751,
+          "mclaren": 1524,
+          "mercedes": 1699,
+          "redbull": 1431,
+          "williams": 604
+        },
+        "train_groups": 2308,
+        "train_samples": 9653,
+        "validation_by_class": {
+          "alfaromeo": 179,
+          "alphatauri": 362,
+          "alpine": 362,
+          "astonmartin": 152,
+          "ferrari": 768,
+          "haas": 375,
+          "mclaren": 762,
+          "mercedes": 850,
+          "redbull": 715,
+          "williams": 301
+        },
+        "validation_group_support": {
+          "alfaromeo": 75,
+          "alphatauri": 127,
+          "alpine": 115,
+          "astonmartin": 72,
+          "ferrari": 249,
+          "haas": 126,
+          "mclaren": 236,
+          "mercedes": 293,
+          "redbull": 242,
+          "williams": 111
+        },
+        "validation_groups": 1153,
+        "validation_samples": 4826
+      }
+    },
+    "manifest_dir": "data/manifests/2e499524895fae75035d0722",
+    "parent_overlap": 0,
+    "raw_integrity": true,
+    "relationship_isolation": true,
+    "release_id": "2e499524895fae75035d0722",
+    "samples": 18099,
+    "source_group_overlap": 0,
+    "status": "validated",
+    "test_by_class": {
+      "alfaromeo": 134,
+      "alphatauri": 271,
+      "alpine": 272,
+      "astonmartin": 114,
+      "ferrari": 575,
+      "haas": 282,
+      "mclaren": 572,
+      "mercedes": 637,
+      "redbull": 537,
+      "williams": 226
+    },
+    "test_fraction": 0.2000110503342726,
+    "test_group_support": {
+      "alfaromeo": 56,
+      "alphatauri": 94,
+      "alpine": 86,
+      "astonmartin": 54,
+      "ferrari": 188,
+      "haas": 93,
+      "mclaren": 180,
+      "mercedes": 219,
+      "redbull": 184,
+      "williams": 86
+    },
+    "test_groups": 863,
+    "test_samples": 3620,
+    "valid": true
+  },
+  "passed": true,
+  "raw": {
+    "added": [],
+    "changed": [],
+    "checked": 39823,
+    "missing": []
+  },
+  "seconds": 49.52406119997613,
+  "writes_inside_raw_or_frozen_release": 0
+}

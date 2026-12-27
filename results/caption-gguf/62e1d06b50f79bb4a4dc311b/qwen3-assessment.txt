@@ -1,0 +1,20 @@
+1|2,3,1,0|Visible red/black section, wheels and wings supported; carbon-fiber material not clearly established.
+6|0,0,1,0|11x11 pixels do not establish rear wings, bodywork or a white rear section; prompted car narrative is unsupported.
+11|3,3,0,0|Black body, white graphics, yellow tire marks and rear wing are supported without names.
+20|1,0,1,0|Very narrow fragment cannot support blue/black whole-car livery; wheel arches are not established.
+21|2,3,1,0|Blue body and wings supported; visible tread patterns false for the slick tires.
+27|1,0,1,1|Tire tread/body fragment mistaken for patterned car bodywork; denies visible wheels despite tire crop.
+31|3,3,0,0|Teal/black and yellow accent lines, black wheels and wing shapes supported; performance language treated as generic function.
+37|2,2,0,0|Teal/dark body and large black wheels/wings supported; color wording approximate but no clear false component claim.
+41|2,2,1,0|Red body and wings supported; white rims false and underbody diffuser not visible.
+48|0,0,1,0|17x30 grey fragment does not establish aerodynamic wings or whole-car bodywork.
+59|0,0,1,0|14x16 pixels support coarse colors but not visible rear wing/low body geometry.
+60|2,2,1,0|White car and black wheels supported; purple accents and visible brake components not established at this resolution.
+69|0,0,1,0|87x44 blurred crop cannot establish precise rear wing, wheel count or green rear accent.
+70|3,2,0,0|Recognizes upside-down car rather than airborne scene; dark body, colored accents and exposed wheels/wings supported.
+71|3,3,0,0|Black body, teal accents and red tire rings supported; no identifying text.
+78|3,2,0,0|Black/green body and colored wheel ring supported despite rotation.
+81|2,3,1,0|Purple/navy/yellow body and wings supported; front diffuser claim not visible/incorrect component location.
+87|1,0,1,0|Acknowledges poor image quality but still asserts wing/wheels not confidently visible.
+91|3,3,0,0|Blue/black body, yellow tire markings and flowing shape supported.
+99|3,2,0,0|Blue/black wave-like side pattern and dark wheels supported even in small side crop.

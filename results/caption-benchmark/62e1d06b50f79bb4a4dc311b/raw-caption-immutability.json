@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "rows_checked": {
+    "blip-base": 100,
+    "florence-base": 100,
+    "florence-large": 100,
+    "more-detailed": 100,
+    "more-detailed-160": 100
+  }
+}

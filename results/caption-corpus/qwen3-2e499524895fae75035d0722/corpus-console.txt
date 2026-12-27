@@ -1,0 +1,6 @@
+corpus: 1153/18099 rows; new 100/17046; 1.3 min
+corpus: 1253/18099 rows; new 200/17046; 2.4 min
+corpus: 1353/18099 rows; new 300/17046; 3.7 min
+corpus: 1453/18099 rows; new 400/17046; 5.0 min
+corpus: 1553/18099 rows; new 500/17046; 6.4 min
+corpus: 1653/18099 rows; new 600/17046; 7.6 min

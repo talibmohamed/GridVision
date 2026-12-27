@@ -1,0 +1,7 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "matplotlib": "3.10.8",
+  "numpy": "2.5.5",
+  "source": "scripts/plot_caption_benchmark.py",
+  "note": "Isolated .cache/plotting runtime; inference lock/environment unchanged."
+}

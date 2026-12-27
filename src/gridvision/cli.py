@@ -28,6 +28,19 @@ def main(argv: list[str] | None = None) -> int:
         if stage == "validate":
             stage_parser.add_argument("--release", type=Path, required=True)
         dataset_stages.append(stage_parser)
+    caption_parser = commands.add_parser("captions", help="Local caption benchmark and corpus")
+    caption_commands = caption_parser.add_subparsers(dest="caption_stage", required=True)
+    for stage in ("pilot", "prepare", "benchmark", "report", "freeze", "generate", "validate"):
+        command = caption_commands.add_parser(stage)
+        command.add_argument("--project-root", type=Path, default=Path.cwd())
+        command.add_argument("--config", default="configs/captions.yaml")
+        command.add_argument(
+            "--model",
+            default="blip-base",
+            choices=("all", "blip-base", "florence-base", "florence-large", "qwen-3b"),
+        )
+        command.add_argument("--selection", type=Path)
+        command.add_argument("--scope", choices=("development", "all"))
     for command in (validate, doctor, smoke_parser):
         command.add_argument("--project-root", type=Path, default=Path.cwd())
         command.add_argument("--config", default="configs/default.yaml")
@@ -38,6 +51,14 @@ def main(argv: list[str] | None = None) -> int:
         from gridvision.config import load_config
 
         config = load_config(args.project_root, args.config)
+        if args.command == "captions":
+            from gridvision.captions.commands import execute
+            from gridvision.runtime import run_context
+
+            with run_context(config, list(argv) if argv is not None else sys.argv[1:]) as run:
+                result = execute(config, args, run)
+                run.metadata["caption_status"] = result.get("status", "completed")
+            return 2 if result.get("status") == "partial" else 0
         if args.command == "dataset":
             from gridvision.data.pipeline import (
                 finalize_dataset,

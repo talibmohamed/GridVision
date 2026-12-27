@@ -1,0 +1,352 @@
+{
+  "florence": {
+    "by_team": {
+      "alfaromeo": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      },
+      "alphatauri": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      },
+      "alpine": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      },
+      "astonmartin": {
+        "empty": 1,
+        "failed": 0,
+        "flagged": 1,
+        "rows": 100
+      },
+      "ferrari": {
+        "empty": 1,
+        "failed": 0,
+        "flagged": 1,
+        "rows": 100
+      },
+      "haas": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      },
+      "mclaren": {
+        "empty": 2,
+        "failed": 0,
+        "flagged": 2,
+        "rows": 100
+      },
+      "mercedes": {
+        "empty": 1,
+        "failed": 0,
+        "flagged": 1,
+        "rows": 100
+      },
+      "redbull": {
+        "empty": 1,
+        "failed": 0,
+        "flagged": 1,
+        "rows": 100
+      },
+      "williams": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      }
+    },
+    "distinct_cleaned_texts": 838,
+    "empty": 6,
+    "failed": 0,
+    "flagged": 6,
+    "mean_cleaned_words": 35.015,
+    "mean_raw_words": 98.079,
+    "raw_known_identifier_rows": 632,
+    "raw_numeric_rows": 445,
+    "repeated_nonempty_texts": [
+      {
+        "count": 16,
+        "text": "The image shows a car on a race track."
+      },
+      {
+        "count": 15,
+        "text": "The image shows a red Formula One car on a race track."
+      },
+      {
+        "count": 14,
+        "text": "The image shows a blue Formula One racing car on a race track."
+      },
+      {
+        "count": 12,
+        "text": "The image shows a Formula One racing car on a race track."
+      },
+      {
+        "count": 11,
+        "text": "The image shows a Formula One racing car on a track."
+      },
+      {
+        "count": 8,
+        "text": "The image shows a Formula One racing car on a track. The car is blue and white."
+      },
+      {
+        "count": 8,
+        "text": "The image shows a Formula One racing car on a race track. The car is white with red and blue stripes on the sides."
+      },
+      {
+        "count": 8,
+        "text": "The image shows a red Formula One racing car on a race track."
+      },
+      {
+        "count": 6,
+        "text": "The image shows a Formula One racing car on a track. The car is white with red and blue accents."
+      },
+      {
+        "count": 5,
+        "text": "The image shows a Formula One racing car on a track. The car is black."
+      },
+      {
+        "count": 5,
+        "text": "The image shows a Formula One racing car on a race track. The car is white with red and blue accents."
+      },
+      {
+        "count": 5,
+        "text": "The image shows a Formula One racing car on a race track. The car is white with red and black accents."
+      },
+      {
+        "count": 4,
+        "text": "The image shows a black Formula One racing car on a race track."
+      },
+      {
+        "count": 4,
+        "text": "The image shows a Formula One racing car on a race track. The car is blue and white."
+      },
+      {
+        "count": 4,
+        "text": "The image shows a Formula One racing car on a race track. The car is white with black and red accents."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a Formula One racing car on a race track. The car is white."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a Formula One racing car on a track. The car is orange and blue in color."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a Formula One racing car on a track. The car is green and black in color."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a Formula One racing car on a track. The car is white with red and black accents."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a Formula One racing car on a track. The car is white with red and blue stripes on the sides."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a Formula One racing car on a race track. The car is white with red and green accents."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a blue and black Formula One racing car on a race track."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a red and white Formula One racing car on a race track."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a Formula One racing car on a track. The car is red and white."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a Formula One racing car on a race track. The car is black and white."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a Formula One racing car on a track at night. The car is white with red and black accents."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a Formula One racing car on a race track. The car is black."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a Formula One racing car on a track. The car is white with black and red accents."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a Formula One racing car on a track. The car is black and white."
+      },
+      {
+        "count": 3,
+        "text": "The image shows a Formula One racing car on a race track. The car is white with black and yellow accents."
+      },
+      {
+        "count": 2,
+        "text": "The image is a close-up of a Formula One car on a race track. The car is black and green in color."
+      },
+      {
+        "count": 2,
+        "text": "The image shows a Formula One racing car on a track. The car is green and blue in color."
+      },
+      {
+        "count": 2,
+        "text": "The image shows a red and black Formula One racing car on a race track."
+      },
+      {
+        "count": 2,
+        "text": "The image shows a blue and white Formula One racing car on a race track."
+      },
+      {
+        "count": 2,
+        "text": "The image shows a blue Formula One racing car on a race track. The body of the car is predominantly blue with red and white accents."
+      },
+      {
+        "count": 2,
+        "text": "The image shows a Formula One racing car on a race track. The car is white with red and blue stripes on the sides. The rear wing of the car is visible."
+      },
+      {
+        "count": 2,
+        "text": "The image shows a Formula One racing car on a track. The car is orange and blue in color and has a sleek design. The track is asphalt and there is a fence visible in the background."
+      },
+      {
+        "count": 2,
+        "text": "The car is white with black accents. The front wing of the car is also white. The wheels are large and have a unique design. The background is white, making the car stand out."
+      },
+      {
+        "count": 2,
+        "text": "The image shows a Formula One racing car on a track. The car is orange and black in color."
+      },
+      {
+        "count": 2,
+        "text": "The image shows a Formula One racing car on a track. The car is white."
+      },
+      {
+        "count": 2,
+        "text": "The image shows a blue Formula One racing car on a track."
+      },
+      {
+        "count": 2,
+        "text": "The image shows a Formula One racing car on a race track. The car is white with blue and red stripes on the sides."
+      },
+      {
+        "count": 2,
+        "text": "The image shows a car on a race track. It is a Formula One car."
+      },
+      {
+        "count": 2,
+        "text": "The image shows a Formula One racing car on a track. The car is red and white. The rear wing of the car is visible, with black and white stripes running along the sides."
+      },
+      {
+        "count": 2,
+        "text": "The image is a close-up of the front part of a red car. The car has a sleek and aerodynamic design with a pointed nose and a curved body."
+      },
+      {
+        "count": 2,
+        "text": "The image shows a Formula One racing car on a race track. The car is black and orange in color."
+      },
+      {
+        "count": 2,
+        "text": "The car is blue and white in color. The body of the car is predominantly blue with white accents, and the front wing is also blue with a white and red design. The wheels are large and black with silver rims. The background is white, making the car stand out."
+      }
+    ],
+    "residual_alias_ids": [],
+    "residual_numeric_ids": [],
+    "residual_placeholder_ids": [],
+    "rows": 1000,
+    "semantic_usable_coverage": "not measured by exhaustive visual review; flags are proxies"
+  },
+  "qwen3": {
+    "by_team": {
+      "alfaromeo": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      },
+      "alphatauri": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      },
+      "alpine": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      },
+      "astonmartin": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      },
+      "ferrari": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      },
+      "haas": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      },
+      "mclaren": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      },
+      "mercedes": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      },
+      "redbull": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      },
+      "williams": {
+        "empty": 0,
+        "failed": 0,
+        "flagged": 0,
+        "rows": 100
+      }
+    },
+    "distinct_cleaned_texts": 999,
+    "empty": 0,
+    "failed": 0,
+    "flagged": 0,
+    "mean_cleaned_words": 38.071,
+    "mean_raw_words": 38.085,
+    "raw_known_identifier_rows": 12,
+    "raw_numeric_rows": 0,
+    "repeated_nonempty_texts": [
+      {
+        "count": 2,
+        "text": "The car features a dark green body with a prominent pink accent stripe running along its side. It has large, black wheels with red rims and visible aerodynamic wings at the front and rear."
+      }
+    ],
+    "residual_alias_ids": [],
+    "residual_numeric_ids": [],
+    "residual_placeholder_ids": [],
+    "rows": 1000,
+    "semantic_usable_coverage": "not measured by exhaustive visual review; flags are proxies"
+  }
+}

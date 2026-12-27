@@ -1,0 +1,29 @@
+{
+  "python": "3.12.16",
+  "executable": "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "gridvision": "0.1.0",
+    "torch": "2.14.1+cu126",
+    "torchvision": "0.29.1+cu126",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "scikit-learn": "1.9.1",
+    "optuna": "5.1.0",
+    "tensorboard": "2.22.0",
+    "pyyaml": "6.0.4",
+    "pytest": "9.2.0",
+    "ruff": "0.17.6"
+  },
+  "uv": "uv 0.13.13 (f213d1e48 2026-12-04 x86_64-pc-windows-msvc)",
+  "torch": "2.14.1+cu126",
+  "torchvision": "0.29.1+cu126",
+  "cuda_build": "12.6",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "gpu_memory_bytes": 8589410304,
+  "driver_version": "576.52",
+  "cuda_execution": "passed",
+  "cuda_result": 1240.0,
+  "error": null
+}

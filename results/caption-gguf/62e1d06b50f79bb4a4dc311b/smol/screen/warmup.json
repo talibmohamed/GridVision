@@ -1,0 +1,40 @@
+{
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "content": " The car has a red and black livery, black wheels, and black wings.",
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1797111166,
+    "id": "chatcmpl-CJyqIVrblXN5bsTydiICDzZ9erECaOpB",
+    "model": "D:\\GridVision-assets\\captions-gguf\\smol\\SmolVLM2-2.2B-Instruct-Q4_K_M.gguf",
+    "object": "chat.completion",
+    "system_fingerprint": "b13171-88405c1af",
+    "timings": {
+      "cache_n": 0,
+      "predicted_ms": 88.195,
+      "predicted_n": 18,
+      "predicted_per_second": 192.75469130903116,
+      "predicted_per_token_ms": 5.187941176470588,
+      "prompt_ms": 412.98,
+      "prompt_n": 497,
+      "prompt_per_second": 1203.4481088672574,
+      "prompt_per_token_ms": 0.8309456740442657
+    },
+    "usage": {
+      "completion_tokens": 18,
+      "prompt_tokens": 497,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 515
+    }
+  },
+  "scored": false,
+  "seconds": 0.6342886999991606
+}

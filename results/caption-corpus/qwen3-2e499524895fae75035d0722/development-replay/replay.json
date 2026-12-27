@@ -1,0 +1,145 @@
+{
+  "candidate_id": "e0f830d780e0357f1ccd41e1",
+  "claim_of_cross_hardware_bitwise_guarantee": false,
+  "cleaned_equal_count": 3,
+  "development_samples": 3,
+  "image_warmups": 1,
+  "raw_equal_count": 3,
+  "uncached_records": [
+    {
+      "cleaned_caption": "The car features a dominant orange and black color scheme with a blue accent along the side, and its aerodynamic bodywork includes a large rear wing and front splitter. The wheels are black with blue rims, and the vehicle has a low-slung, sleek profile with visible suspension components.",
+      "cleaned_equal": true,
+      "crop_sha256": "89e02dd79cca4644270c7f1afdec446f9ee6004531859508a2533442e2555e8e",
+      "raw_caption": "The car features a dominant orange and black color scheme with a blue accent along the side, and its aerodynamic bodywork includes a large rear wing and front splitter. The wheels are black with blue rims, and the vehicle has a low-slung, sleek profile with visible suspension components.",
+      "raw_equal": true,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "The car features a dominant orange and black color scheme with a blue accent along the side, and its aerodynamic bodywork includes a large rear wing and front splitter. The wheels are black with blue rims, and the vehicle has a low-slung, sleek profile with visible suspension components.",
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1798398569,
+        "id": "chatcmpl-CP3aGiRXOzZN4VaVB14eG1es6RlRsEBS",
+        "model": "D:\\GridVision-assets\\captions-gguf\\qwen3\\Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+        "object": "chat.completion",
+        "system_fingerprint": "b13171-88405c1af",
+        "timings": {
+          "cache_n": 0,
+          "predicted_ms": 593.461,
+          "predicted_n": 58,
+          "predicted_per_second": 96.04674949154199,
+          "predicted_per_token_ms": 10.411596491228071,
+          "prompt_ms": 281.788,
+          "prompt_n": 480,
+          "prompt_per_second": 1703.408235978821,
+          "prompt_per_token_ms": 0.5870583333333333
+        },
+        "usage": {
+          "completion_tokens": 58,
+          "prompt_tokens": 480,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 538
+        }
+      },
+      "sample_id": "0047a28186bb71eb8b7c9f8e",
+      "seconds": 0.9712450000224635
+    },
+    {
+      "cleaned_caption": "The car features a dominant orange and black color scheme with a sleek, aerodynamic bodywork design. It has a large rear wing, a front splitter, and multi-colored wheels with visible tire treads.",
+      "cleaned_equal": true,
+      "crop_sha256": "b56942f0a6654ffffb32fdddcd070467bdb846c6ce70adbb97aa8be58d084209",
+      "raw_caption": "The car features a dominant orange and black color scheme with a sleek, aerodynamic bodywork design. It has a large rear wing, a front splitter, and multi-colored wheels with visible tire treads.",
+      "raw_equal": true,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "The car features a dominant orange and black color scheme with a sleek, aerodynamic bodywork design. It has a large rear wing, a front splitter, and multi-colored wheels with visible tire treads.",
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1798398570,
+        "id": "chatcmpl-FXr2lmeO9BMbLqtxbRWvTXhwGovYGSGN",
+        "model": "D:\\GridVision-assets\\captions-gguf\\qwen3\\Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+        "object": "chat.completion",
+        "system_fingerprint": "b13171-88405c1af",
+        "timings": {
+          "cache_n": 0,
+          "predicted_ms": 442.149,
+          "predicted_n": 42,
+          "predicted_per_second": 92.72892169834152,
+          "predicted_per_token_ms": 10.784121951219513,
+          "prompt_ms": 276.384,
+          "prompt_n": 480,
+          "prompt_per_second": 1736.714136853074,
+          "prompt_per_token_ms": 0.5758
+        },
+        "usage": {
+          "completion_tokens": 42,
+          "prompt_tokens": 480,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 522
+        }
+      },
+      "sample_id": "009763173e1f34726c24440a",
+      "seconds": 0.8368267000187188
+    },
+    {
+      "cleaned_caption": "The car features a dominant red body with a green and white rear wing endplate, and black aerodynamic components. It has large, black racing wheels with visible green accents on the rims and a complex rear diffuser and underbody design.",
+      "cleaned_equal": true,
+      "crop_sha256": "7b860fd3d74565b0d0937861bf699eaba3d3490d5482cacfd1d5b759c93294b4",
+      "raw_caption": "The car features a dominant red body with a green and white rear wing endplate, and black aerodynamic components. It has large, black racing wheels with visible green accents on the rims and a complex rear diffuser and underbody design.",
+      "raw_equal": true,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "content": "The car features a dominant red body with a green and white rear wing endplate, and black aerodynamic components. It has large, black racing wheels with visible green accents on the rims and a complex rear diffuser and underbody design.",
+              "role": "assistant"
+            }
+          }
+        ],
+        "created": 1798398570,
+        "id": "chatcmpl-QYAv6VTsitXCKTIGHOnoAbwHeN200w6C",
+        "model": "D:\\GridVision-assets\\captions-gguf\\qwen3\\Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+        "object": "chat.completion",
+        "system_fingerprint": "b13171-88405c1af",
+        "timings": {
+          "cache_n": 0,
+          "predicted_ms": 527.714,
+          "predicted_n": 49,
+          "predicted_per_second": 90.95836002076881,
+          "predicted_per_token_ms": 10.994041666666668,
+          "prompt_ms": 287.558,
+          "prompt_n": 480,
+          "prompt_per_second": 1669.2284686915336,
+          "prompt_per_token_ms": 0.5990791666666666
+        },
+        "usage": {
+          "completion_tokens": 49,
+          "prompt_tokens": 480,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "total_tokens": 529
+        }
+      },
+      "sample_id": "00a05ef6d64648169590e05c",
+      "seconds": 0.933134000049904
+    }
+  ]
+}

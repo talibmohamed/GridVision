@@ -1,0 +1,62 @@
+[
+  {
+    "model_profile": "blip-base",
+    "success": 100,
+    "batch": 4,
+    "images_per_second": 11.431184270624422,
+    "peak_allocated_mib": 589.080078125,
+    "peak_reserved_mib": 622.0,
+    "estimated_full_minutes": 26.388342000152406,
+    "raw_identifier_captions": 42,
+    "known_cleaned_identifier_spans": 0,
+    "max_length_rows": 0
+  },
+  {
+    "model_profile": "florence-base",
+    "success": 100,
+    "batch": 1,
+    "images_per_second": 2.4767801857620846,
+    "peak_allocated_mib": 1087.62841796875,
+    "peak_reserved_mib": 1292.0,
+    "estimated_full_minutes": 121.79118749982442,
+    "raw_identifier_captions": 67,
+    "known_cleaned_identifier_spans": 0,
+    "max_length_rows": 1
+  },
+  {
+    "model_profile": "florence-large",
+    "success": 100,
+    "batch": 4,
+    "images_per_second": 3.306113002948472,
+    "peak_allocated_mib": 2728.20654296875,
+    "peak_reserved_mib": 3110.0,
+    "estimated_full_minutes": 91.24007549983354,
+    "raw_identifier_captions": 70,
+    "known_cleaned_identifier_spans": 0,
+    "max_length_rows": 0
+  },
+  {
+    "model_profile": "florence-large-more-detailed",
+    "success": 100,
+    "batch": 4,
+    "images_per_second": 2.531709663535099,
+    "peak_allocated_mib": 2728.21435546875,
+    "peak_reserved_mib": 3126.0,
+    "estimated_full_minutes": 119.14873350003231,
+    "raw_identifier_captions": 61,
+    "known_cleaned_identifier_spans": 0,
+    "max_length_rows": 81
+  },
+  {
+    "model_profile": "florence-large-more-detailed-160",
+    "success": 100,
+    "batch": 4,
+    "images_per_second": 1.9753476611879512,
+    "peak_allocated_mib": 2728.21435546875,
+    "peak_reserved_mib": 3128.0,
+    "estimated_full_minutes": 152.7072960000323,
+    "raw_identifier_captions": 61,
+    "known_cleaned_identifier_spans": 0,
+    "max_length_rows": 5
+  }
+]

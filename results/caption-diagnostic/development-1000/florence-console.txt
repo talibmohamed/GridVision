@@ -1,0 +1,60 @@
+C:\Users\Simo\ACCESS DENIED\ISEP\Machine Learning\GridVision\.venv\Lib\site-packages\torch\jit\_script.py:1643: FutureWarning: `torch.jit.interface` is deprecated. Please use `torch.compile` instead.
+  warnings.warn(
+C:\Users\Simo\ACCESS DENIED\ISEP\Machine Learning\GridVision\.venv\Lib\site-packages\transformers\generation\configuration_utils.py:677: UserWarning: `num_beams` is set to 1. However, `early_stopping` is set to `True` -- this flag is only used in beam-based generation modes. You should set `num_beams>1` or unset `early_stopping`.
+  warnings.warn(
+florence 4/924 newly processed
+florence 44/924 newly processed
+florence 84/924 newly processed
+florence 124/924 newly processed
+florence 164/924 newly processed
+florence 204/924 newly processed
+florence 244/924 newly processed
+florence 284/924 newly processed
+florence 324/924 newly processed
+florence 364/924 newly processed
+florence 404/924 newly processed
+florence 444/924 newly processed
+florence 484/924 newly processed
+florence 524/924 newly processed
+florence 564/924 newly processed
+florence 604/924 newly processed
+florence 644/924 newly processed
+florence 684/924 newly processed
+florence 724/924 newly processed
+florence 764/924 newly processed
+florence 804/924 newly processed
+florence 844/924 newly processed
+florence 884/924 newly processed
+florence 924/924 newly processed
+{
+  "model": "florence",
+  "requested": 1000,
+  "rows": 1000,
+  "success": 1000,
+  "failed": 0,
+  "empty_cleaned": 6,
+  "flagged_cleaned": 6,
+  "old_cache_hits": 76,
+  "resume_hits": 0,
+  "new_requests_images": 924,
+  "uncached_seconds": 528.8083048000262,
+  "uncached_images_per_second": 1.7473250544910015,
+  "wall_seconds": 570.7844958999995,
+  "load_seconds": 3.922276099998271,
+  "warmup_seconds": 4.466754699999001,
+  "real_image_warmups": 1,
+  "gpu_baseline": {
+    "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "driver": "576.52",
+    "total_mib": 8192.0,
+    "used_mib": 2134.0,
+    "free_mib": 5887.0
+  },
+  "gpu_sampled_total_peak_mib": 5511.0,
+  "gpu_minimum_free_mib": 2510.0,
+  "gpu_sampling_interval_seconds": 0.5,
+  "telemetry_errors": [],
+  "pytorch_peak_allocated_mib": 2727.71435546875,
+  "pytorch_peak_reserved_mib": 3124.0,
+  "production_accepted": false
+}

@@ -1,0 +1,26 @@
+{
+  "raw": {
+    "unit": "ASCII alphabetic word runs; decoder control tokens removed",
+    "mean": 95.93,
+    "min": 55,
+    "median": 95.0,
+    "p95_nearest_rank": 126,
+    "max": 139
+  },
+  "v5": {
+    "unit": "ASCII alphabetic word runs; decoder control tokens removed",
+    "mean": 95.52,
+    "min": 55,
+    "median": 94.5,
+    "p95_nearest_rank": 125,
+    "max": 139
+  },
+  "visual": {
+    "unit": "ASCII alphabetic word runs; decoder control tokens removed",
+    "mean": 36.15,
+    "min": 0,
+    "median": 32.0,
+    "p95_nearest_rank": 72,
+    "max": 110
+  }
+}

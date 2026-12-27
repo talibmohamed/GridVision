@@ -1,3 +1,11 @@
 
 # Preserve frozen manifest bytes and SHA-256 identities on Windows.
-data/manifests/** -text
+data/manifests/** -text whitespace=cr-at-eol
+
+# Keep experimental hashes and frozen caption-policy bytes unchanged on checkout.
+results/** -text -whitespace
+data/reviews/captions/** -text whitespace=cr-at-eol
+configs/caption*.yaml -text whitespace=cr-at-eol
+src/gridvision/captions/** -text whitespace=cr-at-eol
+pyproject.toml -text whitespace=cr-at-eol
+uv.lock -text whitespace=cr-at-eol

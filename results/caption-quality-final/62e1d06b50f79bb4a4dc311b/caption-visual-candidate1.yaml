@@ -1,0 +1,234 @@
+version: 6-visual-candidate-1
+origin: Global v5 lexicon plus deterministic development-only visual-focused deletion;
+  no per-image decisions.
+replacement: '[identifier]'
+patterns:
+- (?<!\w)Chrome(?="\s+written)
+- (?<=")HALF(?=")
+- (?<!\w)(?:MP4[-/ ]?\d{1,2}|MCL[- ]?\d{1,2}|SF[- ]?\d{2,4}|RB\d{1,2}|W\d{1,2}|A5\d{2}|AMR\d{2}|VF[-
+  ]?\d{2}|C\d{2}|AT\d{2}|FW\d{2}|F20\d{2}|F1-\d{2}|F\d{2}|SF\d{2}[A-Z]?|STR\d{2}|VJM\d{2}|RP\d{2}|MP4)(?!\w)
+teams:
+- Alfa Romeo Racing
+- Alfa Romeo
+- Alpha Tauri
+- Alphata
+- Hinas
+- Hina
+- AlphaTauri
+- Alpha-Tauri
+- Alpine F1 Team
+- Alpine
+- Aston Martin
+- Aston-Martin
+- Ferrari
+- Scuderia Ferrari
+- Haas F1 Team
+- Haas
+- McLaren
+- Mercedes AMG Petronas
+- Mercedes-Benz
+- Mercedes AMG
+- Mercedes
+- Red Bull Racing
+- Red Bull
+- Redbull
+- Red-Bull
+- Williams Racing
+- Williams
+- Renault
+- Sauber
+- Toro Rosso
+- Racing Point
+- Force India
+drivers:
+- Lewis
+- Romain Grosjean
+- Grosjean
+- Felipe Massa
+- Massa
+- Mark Webber
+- Webber
+- Nico Rosberg
+- Rosberg
+- Jenson Button
+- Button
+- Lewis Hamilton
+- Hamilton
+- Max Verstappen
+- Verstappen
+- Charles Leclerc
+- Leclerc
+- Carlos Sainz
+- Sainz
+- Fernando Alonso
+- Alonso
+- Lance Stroll
+- Stroll
+- George Russell
+- Russell
+- Sergio Perez
+- Sergio Pérez
+- Perez
+- Pérez
+- Lando Norris
+- Norris
+- Oscar Piastri
+- Piastri
+- Daniel Ricciardo
+- Ricciardo
+- Pierre Gasly
+- Gasly
+- Esteban Ocon
+- Ocon
+- Yuki Tsunoda
+- Tsunoda
+- Valtteri Bottas
+- Bottas
+- Guanyu Zhou
+- Zhou
+- Alexander Albon
+- Alex Albon
+- Albon
+- Logan Sargeant
+- Sargeant
+- Kevin Magnussen
+- Magnussen
+- Nico Hulkenberg
+- Nico Hülkenberg
+- Hulkenberg
+- Hülkenberg
+- Sebastian Vettel
+- Vettel
+- Kimi Raikkonen
+- Kimi Räikkönen
+- Raikkonen
+- Räikkönen
+- Mick Schumacher
+- Michael Schumacher
+- Schumacher
+- Nyck de Vries
+- de Vries
+- Nikita Mazepin
+- Mazepin
+- Nicholas Latifi
+- Latifi
+- Robert Kubica
+- Kubica
+- Jack Aitken
+- Aitken
+- Oliver Bearman
+- Bearman
+- Liam Lawson
+- Lawson
+- Jack Doohan
+- Doohan
+sponsors:
+- EQ Power+
+- EQPower+
+- Petrona
+- Alpina
+- Alpinestars
+- Andretti Autosport
+- Andretti
+- Chevrolet
+- Nike Air Max 270
+- Nike
+- Casio
+- Oracle
+- EQ Power+
+- EQPower+
+- Petronas
+- Aramco
+- Cognizant
+- BWT
+- INEOS
+- Santander
+- Shell
+- Mission Winnow
+- Marlboro
+- Philip Morris
+- Ray-Ban
+- Ray Ban
+- Ceva
+- Velas
+- Richard Mille
+- MoneyGram
+- Uralkali
+- Haas Automation
+- Rich Energy
+- Stake
+- Kick
+- Orlen
+- PKN Orlen
+- Audi
+- Honda
+- BMW
+- Toyota
+- Ford
+- Gulf
+- Duracell
+- ROKiT
+- Sofina
+- Martini
+- Lavazza
+- Acronis
+- Kraken
+- Vuse
+- Velo
+- Dell
+- Dell Technologies
+- Darktrace
+- Huski Chocolate
+- FxPro
+- Splunk
+- Tezos
+- Google Chrome
+- Google
+- Android
+- OKX
+- Bybit
+- Tag Heuer
+- Heuer
+- Mobil 1
+- Mobil
+- Esso
+- AT&T
+- Infinti
+- Infiniti
+- Telcel
+- Claro
+- Citrix
+- Puma
+- Hugo Boss
+- Boss
+- JCB
+- Aston Martin Cognizant
+- SentinelOne
+- Crypto.com
+- Juniper
+- Bang & Olufsen
+- Peroni
+- Binance
+- Castrol
+- BP
+- Yahoo
+- Mapfre
+- Alpine Cars
+- Pirelli
+- P Zero
+- DHL
+- Heineken
+- Emirates
+visual_focus:
+  drop_sentences:
+  - \b(?:appears?|seems?|suggest\w*|probably|likely|possibly|giving|indicat\w*|symboliz\w*)\b
+  - \b(?:championship|grand prix|winner|winning|victory|famous|iconic|powerful|performance|speeding|high.speed|in
+    motion|during|prepar\w*|ready to|about to)\b
+  - \b(?:roofline|tread pattern|engine|horsepower|emotion|excitement|determination|focused|concentrat\w*)\b
+  - \b(?:photograph|image|picture|shot)\b.*\b(?:taken|captured)\b
+  delete_spans:
+  - \s*(?:,?\s*(?:and|with)\s+)?(?:the\s+)?(?:word|words|text|logo|brand|name)\s+\"[^\"]*\"[^,.!?;]*
+  - \s*(?:,?\s*(?:and|with)\s+)?(?:the\s+)?number\s+(?:[\w-]+|\"[^\"]*\")[^,.!?;]*?(?=\s+and\b|[,.;!?]|$)
+  - \s*(?:and|with)\s+(?:the\s+)?\[identifier\]\s+logo[^,.!?;]*
+  - \b\[identifier\]\s+logo\b
+  - \b\d+(?:[.,]\d+)?\b

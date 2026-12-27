@@ -1,0 +1,65 @@
+0.00.538.233 I print_info: n_embd_inp            = 10240
+0.00.538.233 I print_info: n_embd                = 2560
+0.00.538.233 I print_info: n_embd_out            = 2560
+0.00.538.256 I print_info: n_embd_head_k         = 128
+0.00.538.257 I print_info: n_embd_head_v         = 128
+0.00.538.262 I print_info: n_embd_k_gqa          = 1024
+0.00.538.263 I print_info: n_embd_v_gqa          = 1024
+0.00.538.404 D create_tensor: loading tensor token_embd.weight
+0.00.538.446 D create_tensor: loading tensor token_embd.weight
+0.00.550.575 D done_getting_tensors: tensor 'token_embd.weight' (q6_K) (and 0 others) cannot be used with preferred buffer type CUDA_Host, using CPU instead
+0.00.788.701 I load_tensors:   CPU_Mapped model buffer size =   304.28 MiB
+0.00.788.702 I load_tensors:        CUDA0 model buffer size =  2375.91 MiB
+0.01.863.963 I llama_context:  CUDA_Host  output buffer size =     0.58 MiB
+0.01.874.062 I llama_kv_cache:      CUDA0 KV buffer size =   288.00 MiB
+0.01.874.080 I llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 128
+0.01.874.081 I llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 128
+0.01.884.925 I sched_reserve:      CUDA0 compute buffer size =    32.51 MiB
+0.01.884.926 I sched_reserve:  CUDA_Host compute buffer size =    13.01 MiB
+0.01.930.422 W load_hparams: Qwen-VL models require at minimum 1024 image tokens to function correctly on grounding tasks
+0.01.930.424 I load_hparams: n_embd:             1024
+0.01.930.427 I load_hparams: image_size:         768
+0.02.765.099 I mtmd_context:      CUDA0 compute buffer size =    80.62 MiB
+0.02.765.102 I mtmd_context:        CPU compute buffer size =     6.23 MiB
+0.03.147.357 D encode: copying image 1/1 to input buffer (nx=640, ny=640)
+0.03.300.652 D encode: output embedding shape [10240, 400, 1]
+0.04.043.438 D encode: copying image 1/1 to input buffer (nx=640, ny=640)
+0.04.122.569 D encode: output embedding shape [10240, 400, 1]
+0.04.794.088 D encode: copying image 1/1 to input buffer (nx=384, ny=384)
+0.04.826.660 D encode: output embedding shape [10240, 144, 1]
+0.05.319.631 D encode: copying image 1/1 to input buffer (nx=640, ny=640)
+0.05.393.843 D encode: output embedding shape [10240, 400, 1]
+0.06.046.529 D encode: copying image 1/1 to input buffer (nx=256, ny=576)
+0.06.076.432 D encode: output embedding shape [10240, 144, 1]
+0.06.595.935 D encode: copying image 1/1 to input buffer (nx=640, ny=640)
+0.06.673.504 D encode: output embedding shape [10240, 400, 1]
+0.07.309.963 D encode: copying image 1/1 to input buffer (nx=320, ny=480)
+0.07.341.057 D encode: output embedding shape [10240, 150, 1]
+0.07.899.836 D encode: copying image 1/1 to input buffer (nx=640, ny=640)
+0.07.975.777 D encode: output embedding shape [10240, 400, 1]
+0.08.677.859 D encode: copying image 1/1 to input buffer (nx=288, ny=512)
+0.08.707.816 D encode: output embedding shape [10240, 144, 1]
+0.09.269.607 D encode: copying image 1/1 to input buffer (nx=640, ny=640)
+0.09.344.110 D encode: output embedding shape [10240, 400, 1]
+0.10.047.146 D encode: copying image 1/1 to input buffer (nx=288, ny=512)
+0.10.077.374 D encode: output embedding shape [10240, 144, 1]
+0.10.552.820 D encode: copying image 1/1 to input buffer (nx=352, ny=416)
+0.10.585.145 D encode: output embedding shape [10240, 143, 1]
+0.11.096.856 D encode: copying image 1/1 to input buffer (nx=736, ny=192)
+0.11.128.392 D encode: output embedding shape [10240, 138, 1]
+0.11.794.647 D encode: copying image 1/1 to input buffer (nx=512, ny=288)
+0.11.822.236 D encode: output embedding shape [10240, 144, 1]
+0.12.463.165 D encode: copying image 1/1 to input buffer (nx=448, ny=352)
+0.12.495.856 D encode: output embedding shape [10240, 154, 1]
+0.13.053.613 D encode: copying image 1/1 to input buffer (nx=640, ny=640)
+0.13.132.376 D encode: output embedding shape [10240, 400, 1]
+0.13.768.836 D encode: copying image 1/1 to input buffer (nx=384, ny=384)
+0.13.799.071 D encode: output embedding shape [10240, 144, 1]
+0.14.400.898 D encode: copying image 1/1 to input buffer (nx=640, ny=640)
+0.14.479.876 D encode: output embedding shape [10240, 400, 1]
+0.15.275.031 D encode: copying image 1/1 to input buffer (nx=352, ny=416)
+0.15.304.904 D encode: output embedding shape [10240, 143, 1]
+0.16.016.276 D encode: copying image 1/1 to input buffer (nx=640, ny=640)
+0.16.091.298 D encode: output embedding shape [10240, 400, 1]
+0.16.872.711 D encode: copying image 1/1 to input buffer (nx=832, ny=160)
+0.16.901.659 D encode: output embedding shape [10240, 130, 1]

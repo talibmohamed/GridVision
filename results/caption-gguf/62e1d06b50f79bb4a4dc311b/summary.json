@@ -1,0 +1,264 @@
+{
+  "confirmation_executed": false,
+  "explicit_image_warmups": 3,
+  "full_generation_executed": false,
+  "models": {
+    "qwen25": {
+      "caption_words": {
+        "max": 31,
+        "mean": 19.55,
+        "median": 20.5,
+        "min": 1
+      },
+      "estimated_18099_minutes": 164.86383624765386,
+      "latency_seconds": {
+        "max": 1.5736928000005719,
+        "median": 0.40842590000102064,
+        "min": 0.2985771999992721,
+        "p95_nearest_rank": 1.1472948999980872
+      },
+      "output_tokens": {
+        "max": 128,
+        "mean": 35.45,
+        "min": 21
+      },
+      "performance": {
+        "cache_hits": 0,
+        "gpu_baseline": {
+          "driver": "576.52",
+          "free_mib": 6029.0,
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "total_mib": 8192.0,
+          "used_mib": 1992.0
+        },
+        "gpu_sampling_interval_seconds": 0.5,
+        "headroom_passed": true,
+        "inference_success": 20,
+        "load_seconds": 3.0336816999988514,
+        "minimum_free_gpu_mib": 2427.0,
+        "model": "qwen25",
+        "peak_increment_above_baseline_mib": 3602.0,
+        "peak_total_gpu_used_mib": 5594.0,
+        "production_accepted": false,
+        "profile_id": "fc588ea99e16cf3be1edaddc",
+        "samples": 20,
+        "stage": "screen",
+        "telemetry_errors": [],
+        "total_wall_seconds": 21.25220679999984,
+        "uncached_images_per_second": 1.8296917435966356,
+        "uncached_seconds": 10.9308030000102,
+        "utc_completed": "2026-12-12T21:29:43.302258+00:00"
+      },
+      "quality": {
+        "abstentions": 0,
+        "assessable": 14,
+        "checks": {
+          "accuracy": false,
+          "detail": false,
+          "detail_not_below_v6": true,
+          "generation_coverage": true,
+          "major_errors": true,
+          "resource_headroom": true,
+          "unsupported": false,
+          "useful_assessable": false
+        },
+        "empty": 0,
+        "major_errors": 1,
+        "manual_identifier_captions": 0,
+        "mean_accuracy_all": 1.35,
+        "mean_accuracy_assessable": 1.9285714285714286,
+        "mean_detail_all": 0.95,
+        "mean_detail_assessable": 1.3571428571428572,
+        "mean_words": 19.55,
+        "model": "qwen25",
+        "passed": false,
+        "production_accepted": false,
+        "raw_identifier_or_number_flags": 0,
+        "reviewed": 20,
+        "stage": "screen",
+        "unique_captions": 19,
+        "unsupported_assertion_captions": 14,
+        "useful_assessable": 11,
+        "useful_total": 11
+      },
+      "revision": "5037fcf163dd95d1e41d1974465f0898ed108ca2",
+      "server_prompt_eval_ms": 4448.11,
+      "server_token_generation_ms": 5457.93,
+      "truncated_outputs": 2,
+      "two_sentence_proxy": 18
+    },
+    "qwen3": {
+      "caption_words": {
+        "max": 46,
+        "mean": 35.05,
+        "median": 35.5,
+        "min": 26
+      },
+      "estimated_18099_minutes": 201.70956175133455,
+      "latency_seconds": {
+        "max": 0.9461239000011119,
+        "median": 0.6424957500003075,
+        "min": 0.4790216000001237,
+        "p95_nearest_rank": 0.9407132000014826
+      },
+      "output_tokens": {
+        "max": 58,
+        "mean": 44.15,
+        "min": 34
+      },
+      "performance": {
+        "cache_hits": 0,
+        "gpu_baseline": {
+          "driver": "576.52",
+          "free_mib": 6017.0,
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "total_mib": 8192.0,
+          "used_mib": 2004.0
+        },
+        "gpu_sampling_interval_seconds": 0.5,
+        "headroom_passed": true,
+        "inference_success": 20,
+        "load_seconds": 3.030762800000957,
+        "minimum_free_gpu_mib": 2213.0,
+        "model": "qwen3",
+        "peak_increment_above_baseline_mib": 3804.0,
+        "peak_total_gpu_used_mib": 5808.0,
+        "production_accepted": false,
+        "profile_id": "eb6ffd8f983777a013c6916d",
+        "samples": 20,
+        "stage": "screen",
+        "telemetry_errors": [],
+        "total_wall_seconds": 23.884207899998728,
+        "uncached_images_per_second": 1.495467033793227,
+        "uncached_seconds": 13.373748500005604,
+        "utc_completed": "2026-12-12T21:17:50.015237+00:00"
+      },
+      "quality": {
+        "abstentions": 0,
+        "assessable": 14,
+        "checks": {
+          "accuracy": true,
+          "detail": true,
+          "detail_not_below_v6": true,
+          "generation_coverage": true,
+          "major_errors": true,
+          "resource_headroom": true,
+          "unsupported": false,
+          "useful_assessable": true
+        },
+        "empty": 0,
+        "major_errors": 1,
+        "manual_identifier_captions": 0,
+        "mean_accuracy_all": 1.8,
+        "mean_accuracy_assessable": 2.4285714285714284,
+        "mean_detail_all": 1.65,
+        "mean_detail_assessable": 2.357142857142857,
+        "mean_words": 35.95,
+        "model": "qwen3",
+        "passed": false,
+        "production_accepted": false,
+        "raw_identifier_or_number_flags": 0,
+        "reviewed": 20,
+        "stage": "screen",
+        "unique_captions": 20,
+        "unsupported_assertion_captions": 12,
+        "useful_assessable": 13,
+        "useful_total": 13
+      },
+      "revision": "1cd86afb9a95c410a6038ab3b40d8b578c892266",
+      "server_prompt_eval_ms": 3540.432,
+      "server_token_generation_ms": 8616.004,
+      "truncated_outputs": 0,
+      "two_sentence_proxy": 20
+    },
+    "smol": {
+      "caption_words": {
+        "max": 24,
+        "mean": 14.2,
+        "median": 14.5,
+        "min": 9
+      },
+      "estimated_18099_minutes": 113.51164912506084,
+      "latency_seconds": {
+        "max": 0.5387145000022429,
+        "median": 0.31809045000227343,
+        "min": 0.22603349999917555,
+        "p95_nearest_rank": 0.5202981000002183
+      },
+      "output_tokens": {
+        "max": 29,
+        "mean": 18.1,
+        "min": 11
+      },
+      "performance": {
+        "cache_hits": 0,
+        "gpu_baseline": {
+          "driver": "576.52",
+          "free_mib": 5835.0,
+          "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+          "total_mib": 8192.0,
+          "used_mib": 2186.0
+        },
+        "gpu_sampling_interval_seconds": 0.5,
+        "headroom_passed": true,
+        "inference_success": 20,
+        "load_seconds": 2.0621825999987777,
+        "minimum_free_gpu_mib": 3391.0,
+        "model": "smol",
+        "peak_increment_above_baseline_mib": 2444.0,
+        "peak_total_gpu_used_mib": 4630.0,
+        "production_accepted": false,
+        "profile_id": "c0897aa06f4b41bf22ee5957",
+        "samples": 20,
+        "stage": "screen",
+        "telemetry_errors": [],
+        "total_wall_seconds": 15.366971499999636,
+        "uncached_images_per_second": 2.657436503875111,
+        "uncached_seconds": 7.526050000004034,
+        "utc_completed": "2026-12-12T21:32:54.479720+00:00"
+      },
+      "quality": {
+        "abstentions": 0,
+        "assessable": 14,
+        "checks": {
+          "accuracy": true,
+          "detail": false,
+          "detail_not_below_v6": true,
+          "generation_coverage": true,
+          "major_errors": true,
+          "resource_headroom": true,
+          "unsupported": false,
+          "useful_assessable": false
+        },
+        "empty": 0,
+        "major_errors": 1,
+        "manual_identifier_captions": 1,
+        "mean_accuracy_all": 1.8,
+        "mean_accuracy_assessable": 2.5714285714285716,
+        "mean_detail_all": 0.95,
+        "mean_detail_assessable": 1.3571428571428572,
+        "mean_words": 14.1,
+        "model": "smol",
+        "passed": false,
+        "production_accepted": false,
+        "raw_identifier_or_number_flags": 2,
+        "reviewed": 20,
+        "stage": "screen",
+        "unique_captions": 20,
+        "unsupported_assertion_captions": 11,
+        "useful_assessable": 11,
+        "useful_total": 11
+      },
+      "revision": "1bc3c9f74ceafd4c8d4411cc9cf188bba3798f91",
+      "server_prompt_eval_ms": 4330.861,
+      "server_token_generation_ms": 1649.363,
+      "truncated_outputs": 0,
+      "two_sentence_proxy": 1
+    }
+  },
+  "new_scored_captions": 60,
+  "note": "Difficult failure-enriched screen; throughput extrapolation is not an executed full run. NVIDIA sampled total/delta is not PyTorch allocator memory.",
+  "production_accepted": false,
+  "screen_groups": 20,
+  "status": "no_screen_winner"
+}

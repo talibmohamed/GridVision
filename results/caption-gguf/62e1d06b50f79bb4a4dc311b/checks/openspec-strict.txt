@@ -1,0 +1,8 @@
+✓ spec/car-sample-curation
+✓ spec/developer-workflow
+✓ spec/experiment-runtime
+✓ change/generate-local-image-captions
+✓ spec/grouped-dataset-release
+✓ spec/reproducible-environment
+✓ spec/source-grouping
+Totals: 7 passed, 0 failed (7 items)

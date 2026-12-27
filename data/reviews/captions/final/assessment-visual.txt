@@ -1,0 +1,100 @@
+1|3,1,0|Accurate black/red retained; wings and setting lost.
+2|3,3,0|Red/black car, pointed nose and striped background supported; evaluated design language remains subjective.
+3|3,2,0|Two white/red cars and striped curb supported after speed claim removed.
+4|3,1,0|Red/white car on track supported; cockpit and background detail lost.
+5|3,2,0|White/red/black car and warehouse/concrete setting supported; people and light detail removed.
+6|0,0,1|Wrong flower subject remains; no useful car text.
+7|2,2,1|Livery supported; buildings in distance not established.
+8|3,2,0|Red/white body and low shape/large tires supported.
+9|3,2,0|Livery and visible rear wing supported; unsupported helmet and numbers gone.
+10|3,2,0|Red/white body and white stripes supported; identities and helmet gone.
+11|2,3,1|Visible livery/components supported; photograph assertion uncertain for a render; wing proportions approximate.
+12|3,1,0|Simple white/black/red car description supported.
+13|3,2,0|White/blue/red and low shape supported; detailed stripe information discarded with identifier sentence.
+14|3,3,0|Showroom geometric wall, circular platform and grey tiles supported.
+15|3,1,0|White/black with yellow accents supported; less informative than raw visible shape.
+16|3,1,0|Dark car on track supported; no useful component detail.
+17|3,1,0|White car side crop supported; navy pattern detail lost.
+18|2,1,1|Black/white car supported; green track conflates grass/curbing with road.
+19|3,2,0|Low dark car, green track-edge area and yellow background band broadly supported.
+20|0,0,1|Keyboard subject remains after original car fragment misrecognition.
+21|3,1,0|Blue foreground car and orange background car supported.
+22|2,2,1|Two blue/pink cars visible; one wholly pink car overstates livery split.
+23|2,3,1|Pink/blue body and black tires supported; checkered flag on side not visible.
+24|3,2,0|Blue/pink/white body and wing lettering supported; numbers/brand text removed.
+25|3,2,0|Blue/pink body, dark floor and wheels supported; light/background detail removed.
+26|1,0,1|Colors/background only; energy claim ungrounded and no car description.
+27|0,0,1|Tire/body fragment described as object that is sole light source; still wrong.
+28|2,3,1|Blue/red/green render supported; floor called track and rim colors approximate.
+29|3,1,0|Wet-track blue/white rear car supported after invisible suit/body claims removed.
+30|3,2,0|Blue body and red/white accents supported; all driver-name residue removed.
+31|2,3,1|Green/black industrial display supported; other cars/window detail not clearly established.
+32|2,3,1|Green/black and yellow tire markings supported; exact wing/stripe description partly inaccurate.
+33|3,2,0|Low car shape, black wheels and green background supported; livery lost with identity sentence.
+34|2,3,1|Teal body supported; pink stripe is red in image.
+35|2,2,1|Wing/background supported; exact curved-line rear-wing claim uncertain; most livery discarded.
+36|3,1,0|Small dark/green front car supports coarse colors; suit/helmet gone.
+37|0,0,0|All sentences deleted; genuine unusable empty output, no fallback invented.
+38|2,1,1|Dark car and fence supported; color summary misses dominant teal and track described blue.
+39|2,1,1|Green/black and track supported; grass/fence not established in crop.
+40|3,2,0|Low-profile car and large black/red-marked tires supported; livery information lost.
+41|3,1,0|Red car, grass and spectators supported; specific car body details absent.
+42|1,3,1|Composite has two front views; rear-view and wing-position narrative remains wrong; final fragment retained.
+43|3,2,0|Red car and blue/white track markings supported.
+44|3,1,0|Red car on track supported, generic.
+45|3,1,0|Two racing cars and blue/white markings supported; red livery lost because number shared sentence.
+46|2,2,1|Red/black car supported; rear-wing yellow stripe attribution partly incorrect.
+47|1,1,1|Upside-down front-body view still misidentified as rear wing; silver rims not established.
+48|2,0,0|Only blur statement remains; no useful car information.
+49|2,1,1|Red car supported; water spray still called smoke/dust.
+50|3,0,0|Generic racing-car crop description supported; no distinctive visual attributes.
+51|2,3,1|Black/white/red car supported; duplicate large/small rear-wing claims remain.
+52|3,1,0|White/red car supported; company claim and sponsor hashtag removed.
+53|3,2,0|White/red/blue striped livery supported; helmet/other-car number removed.
+54|3,3,0|White/red/black, wings and tires supported; distant sign and driver inference removed.
+55|2,2,1|Track/curb/grass supported; black/red wording misses dominant white central body.
+56|2,2,1|White/red/blue supported; striped barrier not clearly established in crop.
+57|3,1,0|White rear-view car supported; red/blue pattern lost.
+58|3,1,0|Black tire with yellow stripe supported; image is a component crop, not a whole identified car.
+59|0,0,1|Wrong panda face retained; colors do not rescue car information.
+60|2,0,1|Two cars supported; white fence not established; most useful livery lost with collision sentence.
+61|2,2,1|Orange/black car supported; curb still misidentified as checkered flag.
+62|3,1,0|Orange/black car supported; cockpit detail conservatively removed.
+63|1,0,1|White background false; pronoun-only smiling people remain after car/people sentence removed, no useful livery.
+64|3,2,0|Orange/blue low open-wheel car supported; mist/setting and driver speculation removed.
+65|3,2,0|Orange car, low nose and dark background supported; futuristic is retained evaluative wording, not scored as a factual claim.
+66|2,2,1|Orange/blue car supported; other cars not established in tight crop.
+67|3,2,0|Orange/blue low-profile car supported after text/driver claims removed.
+68|2,1,1|Orange/blue body supported; green track conflates surrounding grass with road.
+69|0,0,1|Shirt/flower/person narrative persists as pronouns; wrong subject.
+70|0,1,1|Upside-down car still airborne with confused front/rear and checker pattern.
+71|3,2,0|Black low-profile car supported; teal accents lost.
+72|3,0,0|Garage/shelves supported; car livery and people lost, generic.
+73|1,2,1|Red/yellow hood stripe and rear flag invented; names removed but semantic errors remain.
+74|3,0,0|Garage and white wall supported; all specific car visual detail removed.
+75|3,1,0|Car, grass and red/white barriers supported; livery absent.
+76|1,2,1|Dark car supported; stripe, rear-wing light and buildings not established.
+77|3,0,0|Generic car on track only; usable syntax but no distinctive attributes.
+78|3,1,0|Black/green car supported; rotation/setting ambiguity acknowledged.
+79|2,0,0|Green field/white line supported but only generic object, no car information.
+80|1,1,1|Upside-down track/grass still described as green garage wall.
+81|2,2,1|Wing colors partly supported; rear wing having two tires wrong; tautological car sentence remains.
+82|2,2,1|Black/red/yellow supported; rear wing red/white stripe description wrong.
+83|3,1,0|Car and red/white pit-lane surface supported; no identity or invisible driver details.
+84|1,0,1|Only background remains; blue sky not visible and useful car detail lost.
+85|2,0,1|Car supported but green/yellow curb described as wall; livery lost with branding sentence.
+86|3,0,0|Generic car/track statement supported; useful red/black livery deleted with driver-side sentence.
+87|0,0,1|Glass jar and lit candle remain wrong for tiny car crop.
+88|3,1,0|Blurred black/red/yellow car supported; wrong racing number removed.
+89|3,1,0|Black/red/yellow supported; invisible helmet/posture removed.
+90|3,2,0|Dark/red/yellow flame-like bull motif supported; impossible hand-on-wing statement removed.
+91|2,3,1|Blue/black display car supported; red rim/accent details not established.
+92|2,3,1|Blue/black body and wings supported; other cars/spectators not visible.
+93|1,2,1|Blue tunnel display supported; Formula E category wrong or unestablished for this F1-shaped car.
+94|2,2,1|Blue/black composite supported; staged setting still called race track.
+95|2,3,1|Blue/black display supported; red body accents not established.
+96|2,3,1|Blue/white render supported; rear-wing yellow stripe/rims not established.
+97|1,2,1|Blue/black supported; yellow side stripes and red tires inaccurate.
+98|1,0,1|Dark car fragment remains abstract background; no car information.
+99|3,1,0|Blue race car on track supported; generic.
+100|3,1,0|Black/white car supported; helmet removed with driver sentence.

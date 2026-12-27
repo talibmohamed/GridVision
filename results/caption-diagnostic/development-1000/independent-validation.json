@@ -1,0 +1,12 @@
+{
+  "confirmation_or_test_pixels_opened": 0,
+  "experiment_variants": 9,
+  "groups": 1000,
+  "passed": true,
+  "prediction_rows": 9000,
+  "production_accepted": false,
+  "samples": 1000,
+  "selected_development_crop_byte_checks": 2000,
+  "source_and_previous_evidence_checksums": 281,
+  "vocabularies_refitted_training_only": 18
+}

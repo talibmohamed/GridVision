@@ -1,0 +1,12 @@
+{
+  "release_development_source_counts": {
+    "Formula One Car Detection.v3i.yolov8": 13834,
+    "F1 Car Teams.v1i.folder": 645
+  },
+  "release_all_source_counts": {
+    "Formula One Car Detection.v3i.yolov8": 17292,
+    "F1 Car Teams.v1i.folder": 807
+  },
+  "overlap_previous_pilot_sample_ids": 76,
+  "overlap_previous_pilot_groups": 91
+}

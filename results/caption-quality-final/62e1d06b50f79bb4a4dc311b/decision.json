@@ -1,0 +1,26 @@
+{
+  "status": "quality_gate_failed",
+  "preferred_development_cleaner": "6-visual-focused",
+  "accepted_for_full_generation": false,
+  "full_generation_executed": false,
+  "user_authorization": "Conditional on final assessment supporting provisional configuration; stop on significant quality/integrity problems.",
+  "reason": "Major subject/geometric errors survive cleaning; conservative deletion leaves an empty caption and loses useful car detail. No valid full usable corpus can be assumed.",
+  "major_raw_visual_failure_numbers": [
+    6,
+    20,
+    27,
+    48,
+    59,
+    60,
+    69,
+    70,
+    87
+  ],
+  "final_empty_numbers": [
+    37
+  ],
+  "new_inference_images": 0,
+  "downloads": 0,
+  "held_out_exposure": 0,
+  "raw_source_sha256": "a336243900a04d1199f83c066b5025063ec76a45b0eaab76ce3c2e9edb3dbd89"
+}

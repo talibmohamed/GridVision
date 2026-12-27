@@ -1,0 +1,40 @@
+{
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "content": "The car features a dominant red central section contrasting with black bodywork, including the front and rear wings and side pods. It has large, black racing wheels and a sleek, aerodynamic design with visible carbon fiber components.",
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1797110256,
+    "id": "chatcmpl-7j1H7K4qg53c2doee4qeOaavW3z7Uxhe",
+    "model": "D:\\GridVision-assets\\captions-gguf\\qwen3\\Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+    "object": "chat.completion",
+    "system_fingerprint": "b13171-88405c1af",
+    "timings": {
+      "cache_n": 0,
+      "predicted_ms": 448.634,
+      "predicted_n": 45,
+      "predicted_per_second": 98.07549138050169,
+      "predicted_per_token_ms": 10.196227272727272,
+      "prompt_ms": 372.093,
+      "prompt_n": 480,
+      "prompt_per_second": 1290.000080625005,
+      "prompt_per_token_ms": 0.77519375
+    },
+    "usage": {
+      "completion_tokens": 45,
+      "prompt_tokens": 480,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 525
+    }
+  },
+  "scored": false,
+  "seconds": 0.9168183000001591
+}

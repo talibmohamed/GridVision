@@ -1,0 +1,26 @@
+{
+  "blip-base": {
+    "n": 20,
+    "mean_accuracy": 2.05,
+    "mean_detail": 0.15,
+    "unsupported": 8
+  },
+  "florence-base": {
+    "n": 20,
+    "mean_accuracy": 1.8,
+    "mean_detail": 0.9,
+    "unsupported": 15
+  },
+  "florence-large": {
+    "n": 20,
+    "mean_accuracy": 2.1,
+    "mean_detail": 0.8,
+    "unsupported": 12
+  },
+  "florence-large-more-detailed-160": {
+    "n": 20,
+    "mean_accuracy": 2.1,
+    "mean_detail": 2.25,
+    "unsupported": 16
+  }
+}

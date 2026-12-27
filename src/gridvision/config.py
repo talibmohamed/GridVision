@@ -5,6 +5,7 @@ from pathlib import Path
 
 import yaml
 
+from gridvision.captions.settings import CaptionSettings
 from gridvision.data.settings import CurationSettings
 
 RAW_ROOTS = (
@@ -24,6 +25,7 @@ class Config:
     determinism: str = "relaxed"
     log_level: str = "INFO"
     curation: CurationSettings | None = None
+    captioning: CaptionSettings | None = None
 
     def as_dict(self) -> dict:
         result = {
@@ -37,6 +39,8 @@ class Config:
         }
         if self.curation is not None:
             result["curation"] = self.curation.as_dict()
+        if self.captioning is not None:
+            result["captioning"] = self.captioning.as_dict()
         return result
 
     def output_path(self, path: str | Path) -> Path:
@@ -65,6 +69,7 @@ def load_config(project_root: str | Path, path: str | Path = "configs/default.ya
         "run_root",
         "log_level",
         "curation",
+        "captioning",
     }
     if unknown := data.keys() - allowed:
         raise ValueError(f"Unknown configuration fields: {sorted(map(str, unknown))}")
@@ -97,6 +102,7 @@ def load_config(project_root: str | Path, path: str | Path = "configs/default.ya
         determinism=data.get("determinism", "relaxed"),
         log_level=data.get("log_level", "INFO"),
         curation=CurationSettings.from_dict(data["curation"]) if "curation" in data else None,
+        captioning=CaptionSettings.from_dict(data["captioning"]) if "captioning" in data else None,
     )
     config.output_path(config.run_root)
     if config.curation is not None:
@@ -106,4 +112,8 @@ def load_config(project_root: str | Path, path: str | Path = "configs/default.ya
             config.curation.manifest_root,
         ):
             config.output_path(output)
+    if config.captioning is not None:
+        from gridvision.captions.settings import paths
+
+        paths(config)
     return config

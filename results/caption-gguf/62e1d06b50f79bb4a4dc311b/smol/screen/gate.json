@@ -1,0 +1,32 @@
+{
+  "abstentions": 0,
+  "assessable": 14,
+  "checks": {
+    "accuracy": true,
+    "detail": false,
+    "detail_not_below_v6": true,
+    "generation_coverage": true,
+    "major_errors": true,
+    "resource_headroom": true,
+    "unsupported": false,
+    "useful_assessable": false
+  },
+  "empty": 0,
+  "major_errors": 1,
+  "manual_identifier_captions": 1,
+  "mean_accuracy_all": 1.8,
+  "mean_accuracy_assessable": 2.5714285714285716,
+  "mean_detail_all": 0.95,
+  "mean_detail_assessable": 1.3571428571428572,
+  "mean_words": 14.1,
+  "model": "smol",
+  "passed": false,
+  "production_accepted": false,
+  "raw_identifier_or_number_flags": 2,
+  "reviewed": 20,
+  "stage": "screen",
+  "unique_captions": 20,
+  "unsupported_assertion_captions": 11,
+  "useful_assessable": 11,
+  "useful_total": 11
+}

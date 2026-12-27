@@ -1,0 +1,17 @@
+{
+  "confirmation_and_test_pixels_opened_by_validator": 0,
+  "confirmation_inference_records": 0,
+  "development_crop_byte_checks": 20,
+  "fresh_groups_disjoint_from_pilot": true,
+  "limitation": "No fresh full raw/crop hash audit; held-out images remain unopened.",
+  "passed": true,
+  "previous_evidence_files_unchanged": 154,
+  "production_accepted": false,
+  "python_lock_and_project_unchanged": true,
+  "release_metadata_checksums_valid": true,
+  "scored_outputs": {
+    "qwen25": 20,
+    "qwen3": 20,
+    "smol": 20
+  }
+}

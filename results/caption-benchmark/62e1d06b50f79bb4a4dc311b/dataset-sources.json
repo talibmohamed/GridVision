@@ -1,0 +1,136 @@
+[
+  {
+    "class_names": null,
+    "declared_license": "CC BY 4.0",
+    "evidence": {
+      "README.dataset.txt": {
+        "sha256": "e853dec652e12ed123374d5f3e9e9ab567e48a2606d909d88d9e43ff6aedb121",
+        "text": "# F1 Car Teams > 2023-10-07 11:22am\nhttps://universe.roboflow.com/corriporai/f1-car-teams\n\nProvided by a Roboflow user\nLicense: CC BY 4.0\n\n"
+      },
+      "README.roboflow.txt": {
+        "sha256": "3f4610e71acb49ec39d8f038dd6bd65267235a1aefdac88bd88a72f0e8f0e2f0",
+        "text": "\nF1 Car Teams - v1 2023-10-07 11:22am\n==============================\n\nThis dataset was exported via roboflow.com on October 15, 2023 at 11:56 AM GMT\n\nRoboflow is an end-to-end computer vision platform that helps you\n* collaborate with your team on computer vision projects\n* collect & organize images\n* understand and search unstructured image data\n* annotate, and create datasets\n* export, train, and deploy computer vision models\n* use active learning to improve your dataset over time\n\nFor state of the art Computer Vision training notebooks you can use with this dataset,\nvisit https://github.com/roboflow/notebooks\n\nTo find over 100k other datasets and pre-trained models, visit https://universe.roboflow.com\n\nThe dataset includes 812 images.\nF1-cars are annotated in folder format.\n\nThe following pre-processing was applied to each image:\n* Auto-orientation of pixel data (with EXIF-orientation stripping)\n* Resize to 640x640 (Stretch)\n\nNo image augmentation techniques were applied.\n\n\n"
+      }
+    },
+    "format": "folder",
+    "id": "F1 Car Teams.v1i.folder",
+    "label_map": {
+      "alfaromeo": "alfaromeo",
+      "alphatauri": "alphatauri",
+      "alpine": "alpine",
+      "astonmartin": "astonmartin",
+      "ferrari": "ferrari",
+      "haas": "haas",
+      "mclaren": "mclaren",
+      "mercedes": "mercedes",
+      "redbull": "redbull",
+      "williams": "williams"
+    }
+  },
+  {
+    "class_names": [
+      "Alfa Romeo Racing",
+      "Alpha Tauri",
+      "Alpine F1 Team",
+      "Antonio Giovinazzi",
+      "Aston Martin F1 Medical Car",
+      "Aston Martin F1 Safety Car",
+      "Aston Martin F1 car",
+      "Barriers",
+      "Black flag with orange dot",
+      "Bollard",
+      "Carlos Sainz",
+      "Causing a Minor Collision",
+      "Causing a Significant Collision",
+      "Causing collision deemed avoidable - Moderate",
+      "Charles Leclerc",
+      "Chequered flag",
+      "Collision",
+      "Crashes on their own",
+      "Dangerous Driving causing a crash or Endangering Others",
+      "Daniel Ricciardo",
+      "Esteban Ocon",
+      "Fernando Alonso",
+      "Ferrari",
+      "GREENflag",
+      "George Russell",
+      "Grass",
+      "Gravel Trap",
+      "Haas F1 Team",
+      "Incorrect starting position",
+      "Inside the White Line",
+      "Intentional Collision with another car",
+      "Kimi Raikonnen",
+      "Lance Stroll",
+      "Lando Norris",
+      "Left the circuit and rejoined unsafely forcing another driver off track",
+      "Lewis Hamilton",
+      "Max Verstappen",
+      "Mclaren",
+      "Mercedes",
+      "Mercedes AMG F1 Medical car",
+      "Mercedes AMG F1 Safety car",
+      "Mick Schumacher",
+      "Moving under Breaking whilst defending",
+      "Nicholas Latifi",
+      "Nikita Mazepin",
+      "Outside the White Line",
+      "Overtaking Off Track",
+      "Overtaking and gaining Lasting advantage",
+      "PINK FLAG",
+      "Perez",
+      "Pierre Gasly",
+      "RED FLAG",
+      "RED-YELLOW FLAG",
+      "Racing Incident",
+      "Red-White Kerbs",
+      "Redbull",
+      "Robert Kubica",
+      "Run-Off Area",
+      "Sebastian Vettel",
+      "Service Road",
+      "Track Limits Violation",
+      "Track Surface",
+      "Unsafe Release in the Pitlane",
+      "Valtteri Bottas",
+      "WHITEflag",
+      "Williams Racing",
+      "Yuki Tsunoda",
+      "debris",
+      "fire",
+      "flag-detection",
+      "half black half white flag",
+      "spark",
+      "yellow flag"
+    ],
+    "declared_license": "CC BY 4.0",
+    "evidence": {
+      "README.dataset.txt": {
+        "sha256": "75cbc9463f8486cf7b8bc878c52d6c2350ad9d5ae70e769364a1ce84d5256603",
+        "text": "# Formula One Car Detection  > 2025-04-15 9:06pm\nhttps://universe.roboflow.com/gp-guardian-qxtyu/formula-one-car-detection-jyalf-rba3n\n\nProvided by a Roboflow user\nLicense: CC BY 4.0\n\n"
+      },
+      "README.roboflow.txt": {
+        "sha256": "b8923feff872dd8a3bb18972fcd8f3f3966118e941f01be8afc8c86744007628",
+        "text": "\nFormula One Car Detection  - v3 2025-04-15 9:06pm\n==============================\n\nThis dataset was exported via roboflow.com on December 4, 2026 at 8:44 PM GMT\n\nRoboflow is an end-to-end computer vision platform that helps you\n* collaborate with your team on computer vision projects\n* collect & organize images\n* understand and search unstructured image data\n* annotate, and create datasets\n* export, train, and deploy computer vision models\n* use active learning to improve your dataset over time\n\nFor state of the art Computer Vision training notebooks you can use with this dataset,\nvisit https://github.com/roboflow/notebooks\n\nTo find over 100k other datasets and pre-trained models, visit https://universe.roboflow.com\n\nThe dataset includes 19503 images.\nFormula-one-cars are annotated in YOLOv8 format.\n\nThe following pre-processing was applied to each image:\n* Auto-orientation of pixel data (with EXIF-orientation stripping)\n\nThe following augmentation was applied to create 3 versions of each source image:\n* Randomly crop between 0 and 20 percent of the image\n* Salt and pepper noise was applied to 0.1 percent of pixels\n\n\n"
+      },
+      "data.yaml": {
+        "sha256": "3694e9d5161fa1081338dc25706c34004647de124382b4d329a6b985210aa189",
+        "text": "train: ../train/images\nval: ../valid/images\ntest: ../test/images\n\nnc: 73\nnames: ['Alfa Romeo Racing', 'Alpha Tauri', 'Alpine F1 Team', 'Antonio Giovinazzi', 'Aston Martin F1 Medical Car', 'Aston Martin F1 Safety Car', 'Aston Martin F1 car', 'Barriers', 'Black flag with orange dot', 'Bollard', 'Carlos Sainz', 'Causing a Minor Collision', 'Causing a Significant Collision', 'Causing collision deemed avoidable - Moderate', 'Charles Leclerc', 'Chequered flag', 'Collision', 'Crashes on their own', 'Dangerous Driving causing a crash or Endangering Others', 'Daniel Ricciardo', 'Esteban Ocon', 'Fernando Alonso', 'Ferrari', 'GREENflag', 'George Russell', 'Grass', 'Gravel Trap', 'Haas F1 Team', 'Incorrect starting position', 'Inside the White Line', 'Intentional Collision with another car', 'Kimi Raikonnen', 'Lance Stroll', 'Lando Norris', 'Left the circuit and rejoined unsafely forcing another driver off track', 'Lewis Hamilton', 'Max Verstappen', 'Mclaren', 'Mercedes', 'Mercedes AMG F1 Medical car', 'Mercedes AMG F1 Safety car', 'Mick Schumacher', 'Moving under Breaking whilst defending', 'Nicholas Latifi', 'Nikita Mazepin', 'Outside the White Line', 'Overtaking Off Track', 'Overtaking and gaining Lasting advantage', 'PINK FLAG', 'Perez', 'Pierre Gasly', 'RED FLAG', 'RED-YELLOW FLAG', 'Racing Incident', 'Red-White Kerbs', 'Redbull', 'Robert Kubica', 'Run-Off Area', 'Sebastian Vettel', 'Service Road', 'Track Limits Violation', 'Track Surface', 'Unsafe Release in the Pitlane', 'Valtteri Bottas', 'WHITEflag', 'Williams Racing', 'Yuki Tsunoda', 'debris', 'fire', 'flag-detection', 'half black half white flag', 'spark', 'yellow flag']\n\nroboflow:\n  workspace: gp-guardian-qxtyu\n  project: formula-one-car-detection-jyalf-rba3n\n  version: 3\n  license: CC BY 4.0\n  url: https://universe.roboflow.com/gp-guardian-qxtyu/formula-one-car-detection-jyalf-rba3n/dataset/3"
+      }
+    },
+    "format": "detection",
+    "id": "Formula One Car Detection.v3i.yolov8",
+    "label_map": {
+      "Alfa Romeo Racing": "alfaromeo",
+      "Alpha Tauri": "alphatauri",
+      "Alpine F1 Team": "alpine",
+      "Aston Martin F1 car": "astonmartin",
+      "Ferrari": "ferrari",
+      "Haas F1 Team": "haas",
+      "Mclaren": "mclaren",
+      "Mercedes": "mercedes",
+      "Redbull": "redbull",
+      "Williams Racing": "williams"
+    }
+  }
+]

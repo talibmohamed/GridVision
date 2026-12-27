@@ -1,0 +1,20 @@
+1|3,2,0,0|Black/red body and visible front/rear wings supported without added identities.
+6|0,0,1,0|11x11 pixels do not establish streamlined front end or visible wings.
+11|2,2,1,0|Black/white and yellow tire markings supported; yellow rims mislocates sidewall markings.
+20|0,0,1,0|Narrow body/wing fragment does not show wheels with colored detailing.
+21|3,2,0,0|Blue/white/red livery and front/rear wings supported.
+27|1,0,1,1|Tire/body fragment mistaken for black car with white racing stripes and visible wheels.
+31|2,2,1,0|Green/black/yellow supported; rims themselves are black, not yellow.
+37|2,2,1,0|Green/black/white body supported; white rims false.
+41|3,2,0,0|Red/white/black and front/rear wings supported; no invented driver or diffuser.
+48|0,0,1,0|Tiny grey fragment does not establish a white body or white-rimmed wheels.
+59|0,0,1,0|Tiny colored crop does not establish rear/body or wheel detailing.
+60|3,2,0,0|Recognizes two white cars with black/red and blue/red accents rather than collision/prone driver.
+69|0,0,1,0|Blurred tiny crop cannot establish orange rims and precise white accents.
+70|2,1,1,0|Dark/red/white body broadly supported; wheel red/white detailing not established; no airborne story.
+71|2,1,1,0|Black car supported; teal accents and red/teal tire rings inaccurately simplified to blue/white and blue rims.
+78|2,1,1,0|Dark car visible, but green livery missed and wheel white/red detailing not established.
+81|2,2,1,0|Yellow/red/blue visible but dominance overstated; yellow tire marks called rims.
+87|0,0,1,0|Tiny indistinct crop does not support white body/purple accents/silver rim assertions.
+91|0,0,0,0|Degenerate repeated G output reaches token cap; no English caption or useful visual information.
+99|0,0,0,0|Degenerate repeated G output reaches token cap; no English caption or useful visual information.

@@ -1,0 +1,565 @@
+{
+  "scope": "three development-only 20-image screens; no extension, confirmation or production selection",
+  "files": [
+    {
+      "path": "assessability.jsonl",
+      "bytes": 37606,
+      "sha256": "6bd57fef5e6f6ffdefebe7223fd3dff396182162befa074f3ef0c3f941a7ab6a"
+    },
+    {
+      "path": "checks/format.txt",
+      "bytes": 28,
+      "sha256": "5e114bba4ea032ca84210a92d3da45de1b2df8aa4daf217ebc2dce3372dc3071"
+    },
+    {
+      "path": "checks/git-ignore.txt",
+      "bytes": 365,
+      "sha256": "1041d85e9879532cf6adc34c17808f435ceb8fcdfba4efe8ff98287e0b4e0b1a"
+    },
+    {
+      "path": "checks/openspec-strict.txt",
+      "bytes": 263,
+      "sha256": "ce1aaf0aedce6a5ca12d6cd10fba4f0279285a8fb82e07fe70dae17978d07fcf"
+    },
+    {
+      "path": "checks/pytest-cpu.txt",
+      "bytes": 1042,
+      "sha256": "fd978918f50b5beed5bbe3b6a56da07b6c07d8924ace3cf21adce22560b2dc88"
+    },
+    {
+      "path": "checks/ruff.txt",
+      "bytes": 20,
+      "sha256": "a4443afdcfb6d7363adb285762515ccf7cf50473b1a05c20c1a50f6bed4d26b0"
+    },
+    {
+      "path": "comparisons/florence-v5-screen.json",
+      "bytes": 555,
+      "sha256": "44b754f58842e3e9bae69fae22f851c526c9ffb4dfcab170f8febdd373353fad"
+    },
+    {
+      "path": "comparisons/florence-v6-screen.json",
+      "bytes": 542,
+      "sha256": "1ad894a610892b3014d030bc74b3ec4cbdbe5cba87f2066679379f449c461f12"
+    },
+    {
+      "path": "confirmation-reserved.jsonl",
+      "bytes": 14511,
+      "sha256": "4086af106a445cd7c2cd789a715277f8f304eae7723b2f226b1b7fc1c049a347"
+    },
+    {
+      "path": "cuda-allocation-excerpts.json",
+      "bytes": 2085,
+      "sha256": "da32868d7ecc35135d64ba91f51b18f228c6ac4aa3a9adaa7aeacedf5bc54586"
+    },
+    {
+      "path": "cuda-runtime-api-version.json",
+      "bytes": 137,
+      "sha256": "6b348676daed1a86496acd41e6685b8c4fb859cedfae4752ad689397f59acfc6"
+    },
+    {
+      "path": "cuda-runtime-versions.json",
+      "bytes": 245,
+      "sha256": "2bb1d9f8062bac7e05b7814c71c21da500a6d8df1e9c38dca12f81d6b705e1cb"
+    },
+    {
+      "path": "devices.txt",
+      "bytes": 91,
+      "sha256": "e7c5f0edaaf0d0198d86c55fa608f03078eca1c553cce9cf3027f65067c785b5"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 526,
+      "sha256": "4e09855521b87ee981fc5b11c58841ae138a419f2860d8ae253efe37c626e3c3"
+    },
+    {
+      "path": "failure-cases.json",
+      "bytes": 1203,
+      "sha256": "423489f0a6310afb573b73acd4ff21060f093589b1d6114685e074f3baa8b158"
+    },
+    {
+      "path": "figures/screen-quality.pdf",
+      "bytes": 20099,
+      "sha256": "56ac79323891f6c5dde5788c623ad65338eadce1a30ff9709ce8909d1df6efe6"
+    },
+    {
+      "path": "figures/screen-quality.png",
+      "bytes": 98111,
+      "sha256": "9560e808bb151f6e90d143a608cf715cafd9f40fdac4e2819957c7d9cafac267"
+    },
+    {
+      "path": "figures/screen-quality.svg",
+      "bytes": 67048,
+      "sha256": "cd646de2ab1b85a9ee4c706cadb40139292b331f9199505ca05daf6fbb3d00c9"
+    },
+    {
+      "path": "florence-assessment.txt",
+      "bytes": 2015,
+      "sha256": "bd4b1413a1538e271bda61d17d6cd41fd6c587cd79848be54952392cc7ac8b97"
+    },
+    {
+      "path": "hardware-refresh.json",
+      "bytes": 816,
+      "sha256": "c82119a20e2bb4badd048721638931a0d9af7f51142b61e4e226e77e052d8568"
+    },
+    {
+      "path": "images/assessability/01.jpg",
+      "bytes": 305010,
+      "sha256": "81b10a0f1f27d9083f286c53a87b90768cb627694e02e5a61206c54de0ea3b02"
+    },
+    {
+      "path": "images/assessability/02.jpg",
+      "bytes": 273420,
+      "sha256": "006dfe1494d9ef07321541708cc4a8ffa2ada47a131ca8d6f0e2422812c04ba5"
+    },
+    {
+      "path": "images/assessability/03.jpg",
+      "bytes": 287503,
+      "sha256": "c8c567119fb35f1fa127d851816c01f1ee7e99dde9602f47ae614ca98b8c61ad"
+    },
+    {
+      "path": "images/assessability/04.jpg",
+      "bytes": 258222,
+      "sha256": "88c24c32795c32501dd62546a982a010d00bb34506ca7bb2db55e04ce9a6591a"
+    },
+    {
+      "path": "images/assessability/05.jpg",
+      "bytes": 310338,
+      "sha256": "40a461c8118493cc7af65e722c89619a0f923926b4008687104fe30c2614637e"
+    },
+    {
+      "path": "images/assessability/06.jpg",
+      "bytes": 265327,
+      "sha256": "1c70f8049c4c1c35a5edf5e87f7975e15303ce0603e071cb6d6255b34168e389"
+    },
+    {
+      "path": "images/assessability/07.jpg",
+      "bytes": 347699,
+      "sha256": "c715f78d432b3a5a4a894adbc852c91a62b052049347fdb003f65c9d3b975864"
+    },
+    {
+      "path": "images/assessability/08.jpg",
+      "bytes": 356522,
+      "sha256": "7c4b0ff3859f7cda801f1c6601aef9bedf017cf82edef3ffa7fcb2077d9c49b8"
+    },
+    {
+      "path": "images/assessability/09.jpg",
+      "bytes": 321794,
+      "sha256": "6f6df91a504823a0a1a8325002701819ddd38a09c1c28053d56e95a13afcae15"
+    },
+    {
+      "path": "images/assessability/10.jpg",
+      "bytes": 314716,
+      "sha256": "444c5ae81dc00f84a16dcc81f193e5c7a85a3973c2bf144f30c19885d639ec0c"
+    },
+    {
+      "path": "images/qwen25-screen/01.jpg",
+      "bytes": 621851,
+      "sha256": "1129ebb0941b825a2457dabecd1eeca0ba82a5ab77f792eab61992759ef521c1"
+    },
+    {
+      "path": "images/qwen25-screen/02.jpg",
+      "bytes": 616636,
+      "sha256": "30d9bf5fc29d8ccf06eac7b03637bf0bce5e74a6276d57942dd30d454c3fbadc"
+    },
+    {
+      "path": "images/qwen25-screen/03.jpg",
+      "bytes": 612824,
+      "sha256": "690dd1952c50a2dcc4c15e8ef6d301b2b8c2d7683ce5458b94d13a69ab99c86d"
+    },
+    {
+      "path": "images/qwen25-screen/04.jpg",
+      "bytes": 655788,
+      "sha256": "13f0fc0df9d0faec6fefda2be444e8a6513a006a250c994df3c7021ff1fe637e"
+    },
+    {
+      "path": "images/qwen3-screen/01.jpg",
+      "bytes": 653009,
+      "sha256": "268d4372bd72f36f263e2141a76448c71dddc9c931df617cfd5421e7310e3eab"
+    },
+    {
+      "path": "images/qwen3-screen/02.jpg",
+      "bytes": 666372,
+      "sha256": "cb246315eddb4b3b4ded97c6d8d7594b6a303b4ae2a56c322ac990f7d97bac9a"
+    },
+    {
+      "path": "images/qwen3-screen/03.jpg",
+      "bytes": 665969,
+      "sha256": "599575b303c56a0cb996a96cf799c98c3ef2a2af6bb0294b43953d04bc39e2de"
+    },
+    {
+      "path": "images/qwen3-screen/04.jpg",
+      "bytes": 692151,
+      "sha256": "e0fc72496428954b3649aaa2a4398bc3cf67d2a4e6c0a7e73794ee133d504e5f"
+    },
+    {
+      "path": "images/representative-comparison.jpg",
+      "bytes": 296649,
+      "sha256": "d167e0f960f0bdc8df9baee980d7cd284c601cb1b8abe9578e63408dd89866e2"
+    },
+    {
+      "path": "images/smol-screen/01.jpg",
+      "bytes": 579289,
+      "sha256": "72ca1cfbd15b8a5aad1bedd57d688a386859ddf530d20cf8bf48eac9abfd52ae"
+    },
+    {
+      "path": "images/smol-screen/02.jpg",
+      "bytes": 585624,
+      "sha256": "5dfa04da075a9857c9c9b30d3e6dd19813bd2673872de63c3c2425229d2df4e1"
+    },
+    {
+      "path": "images/smol-screen/03.jpg",
+      "bytes": 580288,
+      "sha256": "7abb701d88b78df2407ce17a065192b73741eb522beac0fc304352be5ce76fca"
+    },
+    {
+      "path": "images/smol-screen/04.jpg",
+      "bytes": 601595,
+      "sha256": "06966ced3cbfb9aef2c0c17e80067826176176d298b21320c22d435bd1fae007"
+    },
+    {
+      "path": "independent-validation.json",
+      "bytes": 545,
+      "sha256": "51a6b3551e979c62b29fb26d32e5cc5b67603c3b925f31d1f7fdc78bf2d44457"
+    },
+    {
+      "path": "nvidia-memory-idle.txt",
+      "bytes": 895,
+      "sha256": "2fbb4756dae543107cde51d30cd43e511c491be93bed2a0aebfafd74ae0a4fca"
+    },
+    {
+      "path": "pilot.jsonl",
+      "bytes": 82936,
+      "sha256": "4821cda5f4f7fc0458ae09d8b5dd3627028b0a84b43c3c657e2ea1c78f11a7ae"
+    },
+    {
+      "path": "preservation-before.json",
+      "bytes": 468,
+      "sha256": "fae0abdc23b6665d214802eecd7c001604f91fe56e0b04a4cf2e1c8d5770ea51"
+    },
+    {
+      "path": "process-memory-telemetry-availability.txt",
+      "bytes": 552,
+      "sha256": "c4794cd8181e5ca3eaf9582623fa8637fa24d2d93189f20848c2239453b77aa8"
+    },
+    {
+      "path": "protocol.json",
+      "bytes": 6987,
+      "sha256": "31653cb4a80354e9d36b6141795fc1415582a45c551f451e3fb086e7f8788a1d"
+    },
+    {
+      "path": "qwen25/assets.json",
+      "bytes": 6713,
+      "sha256": "e6584bdeae63f003450b27f4172bbbf0508aaeeecc7c001bd39c222359f66c2f"
+    },
+    {
+      "path": "qwen25/preflight.json",
+      "bytes": 727,
+      "sha256": "99c47212fd80bb244161b7bb473611ec84e6863f6d0bda26715826119c229c39"
+    },
+    {
+      "path": "qwen25/README.md",
+      "bytes": 163,
+      "sha256": "cef55b28477dacf0e17f42fa73be4a7ba1955115d337c7776ae5d6db29dfe549"
+    },
+    {
+      "path": "qwen25/screen/benchmark.json",
+      "bytes": 821,
+      "sha256": "a858d4cc766855271b73815cf4a69aa46b42769b18d05a54e2f618e82f66b9c3"
+    },
+    {
+      "path": "qwen25/screen/captions.jsonl",
+      "bytes": 41929,
+      "sha256": "11df6f4a76e7a42f39875d51b5394721f0f8307369a5c82734a95699b34312c6"
+    },
+    {
+      "path": "qwen25/screen/gate.json",
+      "bytes": 829,
+      "sha256": "73728ab988844b40985011e4236d5ed2173e4fbad31f238cdfb483f4a2300231"
+    },
+    {
+      "path": "qwen25/screen/gpu-samples.jsonl",
+      "bytes": 5178,
+      "sha256": "bc88f73c0760e3dbd5916a1de2c04d0e225088b21c6072dc38c65f70c5873bd0"
+    },
+    {
+      "path": "qwen25/screen/measurements.jsonl",
+      "bytes": 10291,
+      "sha256": "3f53034e0bc88510c653f6bcc6f63e40cf181445b26f3091bddc6fec97d40070"
+    },
+    {
+      "path": "qwen25/screen/profile.json",
+      "bytes": 7517,
+      "sha256": "25b94ecce891420a9d7af4d7facf2bc3bd08e31f851ef5fa13b5b53edee2c921"
+    },
+    {
+      "path": "qwen25/screen/server-properties.json",
+      "bytes": 3739,
+      "sha256": "98282af3ae4d1166f9cbca8ab7910d97ad671e02d5c58685e4f98545018e51c1"
+    },
+    {
+      "path": "qwen25/screen/server.log",
+      "bytes": 1450865,
+      "sha256": "c20ff2508a6088f71dc269b721986d6ba27b60d9ee5868ec8ad5e57f47b23484"
+    },
+    {
+      "path": "qwen25/screen/warmup.json",
+      "bytes": 1228,
+      "sha256": "be2d7565b3316878a03716d062dfe08415988f999f6bd577927ca75fd6d1354c"
+    },
+    {
+      "path": "qwen25-assessment.txt",
+      "bytes": 1850,
+      "sha256": "2e67a904599120b421db553bb800a5487134ea9fa0d451106ae372b2beb9700b"
+    },
+    {
+      "path": "qwen25-download.log",
+      "bytes": 6971,
+      "sha256": "b008be37dc646c4472feb5d4123ccf8c4e06dc14406a3c01a30360d5a9400494"
+    },
+    {
+      "path": "qwen3/assets.json",
+      "bytes": 6701,
+      "sha256": "ef4f8ad674fbf2800a7e2417f943b2055e4b53a26ec92aace2b946c18120a480"
+    },
+    {
+      "path": "qwen3/preflight.json",
+      "bytes": 728,
+      "sha256": "46a6bb5a7072ce0f95705a377c8c6c51867ba4f9fc7b4ef1abd00078909c102e"
+    },
+    {
+      "path": "qwen3/README.md",
+      "bytes": 5789,
+      "sha256": "3d50ed633b88c42249a9fd9771899d751b3e75a57f698ec35babcd3a0c7b6110"
+    },
+    {
+      "path": "qwen3/runtime-validation-attempt-01/failure.json",
+      "bytes": 178,
+      "sha256": "0977a9ebfff0b00da78513782feb4df4d24ac22dbcc487653a2646f1938135e3"
+    },
+    {
+      "path": "qwen3/runtime-validation-attempt-01/profile.json",
+      "bytes": 7503,
+      "sha256": "394c1cff872927502679f77cce233e6b3a7b9afda670d4b5e494522f44f09d04"
+    },
+    {
+      "path": "qwen3/runtime-validation-attempt-01/server-properties.json",
+      "bytes": 8174,
+      "sha256": "c9ee1ec72ffadf2ebd2876631a70c8c8da560b79bea014b21a75d33b93c422c6"
+    },
+    {
+      "path": "qwen3/runtime-validation-attempt-01/server.log",
+      "bytes": 1491,
+      "sha256": "5942814c475519c1890fa9c6b090b40133542bd38ecc4089df37a16ca010ae67"
+    },
+    {
+      "path": "qwen3/screen/benchmark.json",
+      "bytes": 821,
+      "sha256": "f288623cb7d45e6173b67b6972b695e643feb8bb4daf79206b6be4ec81cd22a8"
+    },
+    {
+      "path": "qwen3/screen/captions.jsonl",
+      "bytes": 47311,
+      "sha256": "1ec893207550b9b41a68665fb29c1fb3fd47eb99b8aa4727c280d3134b776123"
+    },
+    {
+      "path": "qwen3/screen/encoder-resource-excerpts.txt",
+      "bytes": 4558,
+      "sha256": "e063516c229c70ce55d5fefb0636e4edb4661a257b72d83b314371d62f1e2d42"
+    },
+    {
+      "path": "qwen3/screen/gate.json",
+      "bytes": 823,
+      "sha256": "318029488ce8ba86ea19199abc1ca3739c70d491cbccd3eacfa288cbff4fe31c"
+    },
+    {
+      "path": "qwen3/screen/gpu-samples.jsonl",
+      "bytes": 5870,
+      "sha256": "431b9d8fe2f0faa12ca689a7faf98400353cfa900231119e0a3b3b0e0063bb1f"
+    },
+    {
+      "path": "qwen3/screen/measurements.jsonl",
+      "bytes": 10278,
+      "sha256": "26430ac5bc0b339cb61ba6375c9e37d1ceda2de82e4c473453fcc1f8c8f55673"
+    },
+    {
+      "path": "qwen3/screen/profile.json",
+      "bytes": 7503,
+      "sha256": "5e31add464db69cf9db22bb1105a09e4e629063f903045aa8f1844ea4931991d"
+    },
+    {
+      "path": "qwen3/screen/server-properties.json",
+      "bytes": 8174,
+      "sha256": "518b3b97fb7c09517fb5bcdecd693ef01d3b755e621a7acbc91dc520150df990"
+    },
+    {
+      "path": "qwen3/screen/server.log",
+      "bytes": 1635848,
+      "sha256": "e2706473b7038aa5739d85a913d115d270d770ca76f1f6861f7f76763959a886"
+    },
+    {
+      "path": "qwen3/screen/warmup.json",
+      "bytes": 1296,
+      "sha256": "d9b5dfccdf3006e4e738d4e42651cb3a3d5d15d2324e3b4b9fd8ac726a281ade"
+    },
+    {
+      "path": "qwen3-assessment.txt",
+      "bytes": 2110,
+      "sha256": "9062737c5e6a405077c86011fc53638917335aa56f0c838c11f12beadc08c5ad"
+    },
+    {
+      "path": "reservation-validation.json",
+      "bytes": 514,
+      "sha256": "b234b57ccf3460a49fecb9822d3fc35b756cc46b1f7d706379464978b754f06e"
+    },
+    {
+      "path": "reviews/florence-v5-screen.jsonl",
+      "bytes": 6945,
+      "sha256": "bece207fb9c92bbaadb5657874124849b8681f307a087e4dbbadfd53b6cecc32"
+    },
+    {
+      "path": "reviews/florence-v6-screen.jsonl",
+      "bytes": 6955,
+      "sha256": "3878930f9e5bb6941d8635149de07615f5a39be7d5da4a9144dc11ce949842b3"
+    },
+    {
+      "path": "reviews/qwen25-screen.jsonl",
+      "bytes": 6974,
+      "sha256": "5e6ef16e3e134ebe6f72a800d73fbaeaf998e3ebc3742c3a4939cda450eb854a"
+    },
+    {
+      "path": "reviews/qwen3-screen.jsonl",
+      "bytes": 7216,
+      "sha256": "645ca100f24884f6515218cc59d527faf789cbec8b100dc44b54603aaef3c24f"
+    },
+    {
+      "path": "reviews/smol-screen.jsonl",
+      "bytes": 6811,
+      "sha256": "bb3403d87220d22d2c8be25d806cc6eebef3cfc3d9c2dbbd1098fef7f0398a00"
+    },
+    {
+      "path": "screen-comparison.csv",
+      "bytes": 717,
+      "sha256": "1a5e15fa813964b24655cbad55a2c6f83d335beb5a49387044ef55d0a1913c12"
+    },
+    {
+      "path": "screen.jsonl",
+      "bytes": 16671,
+      "sha256": "e661daf130ee6cd4068842fe788b22f5e2cf37bcbdaf5a2cdb0439674b1fbbe0"
+    },
+    {
+      "path": "smol/assets.json",
+      "bytes": 6712,
+      "sha256": "68a03ad84d46b8986ab363b87d4efbc168d2bddce52f571583ccaaec9c848a80"
+    },
+    {
+      "path": "smol/preflight.json",
+      "bytes": 728,
+      "sha256": "92d78b0f2a1084bec4f57a20a2f2255ffc9c6cbd8ff39a9e15923eb99080338b"
+    },
+    {
+      "path": "smol/README.md",
+      "bytes": 271,
+      "sha256": "8405361492f33bdd9fdaeb0b49f2a12e4e9f268399daececcafc808f9b75cc40"
+    },
+    {
+      "path": "smol/screen/benchmark.json",
+      "bytes": 820,
+      "sha256": "ce9fa7da588e3cdfef3033293a059833df9e5ef2b20b062735711f3971f63375"
+    },
+    {
+      "path": "smol/screen/captions.jsonl",
+      "bytes": 38563,
+      "sha256": "5758af3452864e64c165baa085c8e5f81acb1d3bb7adb548651493a21bd12a7f"
+    },
+    {
+      "path": "smol/screen/gate.json",
+      "bytes": 824,
+      "sha256": "31da64e26fc20ce8e61c65d278ab0666b65f001e53eb5fc04fbde1c4663c1a94"
+    },
+    {
+      "path": "smol/screen/gpu-samples.jsonl",
+      "bytes": 3775,
+      "sha256": "d651398ba11652180a87e97b5b009bfa90373fabc34d4252fd802e93bf8214f1"
+    },
+    {
+      "path": "smol/screen/measurements.jsonl",
+      "bytes": 10238,
+      "sha256": "f9f7a69c31845788c246dd426172d4842df4a6457576badf77d501e8299439b2"
+    },
+    {
+      "path": "smol/screen/profile.json",
+      "bytes": 7514,
+      "sha256": "ef945115d6ab6018d38aa453897ee8968d1098bc1181a4ced427a779667566ad"
+    },
+    {
+      "path": "smol/screen/server-properties.json",
+      "bytes": 3124,
+      "sha256": "bce029dbfbddac3f0356f1c3331ff48dca32fdf579bc17a5cc62cc71af02495e"
+    },
+    {
+      "path": "smol/screen/server.log",
+      "bytes": 1058824,
+      "sha256": "880ce18037f329a47d2d2dbd23ff6835b49e8148274019eefd4213149f52cb99"
+    },
+    {
+      "path": "smol/screen/warmup.json",
+      "bytes": 1138,
+      "sha256": "3569f80e0c6be636b2dca23d073a0ba040d24ea7f360478415ae8cd34e1cf354"
+    },
+    {
+      "path": "smol-download.log",
+      "bytes": 6969,
+      "sha256": "8ba1bd8e2bd886a9137bf3164a09978dfb706a4238070ba1704cfa91daff0e5f"
+    },
+    {
+      "path": "source/captions-gguf.yaml",
+      "bytes": 2389,
+      "sha256": "a768af36f9db55b38bfae9ccc91f4061c19e547dcc62e5d2a1f9a8ffded5559e"
+    },
+    {
+      "path": "source/gguf.py",
+      "bytes": 15702,
+      "sha256": "15c28fe5d338dc588c251a0c9b562af9d5f1a539f6c6eaffeab760ac8b179778"
+    },
+    {
+      "path": "source/gguf_assets.py",
+      "bytes": 10096,
+      "sha256": "b027cc97b9219365405b92811c03d5dff87f2c7e1cfe6d26c46c567c9a20f4f4"
+    },
+    {
+      "path": "source/gguf_pilot.py",
+      "bytes": 6923,
+      "sha256": "60068b9ab9e7f3e0ebae2ee85fb5841a92d32b3b63b4db3898cd6e912c4ab126"
+    },
+    {
+      "path": "source/gguf_review.py",
+      "bytes": 8037,
+      "sha256": "1597b8ee5aaa1430b4583be5c648030857cb89c57a2b843eb563fe9c1916c997"
+    },
+    {
+      "path": "source/plot_gguf_benchmark.py",
+      "bytes": 4224,
+      "sha256": "1e6794b2f27f0e00f6199042b34414ef034e96f03c7465c3b20782c293bd4ce3"
+    },
+    {
+      "path": "source/report_gguf_benchmark.py",
+      "bytes": 3710,
+      "sha256": "1f3b108f8b99741b0d4a437c5c57c4ede1f68ce76270bdce514bcb39c4aad393"
+    },
+    {
+      "path": "source/test_gguf.py",
+      "bytes": 5566,
+      "sha256": "624ecf43c4c42d9baa5651573d5c235e288ca1233704f60c7d4277d40ba84972"
+    },
+    {
+      "path": "source/validate_gguf_benchmark.py",
+      "bytes": 5367,
+      "sha256": "ac67be449c15c576edbfaa1b237423af3acddd5d03a929c9e02eaecef3b52aba"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 8633,
+      "sha256": "7c3652ced026e34a39297414926ed3f3321e676c1da7d706971bfce02405e9c0"
+    }
+  ]
+}

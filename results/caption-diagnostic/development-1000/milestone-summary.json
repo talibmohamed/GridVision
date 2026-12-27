@@ -1,0 +1,27 @@
+{
+  "scope": "completed bounded development-only diagnostic; no production acceptance",
+  "source_release": "2e499524895fae75035d0722",
+  "samples": 1000,
+  "independent_groups": 1000,
+  "existing_folds": [
+    334,
+    333,
+    333
+  ],
+  "caption_inferences_new": 1912,
+  "real_image_warmups": 2,
+  "raw_cache_reuses": 88,
+  "generation_failures": 0,
+  "qwen_empty": 0,
+  "florence_empty": 6,
+  "qwen_macro_f1": 0.7690588915782295,
+  "florence_macro_f1": 0.6600753249188316,
+  "recommendation": "Qwen3 Q4_K_M with tested minimal-global-delete-v1, subject to explicit production approval",
+  "quality_gates_retroactively_passed": false,
+  "confirmation_images_opened": 0,
+  "test_images_opened": 0,
+  "full_generation_executed": false,
+  "production_accepted": false,
+  "neural_classifier_training_started": false,
+  "snapshot_note": "Executed caption runner snapshot captured before runs matches both run hashes. Current sources include post-completion no-op guards and formatting; numerical settings/fit code unchanged."
+}

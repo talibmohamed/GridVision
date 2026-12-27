@@ -1,0 +1,45 @@
+{
+  "by_fold": {
+    "0": 33,
+    "1": 37,
+    "2": 30
+  },
+  "by_source": {
+    "F1 Car Teams.v1i.folder": 50,
+    "Formula One Car Detection.v3i.yolov8": 50
+  },
+  "by_team": {
+    "alfaromeo": 10,
+    "alphatauri": 10,
+    "alpine": 10,
+    "astonmartin": 10,
+    "ferrari": 10,
+    "haas": 10,
+    "mclaren": 10,
+    "mercedes": 10,
+    "redbull": 10,
+    "williams": 10
+  },
+  "conditions": "Domain/viewpoint tags remain unknown until genuine visual QA.",
+  "features": {
+    "boundary_contact": 77,
+    "coordinate_repaired": 2,
+    "fold:0": 33,
+    "fold:1": 37,
+    "fold:2": 30,
+    "folder_label_sampled_qa": 50,
+    "normal-size": 89,
+    "regular": 78,
+    "small": 11,
+    "small_area": 9,
+    "small_side": 12,
+    "tall": 9,
+    "wide": 13
+  },
+  "groups": 100,
+  "id": "62e1d06b50f79bb4a4dc311b",
+  "samples": 100,
+  "seed": 42,
+  "source_record_sha256": "964b940f6ec925f37a6ea9fedf9c6fb07d8a57d81e9c16141f0d97bd5d15337b",
+  "source_release": "2e499524895fae75035d0722"
+}

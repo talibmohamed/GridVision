@@ -1,0 +1,117 @@
+{
+  "attempts": [
+    {
+      "attempt_id": "20261213T005435Z-ec275a3f",
+      "cache_hits": {
+        "legacy": 1008,
+        "production": 20
+      },
+      "elapsed_including_cache_setup_seconds": 30.114509,
+      "errors": [],
+      "final_telemetry_complete": true,
+      "gpu_baseline": {
+        "driver": "576.52",
+        "free_mib": 5867.0,
+        "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "total_mib": 8192.0,
+        "used_mib": 2154.0
+      },
+      "gpu_minimum_free_mib": 2112.0,
+      "gpu_sampling_interval_seconds": 0.5,
+      "gpu_total_peak_mib": 5909.0,
+      "load_seconds": 3.0138003999963985,
+      "new_image_attempts": 25,
+      "production_accepted": true,
+      "started": "2026-12-13T00:54:35.031622+00:00",
+      "uncached_seconds": 16.050220900018758,
+      "utc_completed": "2026-12-13T00:55:05.146131+00:00",
+      "wall_seconds": 27.08324790000188
+    },
+    {
+      "attempt_id": "20261213T005718Z-67aad61f",
+      "elapsed_including_cache_setup_seconds": null,
+      "elapsed_to_last_saved_request_seconds": 460.595805,
+      "errors": [],
+      "final_telemetry_complete": false,
+      "gpu_baseline": null,
+      "gpu_minimum_free_mib": null,
+      "gpu_total_peak_mib": null,
+      "interruption_reason": "User explicitly requested pause until tomorrow",
+      "new_image_attempts": 606,
+      "started": "2026-12-13T00:57:18.911827+00:00",
+      "uncached_seconds": 442.50034420003067,
+      "utc_completed": "2026-12-13T01:06:08.656053+00:00",
+      "wall_seconds": null
+    },
+    {
+      "attempt_id": "20261227T150122Z-b1571303",
+      "cache_hits": {
+        "legacy": 0,
+        "production": 1659
+      },
+      "elapsed_including_cache_setup_seconds": 14752.06151,
+      "errors": [],
+      "final_telemetry_complete": true,
+      "gpu_baseline": {
+        "driver": "576.52",
+        "free_mib": 5180.0,
+        "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+        "total_mib": 8192.0,
+        "used_mib": 2841.0
+      },
+      "gpu_minimum_free_mib": 1108.0,
+      "gpu_sampling_interval_seconds": 0.5,
+      "gpu_total_peak_mib": 6913.0,
+      "load_seconds": 3.513896099990234,
+      "new_image_attempts": 16440,
+      "production_accepted": true,
+      "started": "2026-12-27T15:01:22.461278+00:00",
+      "uncached_seconds": 13780.124259096803,
+      "utc_completed": "2026-12-27T19:07:14.522788+00:00",
+      "wall_seconds": 14749.622578600072
+    }
+  ],
+  "calendar_elapsed_including_user_pauses_seconds": 1275159.491166,
+  "checkpoint_resume_preserved_cache_records": 1053,
+  "checkpoint_resume_preserved_sample_raw_captions": 1053,
+  "corpus_rows_reused_without_new_corpus_inference": 1028,
+  "gpu_peak_covers_all_attempts": false,
+  "interrupted_attempts_with_missing_final_telemetry": 1,
+  "latency_seconds": {
+    "max": 6.809773499961011,
+    "median": 0.814996900036931,
+    "p95": 1.0614552500192076
+  },
+  "measured_wall_seconds_complete_attempts": 14776.705826500074,
+  "minimum_sampled_free_gpu_mib": 1108.0,
+  "new_corpus_image_ids": 17071,
+  "new_image_attempts_including_retries": 17071,
+  "per_attempt_gpu_increment_mib": [
+    3755.0,
+    4072.0
+  ],
+  "resume_checks": [
+    {
+      "preserved_content_records": 1053,
+      "preserved_raw_captions": 1053,
+      "snapshot": "resume-before.json"
+    },
+    {
+      "preserved_content_records": 1659,
+      "preserved_raw_captions": 1659,
+      "snapshot": "resumptions/20261227T145951Z/checkpoint-before.json"
+    }
+  ],
+  "same_policy_retries": 0,
+  "sampled_total_gpu_peak_mib": 6913.0,
+  "samples": 18099,
+  "semantic_perfect_caption_coverage": "not established; confirmation contains visual errors",
+  "status": "operationally_complete",
+  "summed_active_attempt_wall_seconds": null,
+  "summed_attempt_elapsed_including_cache_setup_seconds": 14782.176019,
+  "test_used_for_selection": false,
+  "timing_definition": "request time includes decode/HTTP/filter; excludes atomic cache writes and manifest checkpoints; active wall includes those plus load/warm-up",
+  "uncached_images_per_second": 1.1989177511793419,
+  "uncached_request_seconds": 14238.674824196853,
+  "usable_proxy_samples": 18099
+}

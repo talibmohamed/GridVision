@@ -1,0 +1,35 @@
+{
+  "cpu_tests_passed": 49,
+  "cuda_caption_smokes_passed": 3,
+  "hardware_cuda_execution": "passed",
+  "raw_files_unchanged": 39823,
+  "frozen_release_files_unchanged": 18149,
+  "pilot_unique_samples": 100,
+  "pilot_unique_groups": 100,
+  "held_out_samples_generated": 0,
+  "full_generation_authorized": false,
+  "baseline_strict_clean_validation": {
+    "blip-base": "fails: 7 unusable cleaned captions (expected quality outcome)",
+    "florence-base": "passed 100",
+    "florence-large": "passed 100"
+  },
+  "richer_160_validation": "passed 100",
+  "scope": "groups 1-6; real groups 7-8 deferred",
+  "cpu_tests_deselected": 6,
+  "cpu_test_seconds": 26.16,
+  "ruff": "lint and format passed",
+  "openspec_strict": {
+    "passed": 7,
+    "failed": 0
+  },
+  "openspec_tasks": {
+    "complete": 15,
+    "total": 19,
+    "deferred": [
+      16,
+      17,
+      18,
+      19
+    ]
+  }
+}

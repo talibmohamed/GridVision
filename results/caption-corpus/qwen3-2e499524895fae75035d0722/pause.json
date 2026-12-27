@@ -1,0 +1,13 @@
+{
+  "attempt_timing_note": "Ctrl-C ended process before finally; append-only request measurements and atomic content records survive, final wall/peak GPU summary unavailable for interrupted attempt.",
+  "candidate_id": "e0f830d780e0357f1ccd41e1",
+  "completed": 1659,
+  "gpu_processes_verified_stopped": true,
+  "interrupted_attempt": "20261213T005718Z-67aad61f",
+  "pending": 16440,
+  "raw_caption_manifest_sha256": "fed16c2deda12b63d5aca958e3fc4613595e4d71c9d17642d9045fa831eed4c4",
+  "reason": "User explicitly requested pause until tomorrow",
+  "requested": 18099,
+  "state": "paused_by_user",
+  "utc": "2026-12-13T01:06:08.656053+00:00"
+}

@@ -1,0 +1,7 @@
+schema_version: 1
+seed: 42
+device: cuda
+determinism: relaxed
+run_root: runs
+log_level: INFO
+captioning: {}

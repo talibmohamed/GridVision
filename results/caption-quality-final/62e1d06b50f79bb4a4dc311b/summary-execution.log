@@ -1,0 +1,109 @@
+{
+  "v5": {
+    "assessed": 100,
+    "accuracy_mean": 1.46,
+    "supported_detail_mean": 2.0,
+    "unsupported_captions": 99,
+    "mean_words": 95.52,
+    "lexically_usable": 100,
+    "detail_zero": 10,
+    "placeholders_captions": 61,
+    "placeholders_total": 127,
+    "racing_number_captions": 27,
+    "digit_captions": 38,
+    "new_audit_identifier_captions": 20,
+    "unique_texts": 100
+  },
+  "visual-candidate1": {
+    "assessed": 100,
+    "accuracy_mean": 1.86,
+    "supported_detail_mean": 1.83,
+    "unsupported_captions": 73,
+    "mean_words": 53.88,
+    "lexically_usable": 100,
+    "detail_zero": 11,
+    "placeholders_captions": 0,
+    "placeholders_total": 0,
+    "racing_number_captions": 0,
+    "digit_captions": 10,
+    "new_audit_identifier_captions": 10,
+    "unique_texts": 100
+  },
+  "visual": {
+    "assessed": 100,
+    "accuracy_mean": 2.23,
+    "supported_detail_mean": 1.44,
+    "unsupported_captions": 47,
+    "mean_words": 36.15,
+    "lexically_usable": 99,
+    "detail_zero": 20,
+    "placeholders_captions": 0,
+    "placeholders_total": 0,
+    "racing_number_captions": 0,
+    "digit_captions": 0,
+    "new_audit_identifier_captions": 0,
+    "unique_texts": 99
+  }
+}
+{
+  "placeholder_count": {
+    "empirical_mi_bits": 0.4895651182253966,
+    "permutation_mean_bits": 0.37280364164848045,
+    "permutation_p": 0.025974025974025976,
+    "categories": 7,
+    "permutations": 1000,
+    "seed": 42,
+    "shuffle": "within source"
+  },
+  "racing_numbers": {
+    "empirical_mi_bits": 0.8811624751435643,
+    "permutation_mean_bits": 0.787621239824283,
+    "permutation_p": 0.000999000999000999,
+    "categories": 21,
+    "permutations": 1000,
+    "seed": 42,
+    "shuffle": "within source"
+  },
+  "counts_by_team": {
+    "alfaromeo": {
+      "placeholder_mean": 0.7,
+      "number_captions": 5
+    },
+    "alphatauri": {
+      "placeholder_mean": 1.3,
+      "number_captions": 2
+    },
+    "alpine": {
+      "placeholder_mean": 1.6,
+      "number_captions": 1
+    },
+    "astonmartin": {
+      "placeholder_mean": 1.8,
+      "number_captions": 2
+    },
+    "ferrari": {
+      "placeholder_mean": 1.3,
+      "number_captions": 5
+    },
+    "haas": {
+      "placeholder_mean": 0.6,
+      "number_captions": 4
+    },
+    "mclaren": {
+      "placeholder_mean": 0.1,
+      "number_captions": 0
+    },
+    "mercedes": {
+      "placeholder_mean": 2.0,
+      "number_captions": 3
+    },
+    "redbull": {
+      "placeholder_mean": 2.2,
+      "number_captions": 3
+    },
+    "williams": {
+      "placeholder_mean": 1.1,
+      "number_captions": 2
+    }
+  }
+}

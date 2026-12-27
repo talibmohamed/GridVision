@@ -1,0 +1,9 @@
+{
+  "candidate_id": "e0f830d780e0357f1ccd41e1",
+  "captions_sha256": "8a12e56aee0dddbdabd5a3a7547707fa4ab4c2d5ccad00fc6f2a2062acb07cf1",
+  "claim_of_perfect_visual_accuracy": false,
+  "integrity_after_sha256": "e08fea85d51b9ed5cb932e59d7eede6681a9ec1f68d5297de3dbb059a9a37b5c",
+  "samples": 18099,
+  "status": "operationally_complete",
+  "validation_sha256": "73e99d5ab08d47e11b1071617facb8e92d2d171ca040b46acb0a4ea80b89cb7f"
+}

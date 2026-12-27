@@ -1,0 +1,12 @@
+[
+  {
+    "name": "cudart64_12.dll",
+    "file_version": "6,14,11,12040",
+    "product_version": "6,14,11,12040"
+  },
+  {
+    "name": "cublas64_12.dll",
+    "file_version": "6,14,11,1245",
+    "product_version": "6,14,11,1245"
+  }
+]

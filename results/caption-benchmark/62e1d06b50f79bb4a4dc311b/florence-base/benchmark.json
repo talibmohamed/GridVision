@@ -1,0 +1,45 @@
+{
+  "cache_hits": 0,
+  "generation_seconds": 36.38000000012107,
+  "gpu_free_after_load_mib": 6646.0,
+  "gpu_total_mib": 8191.5,
+  "images_per_second": 2.4767801857620846,
+  "load_seconds": 1.5309999999881256,
+  "median_batch_seconds": 0.3904999999795109,
+  "model": "florence-base",
+  "oom_events": [],
+  "p95_batch_seconds": 0.5779999999809661,
+  "peak_allocated_mib": 1087.62841796875,
+  "peak_reserved_mib": 1292.0,
+  "pilot_id": "62e1d06b50f79bb4a4dc311b",
+  "probes": [
+    {
+      "batch_size": 1,
+      "headroom_mib": 6468.44091796875,
+      "images_per_second": 2.517834662188794,
+      "peak_reserved_mib": 680.0,
+      "status": "success"
+    },
+    {
+      "batch_size": 2,
+      "headroom_mib": 6311.046875,
+      "images_per_second": 1.8416206261500916,
+      "peak_reserved_mib": 858.0,
+      "status": "success"
+    },
+    {
+      "batch_size": 4,
+      "headroom_mib": 5999.7587890625,
+      "images_per_second": 2.169589585974645,
+      "peak_reserved_mib": 1292.0,
+      "status": "success"
+    }
+  ],
+  "profile_id": "b47b331a4c93fcc57f9d6e4d",
+  "requested": 100,
+  "stable_batch_size": 1,
+  "status": "benchmarked",
+  "success": 100,
+  "uncached_pilot_images": 100,
+  "uncached_pilot_seconds": 40.37499999994179
+}

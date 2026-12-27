@@ -1,0 +1,100 @@
+1|2,2,1|3,1,0|Visible black/red livery; roofline and tread claims unsupported. Deletion loses wing and reflective-floor detail.
+2|2,3,1|2,3,1|Red/black render and striped background supported; year and material claims speculative; visual text has empty lettering context.
+3|2,2,1|2,1,1|Two white/red cars and striped curb supported; speed/intensity assertion survives candidate.
+4|1,2,1|2,1,1|Red/white car supported; wet-track inference removed, but white helmet/red suit cannot be established confidently.
+5|2,3,1|2,3,1|Warehouse, livery and people visible; detailed suit/light-direction claims exceed visible evidence.
+6|0,0,1|0,0,1|Tiny red car crop is described as a flower; both policies preserve wrong object and mood.
+7|2,3,1|2,3,1|White/red/green and stripe detail supported; distant buildings not established in crop.
+8|2,2,1|2,2,1|Red/white open-wheel shape supported; racing number and white helmet assertions not reliable.
+9|1,2,1|2,2,1|White/red car supported; ORLEX text, number, green helmet and wet inference unsupported; helmet remains after deletion.
+10|1,2,1|2,2,1|Top-down red/white car; 59 and green helmet incorrect or not established; candidate retains helmet error.
+11|2,3,1|2,3,1|Black/white livery and wings visible; image-type claim uncertain; repeated identity/number removed.
+12|1,2,1|3,1,0|White/black/red visible; driver actions, speed and misspelled team text removed; candidate has grammar fragment.
+13|2,2,1|3,3,0|White/navy render, stripe and black wheels supported; wheel-condition judgment removed.
+14|3,3,0|3,3,0|Showroom, geometric wall, circular platform and grey tiles supported; identity text removed with punctuation damage.
+15|1,2,1|3,1,0|Black/white and yellow wheel accents supported; helmet, speed and flag claims removed, leaving a fragment.
+16|1,1,1|3,1,0|Dark car front visible; wetness/focus claims unsupported and removed; remaining logo sentence generic.
+17|1,1,1|1,1,1|White/navy side crop; roaring-mouth logo interpretation wrong and survives placeholder removal.
+18|1,2,1|1,2,1|Black/white rear view supported; driver posture, helmet and sky claims exceed visible crop; posture retained.
+19|2,2,1|3,2,0|Dark/white car and yellow background band visible; driver/turn inference removed.
+20|0,0,1|0,0,1|Narrow car fragment described as keyboard, hand and blue shirt; cleaning cannot restore target.
+21|2,2,1|3,1,0|Blue foreground car and orange background car supported; readiness/driver/camera claims removed.
+22|2,3,1|2,3,1|Two blue/pink renders supported; one wholly pink car and repeated dynamic claim are inaccurate or vague; grammar loss.
+23|2,3,1|2,3,1|Pink/blue car and large black wheels supported; checkered side flag unsupported; Mapere typo retained.
+24|2,3,1|3,3,0|Blue/pink/white body and black tires supported; weather and checker-pattern claims removed; fragment remains.
+25|2,3,1|2,3,1|Blue/pink livery and tiled dark setting supported; futuristic mood is not a visible fact; empty letters clause retained.
+26|1,0,1|1,0,1|Tiny bright crop gives only colors/background and imagined energy; neither identifies useful car structure.
+27|0,0,1|0,0,1|Crop is tire/body fragment; chair/table and sole-light-source narrative is unsupported under both policies.
+28|2,3,1|2,3,1|Blue/red/green livery supported; static render called moving car on track; candidate still calls floor track and infers motion.
+29|1,2,1|2,2,1|Wet track and rear blue/white car visible; red/white suit and torso posture cannot be seen and remain.
+30|1,2,1|2,2,1|Blue car with red/white accents supported; wet weather and driver/sponsor text unsupported; deletion leaves driver-name fragment.
+31|2,3,1|2,3,1|Green/black car and industrial beams visible; several other cars and exact windows not established.
+32|2,3,1|2,3,1|Green/black livery and yellow tire markings supported; precise wing/stripe description partly inaccurate; lettering fragment remains.
+33|1,2,1|1,2,1|Teal/black render mislabeled as AMG F1 car; AMG residue persists after names removed.
+34|2,3,1|2,3,1|Teal car and rear wing supported; pink stripe is red in image; substring deletion damages brand to br.
+35|2,2,1|2,2,1|Front green/black car supported; tread assertion removed, but Aronco logo misspelling and blue-logo claim remain.
+36|1,1,1|1,1,1|Small front-view car supports dark/green color; precise suit/helmet colors not established and remain.
+37|1,3,1|1,3,1|Overhead teal/black car supports shape detail; AMG identity and blue/white stripe claims unreliable; AMG survives.
+38|1,1,1|2,1,1|Dark teal car on track; hands and body motion removed; black/red/white description misses dominant green.
+39|2,3,1|2,2,1|Green/black car and green helmet visible; grass/fence not established in this crop and remain.
+40|2,3,1|3,3,0|Green/black, low shape and red tire rings visible; speculative background removed.
+41|2,3,1|3,1,0|Red car, grass and spectators supported; race-event inference removed, with useful cockpit detail also lost.
+42|1,3,1|1,3,1|Composite has two front views; rear-view and left/right wing narrative wrong under both policies; truncation persists.
+43|2,2,1|3,2,0|Red car and blue/white track edges supported; driver actions, white helmet and event inference removed.
+44|1,1,1|3,1,0|Red front-view car supported; wetness and speed claims removed; output becomes generic.
+45|2,3,1|3,2,0|Two red cars and blue/white track markings visible; recent rain and shared-number claims removed; fragment remains.
+46|2,3,1|2,3,1|Rotated red/black car with yellow lettering; wing location/stripe attribution partly wrong and survives.
+47|1,2,1|1,2,1|Upside-down car; caption misidentifies front body as rear wing and assumes motion; rear-wing error remains.
+48|0,0,1|0,0,1|Tiny grey vehicle fragment described as distressed human face; wrong subject remains after cleanup.
+49|2,3,1|2,2,1|Red car and water spray visible; smoke/dust and black helmet not established; both retained.
+50|1,1,1|1,1,1|Tight red/black front-body crop; driver helmet/posture not visible and retained.
+51|2,3,1|2,3,1|Black/white/red studio car visible; two rear-wing description confuses components; persists.
+52|1,2,1|1,2,1|Advertisement colors and white/red car supported; money-transfer sponsor called driving-services company; identifying hashtag survives.
+53|2,2,1|2,2,1|White/red/blue car supported; helmet green and second-car number not established; both survive deletion.
+54|2,3,1|3,3,0|White/red/black, tires and wings visible; distant F1 sign, checker pattern and driver intent removed.
+55|2,2,1|2,2,1|Red/white curb and grass supported; black/red omits large white body and changes dominant livery; remains.
+56|2,2,1|2,2,1|White/red/blue side car supported; turn inferred and striped barrier not clearly established in crop; candidate retains barrier.
+57|2,2,1|3,1,0|Rear white car supported; cockpit/motion/grass-fence assumptions removed; color detail also lost.
+58|1,1,1|3,1,0|Tire-only crop; black tire and yellow stripe visible; tread and F1/F2 invented, removed by candidate. Not a complete identified car.
+59|0,0,1|0,0,1|Tiny vehicle crop described as panda face; both policies retain wrong object.
+60|0,1,1|0,0,1|Two cars visible; collision and driver lying on ground invented; candidate retains prone-driver story and loses colors.
+61|1,2,1|1,2,1|Orange/black car supported; hand resting on ground and checkered flag false; both remain.
+62|2,2,1|3,2,0|Orange/black livery and bright helmet supported; OTR visible but not a primary text feature; candidate retains useful color.
+63|2,2,1|2,2,1|Two men and orange/yellow car visible; white background wrong and persists.
+64|2,2,1|2,2,1|Orange/blue car and mist supported; practice-session assertion removed; checkered barrier still unsupported.
+65|2,3,1|2,3,1|Orange car and blue triangular light structure supported; rays/grid and futuristic judgments partly ungrounded and retained.
+66|1,2,1|1,2,1|Rotated orange/blue car visible; exact helmet/suit and other cars not established and remain.
+67|2,2,1|3,2,0|Orange/blue low open-wheel car supported; CITY text and inferred setting removed.
+68|1,2,1|2,2,1|Rotated orange/blue car visible; BACON text and motion removed; track described as green rather than grass beside asphalt.
+69|0,0,1|0,0,1|Tiny car crop described as face with flower on head; candidate retains wrong subject.
+70|0,1,1|0,1,1|Upside-down car interpreted as airborne with confused front/rear and checker pattern; cleaning cannot correct geometry.
+71|2,2,1|3,2,0|Black low-profile car supported; motion and background-gradient interpretation removed, also losing teal accents.
+72|1,2,1|1,2,1|Garage/group portrait visible; people count and all-white-shirt claim wrong; residual AMG remains.
+73|1,2,1|1,2,1|Silver/teal front car supported; red/yellow hood and rear checkered flag invented; candidate preserves wrong livery details.
+74|2,2,1|2,2,1|Silver/teal garage car and people supported; no-wear assertion removed; teamviewer and AMG identifiers remain.
+75|2,2,1|3,1,0|Silver/teal car and red/white barriers supported; 14 and speed removed; AMG residue still a shortcut despite accurate scene.
+76|1,2,1|1,2,1|Black/green car visible; red/green stripe, brake-light location and buildings not established and remain.
+77|2,2,1|2,1,1|Black car supported; helmet color and rear/side details uncertain; candidate retains helmet plus AMG shortcut.
+78|2,2,1|3,1,0|Rotated black/green car supported; inferred motion/camera view removed, yielding simple color description.
+79|1,0,1|2,0,0|Partial vehicle against green area; truck/van inference removed, but output lacks useful car detail.
+80|1,1,1|1,1,1|Upside-down rear-body crop; grass/track interpreted as green garage wall, retained along with AMG residue.
+81|2,3,1|2,3,1|Blue/red/yellow render supported; rear wing having two tires is a component error that survives cleaning.
+82|2,3,1|2,3,1|Black/red/yellow front render supported; rear wing color/pattern not accurate; retained.
+83|2,3,1|2,2,1|Dark car and red pit-lane surface visible; race-event inference removed, but helmet color not established.
+84|1,2,1|1,2,1|Two men and blue/red car supported; yellow cap called helmet, seated man called standing, sky not visible; persists.
+85|2,2,1|2,1,1|Dark/red/yellow car and green/yellow curb visible; curb described as wall, retained after speculative driver/weather removal.
+86|2,2,1|3,2,0|Rotated dark/red livery visible; desert/building and speed interpretation removed.
+87|0,0,1|0,0,1|Tiny car crop described as glass jar with lit candle; wrong subject survives cleaning.
+88|1,1,1|3,1,0|Blurred black/red/yellow car supported; invented number 44 and flag removed; grammar fragment remains.
+89|1,2,1|1,2,1|Rotated dark/red/yellow car supported; detailed helmet and torso pose not visible; retained.
+90|1,2,1|1,2,1|Dark/red/yellow livery supported; impossible hand resting on rear wing survives cleaning.
+91|2,3,1|2,3,1|Blue display car and screen supported; rim colors/floor/mood overclaimed; candidate loses lettering but retains mood and fragment.
+92|2,3,1|2,3,1|Blue/black car, wings and curb supported; other cars and spectators not visible and retained.
+93|1,2,1|1,2,1|Blue open-wheel display car and tunnel visible; Formula E category and two-person count unsupported; retained.
+94|2,3,1|2,3,1|Blue/black composite and wheels supported; track setting, number/text details unreliable; sponsor names remain in both.
+95|2,3,1|2,3,1|Blue car and lit screen supported; red accents, concrete floor and dramatic-effect claim not established; candidate retains fragment.
+96|2,3,1|2,3,1|Blue/white render supported; yellow rear-wing stripe and exact wheel rims not established; retained.
+97|1,2,1|1,2,1|Blue/black side car supported; yellow stripe and white helmet not supported; remain after number/flag removal.
+98|1,0,1|1,0,1|Small dark car fragment becomes abstract background and mood narrative; no useful car description under either policy.
+99|1,1,1|3,1,0|Small blue car visible; exact racing suit and turn/track inference removed; candidate becomes generic but accurate.
+100|2,2,1|3,2,0|Front black/white car and colored helmet supported; aesthetic/camera assertions removed.

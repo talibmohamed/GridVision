@@ -1,0 +1,21 @@
+schema_version: 1
+seed: 42
+samples_per_team: 100
+result_root: results/caption-diagnostic/development-1000
+release_dir: data/manifests/2e499524895fae75035d0722
+gguf_results: results/caption-gguf/62e1d06b50f79bb4a4dc311b
+florence_results: results/caption-benchmark/62e1d06b50f79bb4a4dc311b/florence-large-more-detailed-160
+florence_config: configs/captions-more-detailed-160.yaml
+florence_rules: configs/caption-visual-candidate.yaml
+qwen_rules: configs/caption-identifiers.yaml
+qwen_filter_version: minimal-global-delete-v1
+tfidf:
+  ngram_range: [1, 2]
+  min_df: 2
+  max_features: 10000
+  sublinear_tf: true
+logistic_regression:
+  C: 1.0
+  solver: lbfgs
+  max_iter: 1000
+color_allowlist: [black, white, red, blue, green, yellow, orange, pink, purple, silver, grey, gray, teal, turquoise, cyan, navy, gold, brown, metallic, multicolored, multicoloured]

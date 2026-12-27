@@ -1,0 +1,17 @@
+{
+  "samples": 20,
+  "groups": 20,
+  "generation_success": 20,
+  "nonempty_cleaned": 20,
+  "known_identifier_or_number_flags": 0,
+  "manual_identifier_leakage": 0,
+  "mean_accuracy": 2,
+  "mean_supported_detail": 2.4,
+  "major_subject_errors": 0,
+  "unsupported_assertion_captions": 19,
+  "reviewer_origin": "single unblinded agent, actual image-caption inspection; no human ratings",
+  "old_visual_gate_pass_claimed": false,
+  "configuration_changed_using_confirmation": false,
+  "operational_passed": true,
+  "decision": "Proceed under explicit utility-based authorization; visual errors remain limitations, especially tire/rim confusion and component extrapolation."
+}

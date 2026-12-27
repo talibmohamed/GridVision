@@ -1,0 +1,27 @@
+{
+  "origin": "Actual development outputs and visual QA, never test captions",
+  "versions": [
+    {
+      "version": 1,
+      "change": "Initial global team/driver/sponsor names"
+    },
+    {
+      "version": 2,
+      "change": "Mask explicit chassis codes seen in pilot outputs"
+    },
+    {
+      "version": 3,
+      "change": "Strip decoder padding tokens; add Force India alias after QA"
+    },
+    {
+      "version": 4,
+      "change": "Add observed historical drivers and chassis/alias variants; preserve generic visual chrome"
+    },
+    {
+      "version": 5,
+      "change": "Contextual quoted Chrome/HALF masking and observed Alphata/Hinas/Hina spellings"
+    }
+  ],
+  "raw_outputs_preserved": true,
+  "current_policy": "proposed, not accepted/frozen for full generation"
+}

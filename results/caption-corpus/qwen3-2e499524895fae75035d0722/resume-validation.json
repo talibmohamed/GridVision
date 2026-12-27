@@ -1,0 +1,18 @@
+{
+  "partial_checkpoint_was_not_claimed_complete": true,
+  "passed": true,
+  "preserved_content_records": 1053,
+  "preserved_raw_captions": 1053,
+  "snapshots": [
+    {
+      "preserved_content_records": 1053,
+      "preserved_raw_captions": 1053,
+      "snapshot": "resume-before.json"
+    },
+    {
+      "preserved_content_records": 1659,
+      "preserved_raw_captions": 1659,
+      "snapshot": "resumptions/20261227T145951Z/checkpoint-before.json"
+    }
+  ]
+}

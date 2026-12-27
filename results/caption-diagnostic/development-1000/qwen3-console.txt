@@ -1,0 +1,72 @@
+qwen3 25/988 newly processed
+qwen3 50/988 newly processed
+qwen3 75/988 newly processed
+qwen3 100/988 newly processed
+qwen3 125/988 newly processed
+qwen3 150/988 newly processed
+qwen3 175/988 newly processed
+qwen3 200/988 newly processed
+qwen3 225/988 newly processed
+qwen3 250/988 newly processed
+qwen3 275/988 newly processed
+qwen3 300/988 newly processed
+qwen3 325/988 newly processed
+qwen3 350/988 newly processed
+qwen3 375/988 newly processed
+qwen3 400/988 newly processed
+qwen3 425/988 newly processed
+qwen3 450/988 newly processed
+qwen3 475/988 newly processed
+qwen3 500/988 newly processed
+qwen3 525/988 newly processed
+qwen3 550/988 newly processed
+qwen3 575/988 newly processed
+qwen3 600/988 newly processed
+qwen3 625/988 newly processed
+qwen3 650/988 newly processed
+qwen3 675/988 newly processed
+qwen3 700/988 newly processed
+qwen3 725/988 newly processed
+qwen3 750/988 newly processed
+qwen3 775/988 newly processed
+qwen3 800/988 newly processed
+qwen3 825/988 newly processed
+qwen3 850/988 newly processed
+qwen3 875/988 newly processed
+qwen3 900/988 newly processed
+qwen3 925/988 newly processed
+qwen3 950/988 newly processed
+qwen3 975/988 newly processed
+qwen3 988/988 newly processed
+{
+  "model": "qwen3",
+  "requested": 1000,
+  "rows": 1000,
+  "success": 1000,
+  "failed": 0,
+  "empty_cleaned": 0,
+  "flagged_cleaned": 0,
+  "old_cache_hits": 12,
+  "resume_hits": 0,
+  "new_requests_images": 988,
+  "uncached_seconds": 914.7531896001237,
+  "uncached_images_per_second": 1.0800727575838194,
+  "wall_seconds": 935.1636075999995,
+  "load_seconds": 3.003874799993355,
+  "warmup_seconds": 1.0392611999996006,
+  "real_image_warmups": 1,
+  "gpu_baseline": {
+    "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "driver": "576.52",
+    "total_mib": 8192.0,
+    "used_mib": 2127.0,
+    "free_mib": 5894.0
+  },
+  "gpu_sampled_total_peak_mib": 6066.0,
+  "gpu_minimum_free_mib": 1955.0,
+  "gpu_sampling_interval_seconds": 0.5,
+  "telemetry_errors": [],
+  "pytorch_peak_allocated_mib": null,
+  "pytorch_peak_reserved_mib": null,
+  "production_accepted": false
+}

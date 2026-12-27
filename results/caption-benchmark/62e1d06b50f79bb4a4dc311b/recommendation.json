@@ -1,0 +1,23 @@
+{
+  "status": "proposed_not_accepted",
+  "model": "florence-large",
+  "repository": "microsoft/Florence-2-large",
+  "revision": "21a599d414c4d928c9032694c424fb94458e3594",
+  "task": "<MORE_DETAILED_CAPTION>",
+  "max_new_tokens": 160,
+  "num_beams": 1,
+  "do_sample": false,
+  "precision": "float16",
+  "attention": "eager",
+  "native_image_size": [
+    768,
+    768
+  ],
+  "batch_size": 4,
+  "retry": "halve on OOM to 1 without changing semantics",
+  "seed": 42,
+  "cleaning_policy_version": 5,
+  "profile_id": "ec50fd829483da2a3cc31074",
+  "full_generation_authorized": false,
+  "rationale": "Most supported visual detail in matched pilot QA, at higher cost and with material remaining unsupported statements. It is not ground truth or accepted selection."
+}

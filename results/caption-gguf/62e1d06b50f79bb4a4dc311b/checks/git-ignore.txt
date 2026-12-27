@@ -1,0 +1,6 @@
+.gitignore:9:.tools/	.tools/llama.cpp/b13171-cuda12.4/llama-server.exe
+.gitignore:19:.venv/	.venv/Scripts/python.exe
+.gitignore:2:data/raw/	data/raw/ignore-probe.jpg
+.gitignore:63:results/**/cache/	results/caption-gguf/62e1d06b50f79bb4a4dc311b/qwen3/cache/ignore-probe.json
+.gitignore:29:*.gguf	weights-probe.gguf
+.gitignore:41:.cache/	.cache/uv/ignore-probe

@@ -1,0 +1,7 @@
+{
+  "authorization": "User approved utility-based Qwen3 selection; final reserved confirmation, then conditionally all 18099 captions; no neural training/archive",
+  "candidate_id": "e0f830d780e0357f1ccd41e1",
+  "confirmation_sha256": "56b6c146e663c9ed5a66ee88f8985cf3c386203d179fa237d40625425a3db62a",
+  "production_accepted": true,
+  "selection_basis": "downstream utility; historical quality gates remain failed"
+}

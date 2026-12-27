@@ -1,0 +1,40 @@
+{
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "content": "The car features a dominant orange and black color scheme with a blue accent along the side, and its aerodynamic bodywork includes a large rear wing and front splitter. The wheels are black with blue rims, and the vehicle has a low-slung, sleek profile with visible suspension components.",
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1797119992,
+    "id": "chatcmpl-xJXcSYvuH9kXpsio6Pqc5IYXYaySdK6o",
+    "model": "D:\\GridVision-assets\\captions-gguf\\qwen3\\Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+    "object": "chat.completion",
+    "system_fingerprint": "b13171-88405c1af",
+    "timings": {
+      "cache_n": 0,
+      "predicted_ms": 567.739,
+      "predicted_n": 58,
+      "predicted_per_second": 100.3982463772966,
+      "predicted_per_token_ms": 9.960333333333335,
+      "prompt_ms": 351.068,
+      "prompt_n": 480,
+      "prompt_per_second": 1367.256485922955,
+      "prompt_per_token_ms": 0.7313916666666667
+    },
+    "usage": {
+      "completion_tokens": 58,
+      "prompt_tokens": 480,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 538
+    }
+  },
+  "scored": false,
+  "seconds": 1.0392611999996006
+}

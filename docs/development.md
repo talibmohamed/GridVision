@@ -25,7 +25,8 @@ best observed model under stated constraints, not a proven global optimum.
   Compare ResNet18/EfficientNet-B0, GloVe LSTM/GRU and feature-concatenation fusion.
 - Benchmark BLIP Base, Florence-2 Base and Florence-2 Large; consider Qwen2.5-VL 3B
   only if hardware permits. Select by quality, visual informativeness, label leakage,
-  throughput and GPU memory. No generator or caption masking policy is selected.
+  throughput and GPU memory. The later explicit utility-based decision selected the
+  frozen Qwen3 Q4_K_M policy described in `docs/caption-corpus.md`.
   Never feed ground-truth labels or label-bearing paths into caption generation.
 - Synthetic captions are derived representations, not independent observations.
   Fusion is not guaranteed to beat unimodal models.
@@ -41,8 +42,8 @@ best observed model under stated constraints, not a proven global optimum.
 7. `produce-academic-deliverables` - report and presentation.
 
 Foundation and dataset curation commands are implemented. The curation workflow
-is documented in `docs/dataset-curation.md`. Captioner/embedding downloads, caption
-generation and training remain later steps.
+is documented in `docs/dataset-curation.md`. The local caption corpus is generated;
+embedding assets and neural classifier training remain later authorized steps.
 
 ## Code and experiments
 
@@ -79,10 +80,34 @@ does not authorize applying a change. The foundation implementation was approved
 and archived on 4 December 2026; its requirements are in `openspec/specs/`.
 Dataset curation was approved, synchronized and archived on 5 December 2026.
 Release `2e499524895fae75035d0722` and its partitions remain frozen.
-The later roadmap changes have not started.
+Caption generation is implemented under the archived third change. The utility-selected
+frozen Qwen3 policy generated all 18,099 development/test captions; final validation
+and actual costs are documented in `docs/caption-corpus.md`.
+Later classifier/fusion changes have not started.
+
+The authorized portable llama.cpp follow-up completed three 20-image CUDA screens
+without changing the Python lock. All failed the frozen quality gates; 100-image
+extensions and the original quality-gate-selected confirmation remain unexecuted. See
+`docs/caption-gguf-benchmark.md`. Tasks 6A.1–6A.3 are complete; conditional execution
+tasks remain unchecked. Later utility-based acceptance does not complete these tasks.
+
+On 13 December, the separately approved development-only TF-IDF/Logistic Regression
+diagnostic used 1,000 groups, preserved original folds and excluded confirmation
+groups. Qwen3 macro-F1 was 0.769 versus Florence v6 0.660, with shuffled controls
+near chance. This supported the subsequently approved Qwen3 full-generation decision;
+it does not pass the failed quality gates or replace GloVe/LSTM/GRU work. See
+`docs/caption-text-feasibility.md` for that historical development-only experiment and
+`docs/caption-corpus.md` for final confirmation and production evidence. No CNN/RNN
+training is authorized. The user approved the caption-change archive on 27 December
+2026, retaining the two historical conditional tasks as unexecuted.
 
 Compatibility references:
 
 - [Official PyTorch/CUDA version pairs](https://pytorch.org/get-started/previous-versions/)
 - [uv explicit PyTorch sources](https://docs.astral.sh/uv/guides/integration/pytorch/)
 - [PyTorch reproducibility](https://docs.pytorch.org/docs/stable/notes/randomness.html)
+
+Milestones must preserve measured configurations, results, failures, hardware costs,
+selection rationale, relevant mathematics, limitations and primary references in
+concise `docs/` reports and structured `results/` evidence. No retrospective invented
+experiments or human approvals. See `docs/caption-workflow.md`.

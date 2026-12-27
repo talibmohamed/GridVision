@@ -1,0 +1,28 @@
+{
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "driver": "576.52",
+    "total_mib": 8192.0,
+    "used_mib": 2050.0,
+    "free_mib": 5971.0
+  },
+  "disks": {
+    "D:\\GridVision-assets\\captions-gguf": {
+      "total": 1000186310656,
+      "used": 940727029760,
+      "free": 59459280896
+    },
+    "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\.tools\\llama.cpp\\b13171-cuda12.4": {
+      "total": 510770802688,
+      "used": 489879785472,
+      "free": 20891017216
+    }
+  },
+  "model_pair_bytes": 3333461920,
+  "host_memory_total_bytes": 34204610560,
+  "host_memory_available_bytes": 17323520000,
+  "estimated_f16_kv_mib": 288,
+  "workspace_allowance_mib": 800,
+  "required_free_headroom_mib": 512,
+  "status": "static_only_not_cuda_verified"
+}

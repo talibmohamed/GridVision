@@ -1,0 +1,10 @@
+schema_version: 1
+seed: 42
+device: cuda
+determinism: relaxed
+run_root: runs
+log_level: INFO
+captioning:
+  work_dir: data/interim/captions-more-detailed-160
+  task: <MORE_DETAILED_CAPTION>
+  max_new_tokens: 160

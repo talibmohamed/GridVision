@@ -1,0 +1,60 @@
+import pytest
+
+from gridvision.captions.cleaning import Cleaner
+from gridvision.captions.production import audit, scope_rows, validate_cache
+
+
+def test_confirmation_rejects_test_and_bad_joins_before_decode():
+    rows = [
+        {"sample_id": str(i), "group_id": str(i), "partition": "development"} for i in range(20)
+    ]
+    assert scope_rows(rows, rows, "confirmation") == rows
+    bad = [{**r} for r in rows]
+    bad[0]["partition"] = "test"
+    with pytest.raises(ValueError, match="Held-out"):
+        scope_rows(rows, bad, "confirmation")
+    bad[0]["partition"] = "development"
+    bad[0]["untrusted"] = "altered"
+    with pytest.raises(ValueError, match="join"):
+        scope_rows(rows, bad, "confirmation")
+
+
+def test_cache_requires_exact_profile_content_and_raw_response():
+    row = {"crop_sha256": "pixels"}
+    candidate = {"generation_profile": {"id": "fixed-policy"}}
+    saved = {
+        "profile_id": "fixed-policy",
+        "crop_sha256": "pixels",
+        "status": "success",
+        "raw_caption": "A red car.",
+        "response": {
+            "system_fingerprint": "b13171-88405c1af",
+            "choices": [{"message": {"content": "A red car."}}],
+        },
+    }
+    assert validate_cache(saved, row, candidate)
+    for modified in (
+        {**saved, "profile_id": "different"},
+        {**saved, "crop_sha256": "stale"},
+        {**saved, "raw_caption": "Fabricated replacement"},
+    ):
+        with pytest.raises(ValueError):
+            validate_cache(modified, row, candidate)
+
+
+def test_corpus_order_preserves_membership_and_partitions():
+    rows = [
+        {"sample_id": "z", "partition": "test", "group_id": "held-out"},
+        {"sample_id": "b", "partition": "development", "group_id": "dev"},
+    ]
+    result = scope_rows(rows, [], "corpus")
+    assert result == [rows[1], rows[0]]
+    assert rows[0]["partition"] == "test"
+
+
+def test_identifier_audit_and_empty_output_are_not_silently_accepted():
+    rules = {"teams": ["Ferrari"], "drivers": [], "sponsors": [], "replacement": "[identifier]"}
+    cleaner = Cleaner(rules)
+    assert not audit("Red body with black wings.", cleaner)
+    for text in ("Ferrari red car", "Car number 18", "[identifier] car", "", "G" * 50):
+        assert audit(text, cleaner)

@@ -113,7 +113,8 @@ Created:
 
 Modified: `src/gridvision/config.py`, `src/gridvision/cli.py`, `README.md`, `docs/development.md`.
 
-Bulk crops, processing reports, inventories, sheets, replay output, run metadata and caches were generated only in ignored derived locations. Existing ignore rules were verified for raw/processed/interim data, virtual environments, caches, runs and model weights; no rule change was needed. `openspec.zip` was left untouched. No archive or Git commit was requested/performed for this change.
+Bulk crops, processing reports, inventories, sheets, replay output, run metadata and caches were generated only in ignored derived locations. Existing ignore rules were verified for raw/processed/interim data, virtual environments, caches, runs and model weights; no rule change was needed. `openspec.zip` was left untouched. At initial delivery, archive/commit were deferred. Following explicit user approval,
+the change was synchronized/archived on 5 December 2026 and committed as `7ac75f4`.
 
 ## Limitations and review boundary
 

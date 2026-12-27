@@ -1,0 +1,28 @@
+{
+  "cpu_tests": {
+    "passed": 52,
+    "gpu_deselected": 6,
+    "seconds": 29.66
+  },
+  "new_gpu_inference": 0,
+  "strict_openspec": {
+    "passed": 7,
+    "failed": 0
+  },
+  "ruff": "lint and format passed",
+  "raw_caption_model_output_pairs_unchanged": 100,
+  "v5_cleaned_captions_unchanged": 100,
+  "pilot_crop_checksums_verified": 100,
+  "pilot_group_partition_fold_mappings_verified": 100,
+  "final_cleaner_replay_verified": true,
+  "expected_corpus_validator_refusal": "Unusable or non-reproducible cleaned caption",
+  "unusable_sample_numbers": [
+    37
+  ],
+  "selected_policy_frozen": false,
+  "openspec_tasks": {
+    "complete": 15,
+    "total": 19
+  },
+  "source_sha256": "a336243900a04d1199f83c066b5025063ec76a45b0eaab76ce3c2e9edb3dbd89"
+}

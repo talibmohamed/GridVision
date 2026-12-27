@@ -1,0 +1,53 @@
+{
+  "completion_receipt_hashes_rechecked": true,
+  "corpus_validation": "passed",
+  "cpu_pytest": {
+    "command": "uv run --locked --extra captions pytest -m \"not gpu\" -q",
+    "gpu_deselected": 6,
+    "passed": 68,
+    "seconds": 37.96
+  },
+  "cuda_acceptance": {
+    "repeated_during_final_validation": false,
+    "replay_clean_matches": 3,
+    "replay_raw_matches": 3,
+    "required_original_candidate_smokes": "3 previously passed; docs/caption-benchmark.md and preserved results",
+    "source": "saved real confirmation, full accepted corpus, and pre-existing three-image development replay"
+  },
+  "git_exclusion_checks": {
+    "passed": true,
+    "paths": [
+      "data/raw/probe.jpg",
+      "data/processed/probe.jpg",
+      ".venv/probe",
+      ".cache/probe",
+      ".tools/probe",
+      "runs/probe",
+      "results/caption-corpus/qwen3-2e499524895fae75035d0722/cache/probe.json",
+      "models/probe.gguf"
+    ]
+  },
+  "neural_classifier_work_started": false,
+  "no_caption_regeneration_or_additional_experiments": true,
+  "openspec": {
+    "archived": false,
+    "command": "openspec validate --all --strict --no-interactive",
+    "failed": 0,
+    "historical_conditional_tasks_unexecuted": [
+      "6A.4",
+      "6A.5"
+    ],
+    "implementation_tasks_complete": 28,
+    "passed": 7,
+    "total_tasks": 30
+  },
+  "origin": "Actual completed command results and independently saved validation receipts; no new inference",
+  "previous_evidence_hashes_checked": 375,
+  "raw_and_frozen_release_integrity": "passed",
+  "recorded_utc": "2026-12-27T19:28:18.403736+00:00",
+  "ruff": {
+    "format": "passed",
+    "formatted_files_checked": 103,
+    "lint": "passed"
+  }
+}

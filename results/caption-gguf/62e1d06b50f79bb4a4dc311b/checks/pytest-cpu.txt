@@ -1,0 +1,17 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\Simo\ACCESS DENIED\ISEP\Machine Learning\GridVision
+configfile: pyproject.toml
+testpaths: tests
+collected 64 items / 6 deselected / 58 selected
+
+tests\test_captions.py ..................                                [ 31%]
+tests\test_cli.py ..                                                     [ 34%]
+tests\test_config.py .........                                           [ 50%]
+tests\test_curation.py ...............                                   [ 75%]
+tests\test_gguf.py ......                                                [ 86%]
+tests\test_hardware.py ..                                                [ 89%]
+tests\test_reproducibility.py ...                                        [ 94%]
+tests\test_runtime.py ...                                                [100%]
+
+====================== 58 passed, 6 deselected in 25.26s ======================

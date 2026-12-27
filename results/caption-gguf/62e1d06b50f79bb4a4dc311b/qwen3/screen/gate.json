@@ -1,0 +1,32 @@
+{
+  "abstentions": 0,
+  "assessable": 14,
+  "checks": {
+    "accuracy": true,
+    "detail": true,
+    "detail_not_below_v6": true,
+    "generation_coverage": true,
+    "major_errors": true,
+    "resource_headroom": true,
+    "unsupported": false,
+    "useful_assessable": true
+  },
+  "empty": 0,
+  "major_errors": 1,
+  "manual_identifier_captions": 0,
+  "mean_accuracy_all": 1.8,
+  "mean_accuracy_assessable": 2.4285714285714284,
+  "mean_detail_all": 1.65,
+  "mean_detail_assessable": 2.357142857142857,
+  "mean_words": 35.95,
+  "model": "qwen3",
+  "passed": false,
+  "production_accepted": false,
+  "raw_identifier_or_number_flags": 0,
+  "reviewed": 20,
+  "stage": "screen",
+  "unique_captions": 20,
+  "unsupported_assertion_captions": 12,
+  "useful_assessable": 13,
+  "useful_total": 13
+}

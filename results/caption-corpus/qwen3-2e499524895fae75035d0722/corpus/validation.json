@@ -1,0 +1,126 @@
+{
+  "by_partition": {
+    "all": {
+      "cleaned_words": {
+        "max": 55,
+        "mean": 37.656113597436324,
+        "median": 37.0,
+        "min": 20,
+        "p05": 31.0,
+        "p95": 45.0
+      },
+      "groups": 4324,
+      "numeric_tokens_removed_rows": 1,
+      "output_tokens": {
+        "max": 72,
+        "mean": 46.63964859937013,
+        "median": 46.0,
+        "min": 24,
+        "p05": 39.0,
+        "p95": 56.0
+      },
+      "raw_identifier_rows": 40,
+      "raw_words": {
+        "max": 55,
+        "mean": 37.658931432675836,
+        "median": 37.0,
+        "min": 20,
+        "p05": 31.0,
+        "p95": 45.0
+      },
+      "samples": 18099,
+      "token_limit_outputs": 0
+    },
+    "development": {
+      "cleaned_words": {
+        "max": 55,
+        "mean": 37.58429449547621,
+        "median": 37.0,
+        "min": 23,
+        "p05": 31.0,
+        "p95": 45.0
+      },
+      "groups": 3461,
+      "numeric_tokens_removed_rows": 0,
+      "output_tokens": {
+        "max": 72,
+        "mean": 46.552248083431174,
+        "median": 46.0,
+        "min": 28,
+        "p05": 38.0,
+        "p95": 56.0
+      },
+      "raw_identifier_rows": 34,
+      "raw_words": {
+        "max": 55,
+        "mean": 37.58733337937703,
+        "median": 37.0,
+        "min": 23,
+        "p05": 31.0,
+        "p95": 45.0
+      },
+      "samples": 14479,
+      "token_limit_outputs": 0
+    },
+    "test": {
+      "cleaned_words": {
+        "max": 55,
+        "mean": 37.943370165745854,
+        "median": 38.0,
+        "min": 20,
+        "p05": 31.0,
+        "p95": 45.0
+      },
+      "groups": 863,
+      "numeric_tokens_removed_rows": 1,
+      "output_tokens": {
+        "max": 68,
+        "mean": 46.989226519337016,
+        "median": 46.0,
+        "min": 24,
+        "p05": 39.0,
+        "p95": 57.0
+      },
+      "raw_identifier_rows": 6,
+      "raw_words": {
+        "max": 55,
+        "mean": 37.94530386740332,
+        "median": 38.0,
+        "min": 20,
+        "p05": 31.0,
+        "p95": 45.0
+      },
+      "samples": 3620,
+      "token_limit_outputs": 0
+    }
+  },
+  "candidate_id": "e0f830d780e0357f1ccd41e1",
+  "class_counts": {
+    "alfaromeo": 672,
+    "alphatauri": 1356,
+    "alpine": 1358,
+    "astonmartin": 569,
+    "ferrari": 2878,
+    "haas": 1408,
+    "mclaren": 2858,
+    "mercedes": 3186,
+    "redbull": 2683,
+    "williams": 1131
+  },
+  "distinct_cleaned_texts": 16543,
+  "failed_ids": [],
+  "fold_counts": {
+    "0": 4827,
+    "1": 4826,
+    "2": 4826,
+    "None": 3620
+  },
+  "passed": true,
+  "residual_identifier_ids": [],
+  "samples": 18099,
+  "semantic_usable_coverage": "not exhaustively assessed; operational coverage is a proxy",
+  "source_release": "2e499524895fae75035d0722",
+  "test_used_for_policy_selection_or_optimization": false,
+  "texts_repeated_across_groups": 512,
+  "unusable_ids": []
+}

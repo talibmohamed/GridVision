@@ -26,6 +26,7 @@ checkpoints/
 *.pth
 *.ckpt
 *.safetensors
+*.gguf
 *.bin
 *.onnx
 *.h5
@@ -54,3 +55,15 @@ runs/
 # OS
 .DS_Store
 Thumbs.db
+
+# Generated milestone figures; small structured experimental evidence stays versionable.
+results/**/images/
+results/**/tensorboard/
+results/**/images-*/
+results/**/cache/
+
+# Verbose backend logs and full caption exports stay local; version compact evidence/hashes.
+results/**/server.log
+results/caption-corpus/*/corpus/captions.jsonl
+results/caption-corpus/*/corpus/raw-captions.jsonl
+results/caption-corpus/*/corpus/cleaned-captions.jsonl

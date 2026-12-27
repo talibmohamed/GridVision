@@ -1,0 +1,2 @@
+Available devices:
+  CUDA0: NVIDIA GeForce RTX 3070 Laptop GPU (8191 MiB, 7118 MiB free)

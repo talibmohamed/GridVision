@@ -1,0 +1,10 @@
+{
+  "path": "data\\interim\\captions-more-detailed-160\\florence-large\\captions.jsonl",
+  "sha256": "a336243900a04d1199f83c066b5025063ec76a45b0eaab76ce3c2e9edb3dbd89",
+  "count": 100,
+  "inference_runs": 0,
+  "cleaners": {
+    "v5": "c259f4bd0098b342c46e9297",
+    "visual": "2e7bbc23a34b605cde1e4db3"
+  }
+}

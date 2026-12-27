@@ -1,0 +1,150 @@
+{
+  "origin": "Observed development caption aliases; diagnostic only; not a new inference prompt or true-label rule",
+  "pattern": "(?<!\\w)(?:ORLEN|ORLEX|Alpiauri|Alpha Auto|AMG|teamviewer|Mapere|Mappe|Aronco|Stephens|Dorlington|Dura-Ace|Duracel|ASTON|CHANDO|OTR|BACON|Dakar|LIA Racing|RWT)(?!\\w)",
+  "rows": [
+    {
+      "number": 9,
+      "sample_id": "8abfa2f21dad0b685086ce64",
+      "matches": [
+        "ORLEX"
+      ]
+    },
+    {
+      "number": 15,
+      "sample_id": "e302108962ff8a7b3f47e31e",
+      "matches": [
+        "Alpha Auto"
+      ]
+    },
+    {
+      "number": 23,
+      "sample_id": "76ce58b4303592e7dcf04060",
+      "matches": [
+        "Mapere"
+      ]
+    },
+    {
+      "number": 24,
+      "sample_id": "9c0f4f020ad0cfbd22199a94",
+      "matches": [
+        "RWT"
+      ]
+    },
+    {
+      "number": 30,
+      "sample_id": "fa368771d1a704785a7370c3",
+      "matches": [
+        "Mappe"
+      ]
+    },
+    {
+      "number": 33,
+      "sample_id": "7ac069aef8928432d3d95d2d",
+      "matches": [
+        "AMG"
+      ]
+    },
+    {
+      "number": 37,
+      "sample_id": "559c7faacd3104e1d85cdcdf",
+      "matches": [
+        "AMG"
+      ]
+    },
+    {
+      "number": 62,
+      "sample_id": "5961adf5ed1e7538ffadabef",
+      "matches": [
+        "OTR"
+      ]
+    },
+    {
+      "number": 65,
+      "sample_id": "fd6210d93a625c53d3f51e9d",
+      "matches": [
+        "CHANDO"
+      ]
+    },
+    {
+      "number": 68,
+      "sample_id": "a20cb5e0e34cd5b39abbdc35",
+      "matches": [
+        "BACON"
+      ]
+    },
+    {
+      "number": 72,
+      "sample_id": "2f19f486aac6769fd1bee46f",
+      "matches": [
+        "AMG"
+      ]
+    },
+    {
+      "number": 73,
+      "sample_id": "7020605778783dad6f46c38d",
+      "matches": [
+        "AMG"
+      ]
+    },
+    {
+      "number": 74,
+      "sample_id": "cca469c3b37bda36f05d7000",
+      "matches": [
+        "AMG",
+        "teamviewer"
+      ]
+    },
+    {
+      "number": 75,
+      "sample_id": "e1b5145ccef084ed7a22f96c",
+      "matches": [
+        "AMG"
+      ]
+    },
+    {
+      "number": 77,
+      "sample_id": "29cde6cb46cbd277cd2022a4",
+      "matches": [
+        "AMG"
+      ]
+    },
+    {
+      "number": 80,
+      "sample_id": "55d07b50dbd30605fc82328f",
+      "matches": [
+        "AMG"
+      ]
+    },
+    {
+      "number": 85,
+      "sample_id": "cd4a5a55e961894fa8892221",
+      "matches": [
+        "ASTON"
+      ]
+    },
+    {
+      "number": 92,
+      "sample_id": "61a82b0fcd7951c25c0522e6",
+      "matches": [
+        "LIA Racing"
+      ]
+    },
+    {
+      "number": 93,
+      "sample_id": "6550a65e6f803d3c95f2aaa1",
+      "matches": [
+        "Dakar"
+      ]
+    },
+    {
+      "number": 94,
+      "sample_id": "97bdf8a30f81edd94c7cbf2f",
+      "matches": [
+        "Stephens",
+        "Dorlington",
+        "Dura-Ace",
+        "Duracel"
+      ]
+    }
+  ]
+}

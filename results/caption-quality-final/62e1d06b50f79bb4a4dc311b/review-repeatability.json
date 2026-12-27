@@ -1,0 +1,8 @@
+{
+  "matched_images": 20,
+  "previous_unsupported": 16,
+  "new_unsupported": 20,
+  "accuracy_score_changes": 9,
+  "new_ratings_are_not_independent": true,
+  "warning": "New whole-pilot pass flags visually unestablished assertions conservatively. Do not interpret rating differences as changed model output or improved measurement certainty."
+}
