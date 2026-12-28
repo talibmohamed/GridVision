@@ -1,12 +1,38 @@
 # GridVision
 
+## Image classifier milestone
+
+`configs/images.yaml` selects the frozen crop release and development-only image
+benchmark. Both ResNet18 and EfficientNet-B0 use ten-class heads, 224-pixel inputs,
+their ImageNet normalization/interpolation and mild spatial augmentation only in
+training. Each original validation fold is paired with the other two development
+folds; held-out images and captions are never loaded. Cross-entropy class weights
+are `N / (10 * training_class_count)`, computed separately for each training fold.
+See [the image milestone](docs/image-classifiers.md) for the recipe and mathematics.
+
+Run `.venv/Scripts/python.exe -m gridvision images smoke`, then
+`./scripts/start_image_benchmark.ps1` for the six sequential independent experiments.
+The launcher prints a `Get-Content ... -Tail 30 -Wait` monitoring command. Use
+`./scripts/start_image_benchmark.ps1 -Resume` after an interrupted process has exited.
+`images report` regenerates metrics and figures from saved predictions. These image
+commands are implemented; the dated results report distinguishes preflight from
+actual completed experiments. The test suite can use a fresh project-local
+`--basetemp runs/<unique-test-directory> -p no:cacheprovider` when system temporary
+directories are restricted.
+
 Academic Formula 1 team classification from images and generated descriptions.
 The primary requirements are in `DeepLearning-Project-2025.pdf`.
 
 The reproducible foundation and dataset curation commands are implemented.
 The frozen Qwen3 synthetic caption corpus is generated; see the
 [corpus validation and results report](docs/caption-corpus.md) and
-[caption workflow](docs/caption-workflow.md). Neural classifier training awaits approval.
+[caption workflow](docs/caption-workflow.md). All six image-classifier experiments
+are complete: EfficientNet-B0 reaches mean grouped development macro-F1 0.9653,
+compared with 0.9394 for ResNet18. See the [image milestone](docs/image-classifiers.md)
+for fold variability, measured costs and limitations. Held-out images remain unused.
+The user approved EfficientNet-B0 and the completed benchmark; specifications are
+synchronized and the change is archived at
+`openspec/changes/archive/2026-12-28-benchmark-image-classifiers/`.
 See [dataset curation workflow](docs/dataset-curation.md) for commands, configurable
 quality defaults, review provenance and grouped release validation.
 The [real-data curation results](docs/dataset-curation-results.md) record measured

@@ -1,0 +1,89 @@
+{
+  "batch_size": 32,
+  "class_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "code": {
+    "__init__.py": "388ea535eaeaaab51710f1c371bc35b50b19871b06ebcf603751eebdee599899",
+    "commands.py": "6af2626cf3433d2be4b0a69659df1db719bf1b5f1909fc856007bf1bbf34855a",
+    "data.py": "6c31a7e470c5280cd25941132901773ad3d11770b9f9c05201754186d527aa35",
+    "models.py": "b8537a29d64b24beb89c1d27fba3d5988f1e55c62664c527d55b4171ffe4fc0b",
+    "reporting.py": "2534026cc576247067d42be8382b0c568c6fd5524b7a14104235718aba83355f",
+    "settings.py": "fb7c910a77c7d1b8e5743272e7c79fdda7fc5e86bfe6021a7d5ebfe4c6079700",
+    "training.py": "b8adb1e17a443d9d5981b530e28955ef59554a202b4f7a13a2ff43c1465fa4d0"
+  },
+  "determinism": "relaxed",
+  "device": "cuda",
+  "fold": 0,
+  "lock_sha256": "5a795f374884cc2e660bfc2dd8a6e696eab2fef1ef8c850ae65ccc082eb73ecd",
+  "model": "efficientnet-b0",
+  "recipe": {
+    "backbone_lr": 1e-05,
+    "batch_size": 32,
+    "finetune_epochs": 15,
+    "finetune_head_lr": 0.0001,
+    "head_epochs": 15,
+    "head_lr": 0.001,
+    "min_delta": 0.0001,
+    "output_dir": "results/image-classifiers/baseline-v1",
+    "patience": 3,
+    "progress_batches": 50,
+    "release_dir": "data/manifests/2e499524895fae75035d0722",
+    "release_id": "2e499524895fae75035d0722",
+    "weight_decay": 0.0001
+  },
+  "release": {
+    "data/manifests/2e499524895fae75035d0722/groups.jsonl": "27d1ff9f2787466cca9dc5bc8129201e308854c43dba7b4e45f4bf04de3ffe40",
+    "data/manifests/2e499524895fae75035d0722/release.json": "964b940f6ec925f37a6ea9fedf9c6fb07d8a57d81e9c16141f0d97bd5d15337b",
+    "data/manifests/2e499524895fae75035d0722/samples.jsonl": "b24214a0d7cb88787d551bf3c705cf2b4b9c8ac691eba3638efb549cc1420ff4",
+    "data/manifests/2e499524895fae75035d0722/sources.json": "1a40cd6f0a5c9cebef7bc94f3dbcdec3b4fa1c10620636d5b5d49c5f295c4305",
+    "data/processed/2e499524895fae75035d0722/decisions.jsonl": "ed8021565b63a856ea627d4f7c5fef0bf7221ac2b68b066e28e567f9436552b8",
+    "data/processed/2e499524895fae75035d0722/input_inventory.json": "62513d109bd6bbe4282df43c0fc83590d6b67685b5225d99ffd6436bd0e9ac36",
+    "data/processed/2e499524895fae75035d0722/parents.jsonl": "68d08d6ac19d3a43963a297be3c54f77c214b5ba5d70743c7da0f3b67b23e0f2",
+    "data/processed/2e499524895fae75035d0722/relationships.npz": "7a30ad72c3c4b1bb0e10727930da858899aea8a77a4c7d77e6b8aa41ec894ce8",
+    "data/processed/2e499524895fae75035d0722/targets.jsonl": "dc2aeb9ad2acac17706e4add568795b348e1dbcbef770fc59816dfcd6b334c23"
+  },
+  "run_directory": "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\runs\\20261227T214413.663351Z-1108b704-03db-4606-836b-25ff97409d84",
+  "seed": 42,
+  "smoke": true,
+  "train_ids": "ac1ba7c6bf621afffa8e5f77",
+  "train_samples": 160,
+  "valid_ids": "1afdd18b7ea30cc84da7f5a9",
+  "validation_samples": 80,
+  "weights": {
+    "enum": "EfficientNet_B0_Weights.IMAGENET1K_V1",
+    "horizontal_flip_probability": 0.5,
+    "sha256": "7f5810bc96def8f7552d5b7e68d53c4786f81167d28291b21c0d90e1fca14934",
+    "training_ratio": [
+      0.9,
+      1.1
+    ],
+    "training_scale": [
+      0.85,
+      1.0
+    ],
+    "url": "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth",
+    "validation_transform": "ImageClassification(\n    crop_size=[224]\n    resize_size=[256]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BICUBIC\n)"
+  }
+}

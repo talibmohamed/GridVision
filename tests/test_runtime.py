@@ -6,7 +6,12 @@ from tensorboard.backend.event_processing.event_accumulator import EventAccumula
 from gridvision.runtime import run_context, smoke
 
 
-def test_smoke_records_and_sequential_runs(config_factory):
+def test_smoke_records_and_sequential_runs(config_factory, monkeypatch):
+    # Project-local --basetemp may be nested inside a Git checkout. Explicitly
+    # simulate the exported-tree case this assertion is intended to exercise.
+    monkeypatch.setattr(
+        "gridvision.runtime.git_metadata", lambda root: {"revision": None, "dirty": None}
+    )
     config = config_factory()
     first = smoke(config, ["smoke"])
     second = smoke(config, ["smoke"])

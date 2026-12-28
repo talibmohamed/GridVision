@@ -1,0 +1,189 @@
+{
+  "attempts": [
+    {
+      "finished_unix": 1798425505.2520988,
+      "pid": 6724,
+      "started_unix": 1798408018.4113226,
+      "wall_seconds": 17486.840776205063
+    }
+  ],
+  "batch_size": 32,
+  "disk_prelaunch": {
+    "free_bytes": 6729142272,
+    "planned_additional_budget_bytes": 3221225472,
+    "reserve_bytes": 1073741824,
+    "sufficient": true
+  },
+  "folds": {
+    "efficientnet-b0/fold-0": {
+      "checkpoint": "best-finetune.pt",
+      "contract_id": "575f704c8d0470677cecdeb4",
+      "epochs": 22,
+      "fold": 0,
+      "metrics": {
+        "accuracy": 0.9680961259581521,
+        "balanced_accuracy": 0.9620488941419495,
+        "loss": 0.18767788546280975,
+        "macro_f1": 0.9640915519397163,
+        "seconds": 45.7096514001023
+      },
+      "model": "efficientnet-b0",
+      "parameter_counts": {
+        "finetune": 3168550,
+        "head": 12810,
+        "total": 4020358
+      },
+      "peak_memory": {
+        "allocated_mib": 342.7109375,
+        "reserved_mib": 396.0
+      },
+      "run_directory": "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\runs\\20261228T000309.685563Z-e65e883b-03e0-456d-a2d7-fa17aae2a791",
+      "selected_epoch": 9,
+      "selected_stage": "finetune",
+      "status": "completed",
+      "training_validation_seconds": 2952.844237599522
+    },
+    "efficientnet-b0/fold-1": {
+      "checkpoint": "best-finetune.pt",
+      "contract_id": "12dfbe8328cbc30a4ca3a89d",
+      "epochs": 24,
+      "fold": 1,
+      "metrics": {
+        "accuracy": 0.9674678823041857,
+        "balanced_accuracy": 0.9617790730677257,
+        "loss": 0.15592869881892632,
+        "macro_f1": 0.9609482482313683,
+        "seconds": 43.665531900012866
+      },
+      "model": "efficientnet-b0",
+      "parameter_counts": {
+        "finetune": 3168550,
+        "head": 12810,
+        "total": 4020358
+      },
+      "peak_memory": {
+        "allocated_mib": 285.3828125,
+        "reserved_mib": 364.0
+      },
+      "run_directory": "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\runs\\20261228T005313.704167Z-84e0ce75-ebc5-44ca-961c-b5cada596b24",
+      "selected_epoch": 7,
+      "selected_stage": "finetune",
+      "status": "completed",
+      "training_validation_seconds": 3109.647364200093
+    },
+    "efficientnet-b0/fold-2": {
+      "checkpoint": "best-finetune.pt",
+      "contract_id": "61c514ac6b8cfb6bdf63cadd",
+      "epochs": 24,
+      "fold": 2,
+      "metrics": {
+        "accuracy": 0.9734769995855781,
+        "balanced_accuracy": 0.9694687614360431,
+        "loss": 0.15466596632105312,
+        "macro_f1": 0.9709330106557109,
+        "seconds": 44.456187100033276
+      },
+      "model": "efficientnet-b0",
+      "parameter_counts": {
+        "finetune": 3168550,
+        "head": 12810,
+        "total": 4020358
+      },
+      "peak_memory": {
+        "allocated_mib": 247.96875,
+        "reserved_mib": 412.0
+      },
+      "run_directory": "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\runs\\20261228T014551.065069Z-5a47e4cc-5e15-4360-8907-78ee495e1a13",
+      "selected_epoch": 8,
+      "selected_stage": "finetune",
+      "status": "completed",
+      "training_validation_seconds": 3098.157769500045
+    },
+    "resnet18/fold-0": {
+      "checkpoint": "best-finetune.pt",
+      "contract_id": "5b8d51267653a9487aa1eb32",
+      "epochs": 22,
+      "fold": 0,
+      "metrics": {
+        "accuracy": 0.9473793246322768,
+        "balanced_accuracy": 0.9354457362859951,
+        "loss": 0.2724056834182503,
+        "macro_f1": 0.9383781229666891,
+        "seconds": 42.141397499945015
+      },
+      "model": "resnet18",
+      "parameter_counts": {
+        "finetune": 8398858,
+        "head": 5130,
+        "total": 11181642
+      },
+      "peak_memory": {
+        "allocated_mib": 390.2880859375,
+        "reserved_mib": 448.0
+      },
+      "run_directory": "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\runs\\20261227T214658.538844Z-6f0736f0-c6ea-46de-8dbf-dc7919fb928f",
+      "selected_epoch": 4,
+      "selected_stage": "finetune",
+      "status": "completed",
+      "training_validation_seconds": 2695.7361948000034
+    },
+    "resnet18/fold-1": {
+      "checkpoint": "best-finetune.pt",
+      "contract_id": "6df30a6b60443638e7fc4054",
+      "epochs": 26,
+      "fold": 1,
+      "metrics": {
+        "accuracy": 0.9569001243265645,
+        "balanced_accuracy": 0.9409236250812099,
+        "loss": 0.2947489962393597,
+        "macro_f1": 0.9447652581742977,
+        "seconds": 41.395106700016186
+      },
+      "model": "resnet18",
+      "parameter_counts": {
+        "finetune": 8398858,
+        "head": 5130,
+        "total": 11181642
+      },
+      "peak_memory": {
+        "allocated_mib": 341.24609375,
+        "reserved_mib": 456.0
+      },
+      "run_directory": "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\runs\\20261227T223235.474757Z-03dc2fb3-5bfb-4c9b-90ef-2bd256c0f1a6",
+      "selected_epoch": 9,
+      "selected_stage": "finetune",
+      "status": "completed",
+      "training_validation_seconds": 3156.05111339991
+    },
+    "resnet18/fold-2": {
+      "checkpoint": "best-finetune.pt",
+      "contract_id": "cdbc14f7421c19f97d8c6192",
+      "epochs": 18,
+      "fold": 2,
+      "metrics": {
+        "accuracy": 0.9452963116452548,
+        "balanced_accuracy": 0.932091719473424,
+        "loss": 0.2690981957813555,
+        "macro_f1": 0.9351047379743443,
+        "seconds": 42.91063719999511
+      },
+      "model": "resnet18",
+      "parameter_counts": {
+        "finetune": 8398858,
+        "head": 5130,
+        "total": 11181642
+      },
+      "peak_memory": {
+        "allocated_mib": 294.7001953125,
+        "reserved_mib": 352.0
+      },
+      "run_directory": "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\runs\\20261227T232558.019854Z-58c6c9a1-bbbe-40fc-848e-2675dd3e5953",
+      "selected_epoch": 2,
+      "selected_stage": "finetune",
+      "status": "completed",
+      "training_validation_seconds": 2185.5323121002875
+    }
+  },
+  "pid": 6724,
+  "status": "completed"
+}

@@ -1,0 +1,21 @@
+schema_version: 1
+seed: 42
+device: cuda
+determinism: relaxed
+run_root: runs
+log_level: INFO
+images:
+  release_dir: data/manifests/2e499524895fae75035d0722
+  release_id: 2e499524895fae75035d0722
+  output_dir: results/image-classifiers/baseline-v1
+  batch_size: 32
+  head_epochs: 15
+  finetune_epochs: 15
+  patience: 3
+  min_delta: 0.0001
+  head_lr: 0.001
+  finetune_head_lr: 0.0001
+  backbone_lr: 0.00001
+  weight_decay: 0.0001
+  progress_batches: 50
+  amp_init_scale: 1024.0

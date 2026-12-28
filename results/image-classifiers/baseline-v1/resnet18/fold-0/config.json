@@ -1,0 +1,90 @@
+{
+  "batch_size": 32,
+  "class_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "class_weights": [
+    2.6885793209075928,
+    1.3349931240081787,
+    1.3331491947174072,
+    3.185478448867798,
+    0.6283854246139526,
+    1.2869333028793335,
+    0.6333333253860474,
+    0.5680989027023315,
+    0.6744933724403381,
+    1.6006633043289185
+  ],
+  "code": {
+    "__init__.py": "388ea535eaeaaab51710f1c371bc35b50b19871b06ebcf603751eebdee599899",
+    "commands.py": "2da84939f6446dfdedb16d017209d1a804e4ef1ddc3ce9363beccb76ad83e593",
+    "data.py": "6c31a7e470c5280cd25941132901773ad3d11770b9f9c05201754186d527aa35",
+    "models.py": "b8537a29d64b24beb89c1d27fba3d5988f1e55c62664c527d55b4171ffe4fc0b",
+    "reporting.py": "2534026cc576247067d42be8382b0c568c6fd5524b7a14104235718aba83355f",
+    "settings.py": "f7ac77893698bf70d53721df63bd634a4944a2ccdd3936618a3666774e6a2195",
+    "training.py": "354bf4cbedd835cf1f11c2017fa949320b953233df4e522c9ba6882182502475"
+  },
+  "determinism": "relaxed",
+  "device": "cuda",
+  "fold": 0,
+  "lock_sha256": "5a795f374884cc2e660bfc2dd8a6e696eab2fef1ef8c850ae65ccc082eb73ecd",
+  "model": "resnet18",
+  "recipe": {
+    "amp_init_scale": 1024.0,
+    "backbone_lr": 1e-05,
+    "batch_size": 32,
+    "finetune_epochs": 15,
+    "finetune_head_lr": 0.0001,
+    "head_epochs": 15,
+    "head_lr": 0.001,
+    "min_delta": 0.0001,
+    "output_dir": "results/image-classifiers/baseline-v1",
+    "patience": 3,
+    "progress_batches": 50,
+    "release_dir": "data/manifests/2e499524895fae75035d0722",
+    "release_id": "2e499524895fae75035d0722",
+    "weight_decay": 0.0001
+  },
+  "release": {
+    "data/manifests/2e499524895fae75035d0722/groups.jsonl": "27d1ff9f2787466cca9dc5bc8129201e308854c43dba7b4e45f4bf04de3ffe40",
+    "data/manifests/2e499524895fae75035d0722/release.json": "964b940f6ec925f37a6ea9fedf9c6fb07d8a57d81e9c16141f0d97bd5d15337b",
+    "data/manifests/2e499524895fae75035d0722/samples.jsonl": "b24214a0d7cb88787d551bf3c705cf2b4b9c8ac691eba3638efb549cc1420ff4",
+    "data/manifests/2e499524895fae75035d0722/sources.json": "1a40cd6f0a5c9cebef7bc94f3dbcdec3b4fa1c10620636d5b5d49c5f295c4305",
+    "data/processed/2e499524895fae75035d0722/decisions.jsonl": "ed8021565b63a856ea627d4f7c5fef0bf7221ac2b68b066e28e567f9436552b8",
+    "data/processed/2e499524895fae75035d0722/input_inventory.json": "62513d109bd6bbe4282df43c0fc83590d6b67685b5225d99ffd6436bd0e9ac36",
+    "data/processed/2e499524895fae75035d0722/parents.jsonl": "68d08d6ac19d3a43963a297be3c54f77c214b5ba5d70743c7da0f3b67b23e0f2",
+    "data/processed/2e499524895fae75035d0722/relationships.npz": "7a30ad72c3c4b1bb0e10727930da858899aea8a77a4c7d77e6b8aa41ec894ce8",
+    "data/processed/2e499524895fae75035d0722/targets.jsonl": "dc2aeb9ad2acac17706e4add568795b348e1dbcbef770fc59816dfcd6b334c23"
+  },
+  "run_directory": "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\runs\\20261227T214658.538844Z-6f0736f0-c6ea-46de-8dbf-dc7919fb928f",
+  "seed": 42,
+  "smoke": false,
+  "train_ids": "f2b7a8f6edd9e80488592af7",
+  "train_samples": 9652,
+  "valid_ids": "b3d8e044073a3ee7db416e7c",
+  "validation_samples": 4827,
+  "weights": {
+    "enum": "ResNet18_Weights.IMAGENET1K_V1",
+    "horizontal_flip_probability": 0.5,
+    "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "training_ratio": [
+      0.9,
+      1.1
+    ],
+    "training_scale": [
+      0.85,
+      1.0
+    ],
+    "url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+    "validation_transform": "ImageClassification(\n    crop_size=[224]\n    resize_size=[256]\n    mean=[0.485, 0.456, 0.406]\n    std=[0.229, 0.224, 0.225]\n    interpolation=InterpolationMode.BILINEAR\n)"
+  }
+}

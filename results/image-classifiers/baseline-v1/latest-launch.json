@@ -1,0 +1,7 @@
+{
+  "started": "2026-12-27T21:46:43.0079535Z",
+  "pid": 16280,
+  "output_log": "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\results\\image-classifiers\\baseline-v1\\output-20261227-224642.log",
+  "arguments": "-u -m gridvision images train --config configs/images.yaml",
+  "progress_log": "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\results\\image-classifiers\\baseline-v1\\progress-20261227-224642.log"
+}

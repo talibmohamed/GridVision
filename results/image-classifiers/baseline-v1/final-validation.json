@@ -1,0 +1,21 @@
+{
+  "checkpoint_files": 18,
+  "checkpoint_total_bytes": 1107187163,
+  "class_weights_recomputed": true,
+  "code_lock_and_weight_identities_checked": true,
+  "completed_experiments": 6,
+  "development_predictions_per_architecture": 14479,
+  "frozen_metadata_unchanged": true,
+  "heldout_images_accessed": false,
+  "legacy_gpu_tests_deselected": 6,
+  "native_run_metadata_and_tensorboard_checked": true,
+  "offline_tests_passed": 76,
+  "remaining_disk_bytes": 3504627712,
+  "ruff_check": "passed",
+  "ruff_format_check": "passed",
+  "saved_prediction_metric_reconstruction": "passed",
+  "selected_checkpoints_reloaded": 6,
+  "status": "passed",
+  "supporting_figure_layout_checked": true,
+  "validated_at_utc": "2026-12-28T02:39:45.588804+00:00"
+}

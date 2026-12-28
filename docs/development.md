@@ -42,8 +42,10 @@ best observed model under stated constraints, not a proven global optimum.
 7. `produce-academic-deliverables` - report and presentation.
 
 Foundation and dataset curation commands are implemented. The curation workflow
-is documented in `docs/dataset-curation.md`. The local caption corpus is generated;
-embedding assets and neural classifier training remain later authorized steps.
+is documented in `docs/dataset-curation.md`. The local caption corpus is generated.
+The six image-only CNN experiments are complete, approved and archived on 28 December 2026;
+see `docs/image-classifiers.md` for measured grouped results and mathematics.
+Embedding assets, recurrent models and fusion remain later roadmap steps.
 
 ## Code and experiments
 
@@ -83,7 +85,8 @@ Release `2e499524895fae75035d0722` and its partitions remain frozen.
 Caption generation is implemented under the archived third change. The utility-selected
 frozen Qwen3 policy generated all 18,099 development/test captions; final validation
 and actual costs are documented in `docs/caption-corpus.md`.
-Later classifier/fusion changes have not started.
+The image-classifier milestone is complete, approved and archived. Recurrent
+classifier/fusion changes have not started.
 
 The authorized portable llama.cpp follow-up completed three 20-image CUDA screens
 without changing the Python lock. All failed the frozen quality gates; 100-image

@@ -17,6 +17,7 @@ dependencies = [
   "optuna>=4.5",
   "tensorboard>=2.20",
   "pyyaml>=6.0.2",
+  "matplotlib>=3.10,<4",
 ]
 
 [project.scripts]

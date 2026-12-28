@@ -1,0 +1,90 @@
+[
+  {
+    "epoch": 1,
+    "peak_memory": {
+      "allocated_mib": 342.7109375,
+      "reserved_mib": 396.0
+    },
+    "stage": "head",
+    "training": {
+      "accuracy": 0.14375,
+      "balanced_accuracy": 0.14375,
+      "loss": 2.302117919921875,
+      "macro_f1": 0.10636947100111008,
+      "seconds": 7.333962399978191
+    },
+    "validation": {
+      "accuracy": 0.3375,
+      "balanced_accuracy": 0.3375,
+      "loss": 2.18170166015625,
+      "macro_f1": 0.308369184578862,
+      "seconds": 6.189930599997751
+    }
+  },
+  {
+    "epoch": 2,
+    "peak_memory": {
+      "allocated_mib": 210.6005859375,
+      "reserved_mib": 304.0
+    },
+    "stage": "head",
+    "training": {
+      "accuracy": 0.4375,
+      "balanced_accuracy": 0.4375,
+      "loss": 2.037548828125,
+      "macro_f1": 0.4146789573883954,
+      "seconds": 1.2817905000410974
+    },
+    "validation": {
+      "accuracy": 0.4375,
+      "balanced_accuracy": 0.4375,
+      "loss": 2.03662109375,
+      "macro_f1": 0.4271386946386945,
+      "seconds": 0.7017791999969631
+    }
+  },
+  {
+    "epoch": 1,
+    "peak_memory": {
+      "allocated_mib": 247.60400390625,
+      "reserved_mib": 352.0
+    },
+    "stage": "finetune",
+    "training": {
+      "accuracy": 0.63125,
+      "balanced_accuracy": 0.63125,
+      "loss": 1.87904052734375,
+      "macro_f1": 0.6245030437587397,
+      "seconds": 10.391261099954136
+    },
+    "validation": {
+      "accuracy": 0.4375,
+      "balanced_accuracy": 0.4375,
+      "loss": 1.995654296875,
+      "macro_f1": 0.4232956415565111,
+      "seconds": 0.64688109990675
+    }
+  },
+  {
+    "epoch": 2,
+    "peak_memory": {
+      "allocated_mib": 247.27880859375,
+      "reserved_mib": 352.0
+    },
+    "stage": "finetune",
+    "training": {
+      "accuracy": 0.65,
+      "balanced_accuracy": 0.65,
+      "loss": 1.796051025390625,
+      "macro_f1": 0.6441676431718507,
+      "seconds": 1.4680511999176815
+    },
+    "validation": {
+      "accuracy": 0.45,
+      "balanced_accuracy": 0.45,
+      "loss": 1.95458984375,
+      "macro_f1": 0.437069597069597,
+      "seconds": 0.6676710000028834
+    }
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "checkpoint": "best-finetune.pt",
+  "contract_id": "3c3a19f50d4884b0a19bcc2b",
+  "epochs": 4,
+  "fold": 0,
+  "metrics": {
+    "accuracy": 0.3125,
+    "balanced_accuracy": 0.3125,
+    "loss": 1.95572509765625,
+    "macro_f1": 0.28459104019475534,
+    "seconds": 0.5817689999239519
+  },
+  "model": "resnet18",
+  "parameter_counts": {
+    "finetune": 8398858,
+    "head": 5130,
+    "total": 11181642
+  },
+  "peak_memory": {
+    "allocated_mib": 390.2880859375,
+    "reserved_mib": 404.0
+  },
+  "run_directory": "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\runs\\20261227T214539.011824Z-4222480c-c7fd-4971-922c-41aae94dc1ab",
+  "selected_epoch": 2,
+  "selected_stage": "finetune",
+  "status": "completed",
+  "training_validation_seconds": 12.154448799905367
+}

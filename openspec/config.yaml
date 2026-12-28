@@ -35,6 +35,10 @@ context: |
   authorized under this accepted policy; never tune on held-out captions. No neural
   classifier training is authorized in the caption phase. The user approved archiving
   the completed caption milestone with historical conditional tasks unexecuted.
+  The six CNN experiments are complete and approved; benchmark-image-classifiers
+  is archived. EfficientNet-B0 was accepted with mean grouped development macro-F1
+  0.9653 versus ResNet18 0.9394; see docs/image-classifiers.md. Held-out images remain
+  untouched. Recurrent models, fusion and the next roadmap change have not started.
 
 rules:
   proposal:

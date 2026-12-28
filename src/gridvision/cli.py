@@ -16,6 +16,18 @@ def main(argv: list[str] | None = None) -> int:
         "doctor", help="Inspect the environment and optionally verify CUDA"
     )
     smoke_parser = commands.add_parser("smoke", help="Run a synthetic foundation check")
+    image_parser = commands.add_parser("images", help="Development-only CNN experiments")
+    image_commands = image_parser.add_subparsers(dest="image_stage", required=True)
+    for stage in ("smoke", "train", "report"):
+        image_command = image_commands.add_parser(stage)
+        image_command.add_argument("--project-root", type=Path, default=Path.cwd())
+        image_command.add_argument("--config", default="configs/images.yaml")
+        if stage == "train":
+            image_command.add_argument("--resume", action="store_true")
+            image_command.add_argument(
+                "--model", choices=("all", "resnet18", "efficientnet-b0"), default="all"
+            )
+            image_command.add_argument("--fold", type=int, choices=(0, 1, 2))
     dataset_parser = commands.add_parser(
         "dataset", help="Inspect, curate and validate real datasets"
     )
@@ -51,6 +63,11 @@ def main(argv: list[str] | None = None) -> int:
         from gridvision.config import load_config
 
         config = load_config(args.project_root, args.config)
+        if args.command == "images":
+            from gridvision.images.commands import execute
+
+            result = execute(config, args)
+            return 0 if result["status"] in ("completed", "passed") else 2
         if args.command == "captions":
             from gridvision.captions.commands import execute
             from gridvision.runtime import run_context

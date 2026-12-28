@@ -1,0 +1,30 @@
+{
+  "final_offline_suite": {
+    "deselected_gpu": 6,
+    "passed": 76,
+    "seconds": 29.47
+  },
+  "final_ruff_check": "passed",
+  "final_ruff_format_check": "passed",
+  "final_saved_prediction_metric_reconstruction": "passed for all six folds",
+  "heldout_images_accessed": false,
+  "image_tests_after_amp_change": {
+    "passed": 8,
+    "seconds": 7.2
+  },
+  "offline_suite": {
+    "deselected_gpu": 6,
+    "passed": 76,
+    "seconds": 31.51
+  },
+  "real_cuda_smokes": "both architectures passed, batch 32, head and fine-tuning resume",
+  "resolved_failures": [
+    "Default pytest temporary/cache paths were restricted; fresh project-local --basetemp and no cache used.",
+    "Existing runtime test assumed temp tree had no parent Git; explicitly simulate absent Git metadata.",
+    "Initial CNN weight HTTPS download blocked by sandbox; official files cached with authorized network execution.",
+    "EfficientNet fine-tuning smoke overflowed at AMP scale 65536; init scale reduced to 1024 before rechecking both models."
+  ],
+  "ruff_check": "passed",
+  "ruff_format_check": "passed",
+  "strict_openspec_validation": "passed"
+}

@@ -1,0 +1,74 @@
+{
+  "attempts": [
+    {
+      "batch_size": 32,
+      "models": {
+        "resnet18": {
+          "checkpoint_bytes": 268936235,
+          "estimated_full_fold_epoch_seconds": {
+            "finetune": 257.8412606732483,
+            "head": 146.1656912125305
+          },
+          "head_and_finetune_resume_passed": true,
+          "parameter_counts": {
+            "finetune": 8398858,
+            "head": 5130,
+            "total": 11181642
+          },
+          "peak_memory": {
+            "allocated_mib": 390.2880859375,
+            "reserved_mib": 404.0
+          },
+          "status": "completed"
+        }
+      }
+    }
+  ],
+  "disk_before": {
+    "free_bytes": 7403790336,
+    "planned_additional_budget_bytes": 3221225472,
+    "reserve_bytes": 1073741824,
+    "sufficient": true
+  },
+  "failure": "RuntimeError: Nonfinite gradient",
+  "identity": {
+    "code": {
+      "__init__.py": "388ea535eaeaaab51710f1c371bc35b50b19871b06ebcf603751eebdee599899",
+      "commands.py": "6af2626cf3433d2be4b0a69659df1db719bf1b5f1909fc856007bf1bbf34855a",
+      "data.py": "6c31a7e470c5280cd25941132901773ad3d11770b9f9c05201754186d527aa35",
+      "models.py": "b8537a29d64b24beb89c1d27fba3d5988f1e55c62664c527d55b4171ffe4fc0b",
+      "reporting.py": "2534026cc576247067d42be8382b0c568c6fd5524b7a14104235718aba83355f",
+      "settings.py": "fb7c910a77c7d1b8e5743272e7c79fdda7fc5e86bfe6021a7d5ebfe4c6079700",
+      "training.py": "b8adb1e17a443d9d5981b530e28955ef59554a202b4f7a13a2ff43c1465fa4d0"
+    },
+    "config": {
+      "determinism": "relaxed",
+      "device": "cuda",
+      "images": {
+        "backbone_lr": 1e-05,
+        "batch_size": 32,
+        "finetune_epochs": 15,
+        "finetune_head_lr": 0.0001,
+        "head_epochs": 15,
+        "head_lr": 0.001,
+        "min_delta": 0.0001,
+        "output_dir": "results/image-classifiers/baseline-v1",
+        "patience": 3,
+        "progress_batches": 50,
+        "release_dir": "data/manifests/2e499524895fae75035d0722",
+        "release_id": "2e499524895fae75035d0722",
+        "weight_decay": 0.0001
+      },
+      "log_level": "INFO",
+      "raw_roots": [
+        "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\data\\raw\\F1 Car Teams.v1i.folder",
+        "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\data\\raw\\Formula One Car Detection.v3i.yolov8"
+      ],
+      "run_root": "C:\\Users\\Simo\\ACCESS DENIED\\ISEP\\Machine Learning\\GridVision\\runs",
+      "schema_version": 1,
+      "seed": 42
+    },
+    "lock": "5a795f374884cc2e660bfc2dd8a6e696eab2fef1ef8c850ae65ccc082eb73ecd"
+  },
+  "status": "failed"
+}

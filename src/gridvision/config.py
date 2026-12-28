@@ -7,6 +7,7 @@ import yaml
 
 from gridvision.captions.settings import CaptionSettings
 from gridvision.data.settings import CurationSettings
+from gridvision.images.settings import ImageSettings
 
 RAW_ROOTS = (
     "data/raw/F1 Car Teams.v1i.folder",
@@ -26,6 +27,7 @@ class Config:
     log_level: str = "INFO"
     curation: CurationSettings | None = None
     captioning: CaptionSettings | None = None
+    images: ImageSettings | None = None
 
     def as_dict(self) -> dict:
         result = {
@@ -41,6 +43,8 @@ class Config:
             result["curation"] = self.curation.as_dict()
         if self.captioning is not None:
             result["captioning"] = self.captioning.as_dict()
+        if self.images is not None:
+            result["images"] = self.images.as_dict()
         return result
 
     def output_path(self, path: str | Path) -> Path:
@@ -70,6 +74,7 @@ def load_config(project_root: str | Path, path: str | Path = "configs/default.ya
         "log_level",
         "curation",
         "captioning",
+        "images",
     }
     if unknown := data.keys() - allowed:
         raise ValueError(f"Unknown configuration fields: {sorted(map(str, unknown))}")
@@ -103,6 +108,7 @@ def load_config(project_root: str | Path, path: str | Path = "configs/default.ya
         log_level=data.get("log_level", "INFO"),
         curation=CurationSettings.from_dict(data["curation"]) if "curation" in data else None,
         captioning=CaptionSettings.from_dict(data["captioning"]) if "captioning" in data else None,
+        images=ImageSettings.from_dict(data["images"]) if "images" in data else None,
     )
     config.output_path(config.run_root)
     if config.curation is not None:
@@ -116,4 +122,9 @@ def load_config(project_root: str | Path, path: str | Path = "configs/default.ya
         from gridvision.captions.settings import paths
 
         paths(config)
+    if config.images is not None:
+        output = config.output_path(config.images.output_dir)
+        for protected in (root / "data", root / config.images.release_dir):
+            if output.is_relative_to(protected.resolve()):
+                raise ValueError("Image outputs cannot target dataset storage")
     return config

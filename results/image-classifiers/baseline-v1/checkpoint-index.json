@@ -1,0 +1,110 @@
+[
+  {
+    "bytes": 41819351,
+    "path": "results/image-classifiers/baseline-v1/efficientnet-b0/fold-0/best-finetune.pt",
+    "selected": true,
+    "sha256": "de45e12ef8eef5fcbb3766a3958e5efde77f6f08c2f0daff070b99b04d49c335"
+  },
+  {
+    "bytes": 16510475,
+    "path": "results/image-classifiers/baseline-v1/efficientnet-b0/fold-0/best-head.pt",
+    "selected": false,
+    "sha256": "ba996c74120cd5a96ecac5838102bbf15b5762f5df991a7ab1dd791910967662"
+  },
+  {
+    "bytes": 41787260,
+    "path": "results/image-classifiers/baseline-v1/efficientnet-b0/fold-0/last.pt",
+    "selected": false,
+    "sha256": "07200218bd99868380f7433c2431d7eab581b5e09e94395c34b3cf456f5067a3"
+  },
+  {
+    "bytes": 41819095,
+    "path": "results/image-classifiers/baseline-v1/efficientnet-b0/fold-1/best-finetune.pt",
+    "selected": true,
+    "sha256": "8d8070a8389e22c3044f198c0053187816e35e03a80cdbab5a630cd797a919de"
+  },
+  {
+    "bytes": 16510667,
+    "path": "results/image-classifiers/baseline-v1/efficientnet-b0/fold-1/best-head.pt",
+    "selected": false,
+    "sha256": "76dc3a065f2c2f372b4f2956f4e26156839c3d54c33924bf23e51909fbafc4bc"
+  },
+  {
+    "bytes": 41787708,
+    "path": "results/image-classifiers/baseline-v1/efficientnet-b0/fold-1/last.pt",
+    "selected": false,
+    "sha256": "5db9215dfcaf59c429462c4f1c178c77015d31b5c37554b6d553f646d5965882"
+  },
+  {
+    "bytes": 41819095,
+    "path": "results/image-classifiers/baseline-v1/efficientnet-b0/fold-2/best-finetune.pt",
+    "selected": true,
+    "sha256": "72aafb9093c7a676402c9c4565e5e88c49a1f5ccd1edff80f9e51d89c12a2129"
+  },
+  {
+    "bytes": 16510411,
+    "path": "results/image-classifiers/baseline-v1/efficientnet-b0/fold-2/best-head.pt",
+    "selected": false,
+    "sha256": "d4d997c6bc81fdfe3ce6babdfe093639a0a8bf1da0501c0482a8f88682fcc151"
+  },
+  {
+    "bytes": 41787708,
+    "path": "results/image-classifiers/baseline-v1/efficientnet-b0/fold-2/last.pt",
+    "selected": false,
+    "sha256": "3bc3094fb74de8f8b88346fe80e740a4cc8e0eb28812535b7806f25b8018dabd"
+  },
+  {
+    "bytes": 112040035,
+    "path": "results/image-classifiers/baseline-v1/resnet18/fold-0/best-finetune.pt",
+    "selected": true,
+    "sha256": "538b5fcc7f6d85b479ee3344564a74aa709f41e8e2bc8f9a890dad4b6a542a54"
+  },
+  {
+    "bytes": 44875147,
+    "path": "results/image-classifiers/baseline-v1/resnet18/fold-0/best-head.pt",
+    "selected": false,
+    "sha256": "69b03470872f5a9071156177c62a505068908f1ae79be754e75988b6e8e9bdb2"
+  },
+  {
+    "bytes": 112030397,
+    "path": "results/image-classifiers/baseline-v1/resnet18/fold-0/last.pt",
+    "selected": false,
+    "sha256": "6f406c98ce133c51ccd2e1ba8ea3c4ecfbf8b9e041d0645454afc4bb3438db0d"
+  },
+  {
+    "bytes": 112040931,
+    "path": "results/image-classifiers/baseline-v1/resnet18/fold-1/best-finetune.pt",
+    "selected": true,
+    "sha256": "b20b22661a327fd6dce28cea932cac35a235426a11a6b72dc8947b2a8c3cbcfe"
+  },
+  {
+    "bytes": 44874635,
+    "path": "results/image-classifiers/baseline-v1/resnet18/fold-1/best-head.pt",
+    "selected": false,
+    "sha256": "05930504fc0582e381eb6138ab23751d4024a98be2e9ac495a24469c68630719"
+  },
+  {
+    "bytes": 112031293,
+    "path": "results/image-classifiers/baseline-v1/resnet18/fold-1/last.pt",
+    "selected": false,
+    "sha256": "73df6a8048226826faadcc714b0208192b7a7bf658a834b976c54cf4786dba3e"
+  },
+  {
+    "bytes": 112039075,
+    "path": "results/image-classifiers/baseline-v1/resnet18/fold-2/best-finetune.pt",
+    "selected": true,
+    "sha256": "50711180ab6b0b27b8d76e43834eb2b4ba31abbeb7fb697a943e2e886ec5cdd2"
+  },
+  {
+    "bytes": 44874443,
+    "path": "results/image-classifiers/baseline-v1/resnet18/fold-2/best-head.pt",
+    "selected": false,
+    "sha256": "41e95e24b2c680d9a9a0afbb213888e27ce7a5df03d140b36cd72e5d92df1ed2"
+  },
+  {
+    "bytes": 112029437,
+    "path": "results/image-classifiers/baseline-v1/resnet18/fold-2/last.pt",
+    "selected": false,
+    "sha256": "c216eb4fde97c9badae735fe0420f6ecf6362defb7b448c5ecf76c5fab14f0bf"
+  }
+]

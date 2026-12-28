@@ -1,0 +1,15 @@
+{
+  "cold_inclusive_seconds": 55429.88852068757,
+  "epoch_seconds": {
+    "efficientnet-b0": {
+      "finetune": 128.84578759770812,
+      "head": 119.66761439479596
+    },
+    "resnet18": {
+      "finetune": 115.20433517141646,
+      "head": 100.76043420978822
+    }
+  },
+  "maximum_six_run_seconds": 20901.517711816894,
+  "method": "Extrapolate second (warmed) smoke epoch train/validation separately; first-epoch CUDA autotuning excluded"
+}

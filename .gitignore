@@ -67,3 +67,8 @@ results/**/server.log
 results/caption-corpus/*/corpus/captions.jsonl
 results/caption-corpus/*/corpus/raw-captions.jsonl
 results/caption-corpus/*/corpus/cleaned-captions.jsonl
+
+# CNN checkpoints and per-sample evidence remain local; compact results are versioned.
+results/image-classifiers/**/predictions.jsonl
+results/image-classifiers/**/matplotlib-cache/
+results/image-classifiers/**/*.log
