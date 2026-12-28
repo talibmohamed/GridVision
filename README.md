@@ -1,5 +1,8 @@
 # GridVision
 
+See [HANDOVER.md](HANDOVER.md) for teammate setup, the caption ZIP restoration
+instructions, exact text-model inputs and the remaining roadmap.
+
 ## Image classifier milestone
 
 `configs/images.yaml` selects the frozen crop release and development-only image

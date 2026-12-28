@@ -19,6 +19,16 @@ __pycache__/
 .venv/
 venv/
 .env
+.env.*
+!.env.example
+.aws/
+.ssh/
+.netrc
+.npmrc
+credentials.json
+*service-account*.json
+*.pem
+*.key
 
 # Model weights
 checkpoints/
@@ -72,3 +82,7 @@ results/caption-corpus/*/corpus/cleaned-captions.jsonl
 results/image-classifiers/**/predictions.jsonl
 results/image-classifiers/**/matplotlib-cache/
 results/image-classifiers/**/*.log
+
+# Local handover packages and scratch exports; share privately, outside Git.
+/handover/
+*.zip
